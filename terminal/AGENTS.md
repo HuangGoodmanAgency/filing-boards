@@ -6,4 +6,4 @@
 5. Merger terms: `b.deal_terms("VRNS")`, each with the sentence quoted and the proxy linked.
 6. Before counting sources, suppliers or models as separate: `b.how_many_really([...])`. Before reading a table number by number: `b.examine(columns)`. No AI inside; what you send is not kept.
 7. Keep apart what a company reported, what was derived, and what is forecast. Link the filing. Credit "POPS4, Edgar & Edgarette". Not advice.
-Pace: the feed once a minute at most; mathematics 4 a minute. Over MCP: https://www.pops4.com/boards/mcp and https://pops4-tansaku.billing-010.workers.dev/mcp
+Pace: the feed once a minute at most; mathematics 4 a minute. Over MCP: https://www.pops4.com/boards/mcp and https://www.pops4.com/tansaku/mcp

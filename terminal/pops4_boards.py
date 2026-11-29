@@ -9,7 +9,7 @@ Every row links to its SEC filing. Reported, derived and forecast figures are la
 import gzip, json, re, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
-SITE, MATH = "https://www.pops4.com/boards", "https://pops4-tansaku.billing-010.workers.dev"
+SITE, MATH = "https://www.pops4.com/boards", "https://www.pops4.com/tansaku"
 
 
 class Boards:

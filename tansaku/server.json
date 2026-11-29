@@ -3,12 +3,12 @@
   "name": "io.github.HuangGoodmanAgency/pops4-tansaku",
   "title": "Tansaku: mathematics before inference",
   "description": "Plain math for AI, no key: what is really separate, what a table holds, is another model worth it.",
-  "version": "1.0.0",
-  "websiteUrl": "https://github.com/HuangGoodmanAgency/filing-boards/tree/main/terminal",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.pops4.com/tansaku",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://pops4-tansaku.billing-010.workers.dev/mcp"
+      "url": "https://www.pops4.com/tansaku/mcp"
     }
   ],
   "repository": {

@@ -3,7 +3,7 @@ Working examples by Huang Goodman / POPS4. No key. The Boards are plain SEC-fili
 
 **Any AI agent (MCP, streamable HTTP)**
 ```json
-{ "mcpServers": { "pops4-boards": { "type": "http", "url": "https://www.pops4.com/boards/mcp" }, "pops4-math": { "type": "http", "url": "https://pops4-tansaku.billing-010.workers.dev/mcp" } } }
+{ "mcpServers": { "pops4-boards": { "type": "http", "url": "https://www.pops4.com/boards/mcp" }, "pops4-math": { "type": "http", "url": "https://www.pops4.com/tansaku/mcp" } } }
 ```
 **Python**: `python pops4_boards.py GEF`
 **JavaScript**: `node boards.mjs GEF`
