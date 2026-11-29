@@ -30,6 +30,10 @@ company itself declared, with a link back to every original document.
 
 **Nothing here is written. Nothing is interpreted.** It is a record, not an article.
 
+## Use it inside your own terminal or agent
+
+[`terminal/`](terminal/) holds small working examples: Python (standard library), JavaScript, a Textual panel, MCP settings, and short instructions for an AI agent ([`terminal/AGENTS.md`](terminal/AGENTS.md)). The change feed at https://www.pops4.com/boards/now/changes.json gives a cursor, so a program can stop and resume without missing an event.
+
 ## Why depend on this
 
 - **Fresh every business day, with the receipt.** The settled SEC daily index is read from 13:15 UTC the next
