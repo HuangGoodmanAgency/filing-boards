@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.HuangGoodmanAgency/pops4-tansaku",
-  "title": "Tansaku: mathematics before inference",
-  "description": "Plain math for AI, no key: what is really separate, what a table holds, is another model worth it.",
-  "version": "1.0.1",
+  "title": "Tansaku: mathematical intelligence",
+  "description": "Finds hidden relationships, restores missing values, checks evidence. Math, no LLM, no key.",
+  "version": "1.0.2",
   "websiteUrl": "https://www.pops4.com/tansaku",
   "remotes": [
     {
