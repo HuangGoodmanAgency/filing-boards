@@ -4,6 +4,41 @@
  "facts": [
   {
    "kind": "Receipts",
+   "text": "America’s Car-Mart filed Chapter 11 with $722 million of debt. Here is where the cash went.",
+   "url": "https://www.pops4.com/boards/company/CRMT",
+   "label": "See the receipts",
+   "as_of": "2026-11-30"
+  },
+  {
+   "kind": "Receipts",
+   "text": "Blaize says don't rely on its earlier statements. Revenue: $38.6 million.",
+   "url": "https://www.pops4.com/boards/company/BZAI",
+   "label": "See the receipts",
+   "as_of": "2026-11-30"
+  },
+  {
+   "kind": "Receipts",
+   "text": "American Resources says its old financials can't be relied on. Revenue: zero.",
+   "url": "https://www.pops4.com/boards/company/AREC",
+   "label": "See the receipts",
+   "as_of": "2026-11-30"
+  },
+  {
+   "kind": "Receipts",
+   "text": "Rallybio paid holders $83.6 million and merged away. Here is where its cash went.",
+   "url": "https://www.pops4.com/boards/company/RLYB",
+   "label": "See the receipts",
+   "as_of": "2026-11-30"
+  },
+  {
+   "kind": "Receipts",
+   "text": "Ten sources agree. Is it true? Boss and Kit explain.",
+   "url": "https://www.pops4.com/tansaku",
+   "label": "Try Tansaku",
+   "as_of": "2026-11-29"
+  },
+  {
+   "kind": "Receipts",
    "text": "Bristol Myers Squibb's CFO is stepping down. Here is the one year its debt jumped.",
    "url": "https://www.pops4.com/boards/company/BMY",
    "label": "See the receipts",
@@ -136,41 +171,6 @@
    "as_of": "2026-11-21"
   },
   {
-   "kind": "Receipts",
-   "text": "Boston Beer's founder stepped down as CEO. Here is the profit twist behind it.",
-   "url": "https://www.pops4.com/boards/company/SAM",
-   "label": "See the receipts",
-   "as_of": "2026-11-21"
-  },
-  {
-   "kind": "Receipts",
-   "text": "Maximus borrowed $295 million this week. Its spare cash just fell from $366 million to $69 million.",
-   "url": "https://www.pops4.com/boards/company/MMS",
-   "label": "See the receipts",
-   "as_of": "2026-11-21"
-  },
-  {
-   "kind": "Receipts",
-   "text": "GEO sold a facility for $453 million. Here is the cash number behind it.",
-   "url": "https://www.pops4.com/boards/company/GEO",
-   "label": "See the receipts",
-   "as_of": "2026-11-21"
-  },
-  {
-   "kind": "Receipts",
-   "text": "Viatris paid $36.50 a share for Pacira. Here are the numbers behind it.",
-   "url": "https://www.pops4.com/boards/company/VTRS",
-   "label": "See the receipts",
-   "as_of": "2026-11-20"
-  },
-  {
-   "kind": "Receipts",
-   "text": "RPC appointed a new CEO this week. Here are ten years of numbers behind the job.",
-   "url": "https://www.pops4.com/boards/company/RES",
-   "label": "See the receipts",
-   "as_of": "2026-11-20"
-  },
-  {
    "kind": "Why sales moved",
    "text": "AEC subscriptions led a 17% revenue rise to $2.2B, with MaintainX lifting Other products 35%",
    "url": "https://www.pops4.com/boards/company/ADSK",
@@ -193,6 +193,20 @@
   },
   {
    "kind": "Why sales moved",
+   "text": "Revenue rose 38% to $15.2B on demand across all end markets, led by AI data centers, industrial and autos",
+   "url": "https://www.pops4.com/boards/company/ADI",
+   "label": "See why sales moved",
+   "as_of": "2026-11-24"
+  },
+  {
+   "kind": "Why sales moved",
+   "text": "Revenue rose 8.6% to $20.1B as both segments grew, with International up 14.8%, helped by currency",
+   "url": "https://www.pops4.com/boards/company/ARMK",
+   "label": "See why sales moved",
+   "as_of": "2026-11-24"
+  },
+  {
+   "kind": "Why sales moved",
    "text": "All four segments grew, Interventional fastest; revenue rose 4.9%, with 1.0% of that from currency",
    "url": "https://www.pops4.com/boards/company/BDX",
    "label": "See why sales moved",
@@ -207,6 +221,13 @@
   },
   {
    "kind": "Why sales moved",
+   "text": "More shoppers drove Dollar Tree's 6.9% sales gain: comp traffic rose 3.8%, and newer stores added sales",
+   "url": "https://www.pops4.com/boards/company/DLTR",
+   "label": "See why sales moved",
+   "as_of": "2026-11-24"
+  },
+  {
+   "kind": "Why sales moved",
    "text": "Net revenues rose 12% as fee and brokerage income grew while interest income barely moved",
    "url": "https://www.pops4.com/boards/company/RJF",
    "label": "See why sales moved",
@@ -214,64 +235,43 @@
   },
   {
    "kind": "Why sales moved",
-   "text": "Subscription revenue rose 29% on new customers and add-on modules, lifting revenue to $1.6B from $1.2B",
-   "url": "https://www.pops4.com/boards/company/CRWD",
+   "text": "Lower coffee and dog snack pricing cut sales 2%, while Uncrustables offset falling snack cake volume",
+   "url": "https://www.pops4.com/boards/company/SJM",
    "label": "See why sales moved",
-   "as_of": "2026-11-23"
+   "as_of": "2026-11-24"
   },
   {
    "kind": "Why sales moved",
-   "text": "Bigger average tickets plus the GMS and Mingledorff's deals lifted sales, while customer transactions dipped",
-   "url": "https://www.pops4.com/boards/company/HD",
+   "text": "Subscriptions rose $288.0M, mostly from existing customers buying more, while professional services fell",
+   "url": "https://www.pops4.com/boards/company/WDAY",
    "label": "See why sales moved",
-   "as_of": "2026-11-20"
+   "as_of": "2026-11-24"
   },
   {
    "kind": "Why sales moved",
-   "text": "Recurring revenue rose $14.3M, more than offsetting an $8.8M drop in non-recurring revenue; total up 2.6%",
-   "url": "https://www.pops4.com/boards/company/IIIV",
+   "text": "Enterprise customers grew 8.6% and carried Zoom's 4.9% gain as Online revenue slipped 0.6%",
+   "url": "https://www.pops4.com/boards/company/ZM",
    "label": "See why sales moved",
-   "as_of": "2026-11-20"
-  },
-  {
-   "kind": "Why sales moved",
-   "text": "Revenue was flat as the Kepware and ThingWorx sale and a shorter big license deal offset CAD growth",
-   "url": "https://www.pops4.com/boards/company/PTC",
-   "label": "See why sales moved",
-   "as_of": "2026-11-20"
-  },
-  {
-   "kind": "Why sales moved",
-   "text": "QuickBooks online growth in Global Business Solutions drove most of Intuit's 12% revenue rise",
-   "url": "https://www.pops4.com/boards/company/INTU",
-   "label": "See why sales moved",
-   "as_of": "2026-11-19"
-  },
-  {
-   "kind": "Why sales moved",
-   "text": "Revenue rose 39% to $3.4B on wider adoption and acquisitions such as CyberArk and Chronosphere",
-   "url": "https://www.pops4.com/boards/company/PANW",
-   "label": "See why sales moved",
-   "as_of": "2026-11-19"
-  },
-  {
-   "kind": "Just filed",
-   "text": "Maximus filed a completed deal or change of control on 19 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1032220/000103222026000052/0001032220-26-000052-index.htm",
-   "label": "The filing",
-   "as_of": "2026-11-19"
-  },
-  {
-   "kind": "Just filed",
-   "text": "GEO filed a completed deal or change of control on 19 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/923796/000119312526468605/0001193125-26-468605-index.htm",
-   "label": "The filing",
-   "as_of": "2026-11-19"
+   "as_of": "2026-11-24"
   },
   {
    "kind": "Just filed",
    "text": "Utz Brands filed a completed deal or change of control on 20 Nov 2026.",
    "url": "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470261/0001193125-26-470261-index.htm",
+   "label": "The filing",
+   "as_of": "2026-11-20"
+  },
+  {
+   "kind": "Just filed",
+   "text": "Five9 filed a completed deal or change of control on 24 Nov 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1288847/000119312526475778/0001193125-26-475778-index.htm",
+   "label": "The filing",
+   "as_of": "2026-11-24"
+  },
+  {
+   "kind": "Just filed",
+   "text": "Braemar Hotels & Resorts filed a completed deal or change of control on 20 Nov 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1574085/000157408526000191/0001574085-26-000191-index.htm",
    "label": "The filing",
    "as_of": "2026-11-20"
   },
@@ -305,6 +305,13 @@
   },
   {
    "kind": "Just filed",
+   "text": "Carnival filed an officer or director change on 27 Nov 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000117/0000815097-26-000117-index.htm",
+   "label": "The filing",
+   "as_of": "2026-11-27"
+  },
+  {
+   "kind": "Just filed",
    "text": "International Paper filed an officer or director change on 25 Nov 2026.",
    "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026075971/0001628280-26-075971-index.htm",
    "label": "The filing",
@@ -312,17 +319,24 @@
   },
   {
    "kind": "Just filed",
-   "text": "MPLX filed an officer or director change on 25 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000051/0001552000-26-000051-index.htm",
+   "text": "Viatris filed an officer or director change on 27 Nov 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1792044/000114036126045892/0001140361-26-045892-index.htm",
    "label": "The filing",
-   "as_of": "2026-11-25"
+   "as_of": "2026-11-27"
   },
   {
-   "kind": "Just filed",
-   "text": "Victoria's Secret filed an officer or director change on 24 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000026/0001856437-26-000026-index.htm",
-   "label": "The filing",
-   "as_of": "2026-11-24"
+   "kind": "Scored",
+   "text": "Esco Technologies filed $1.3B in revenue, inside the 80% range sealed before the answer: $1.1B to $1.4B.",
+   "url": "https://www.pops4.com/boards/company/ESE",
+   "label": "Company card",
+   "as_of": "2026-11-30"
+  },
+  {
+   "kind": "Scored",
+   "text": "Universal Technical Institute filed $897M in revenue, inside the 80% range sealed before the answer: $831M to $1.2B.",
+   "url": "https://www.pops4.com/boards/company/UTI",
+   "label": "Company card",
+   "as_of": "2026-11-30"
   },
   {
    "kind": "Scored",
@@ -351,20 +365,6 @@
    "url": "https://www.pops4.com/boards/company/JJSF",
    "label": "Company card",
    "as_of": "2026-11-26"
-  },
-  {
-   "kind": "Scored",
-   "text": "Central Garden & Pet filed $2.9B in revenue, inside the 80% range sealed before the answer: $2.7B to $3.3B.",
-   "url": "https://www.pops4.com/boards/company/CENT",
-   "label": "Company card",
-   "as_of": "2026-11-25"
-  },
-  {
-   "kind": "Scored",
-   "text": "Suburban Propane Partners filed $1.4B in revenue, inside the 80% range sealed before the answer: $1.3B to $1.7B.",
-   "url": "https://www.pops4.com/boards/company/SPH",
-   "label": "Company card",
-   "as_of": "2026-11-25"
   },
   {
    "kind": "Brand Wars",
@@ -1678,7 +1678,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-11-27T22:00:23.713Z",
+ "updated": "2026-12-01T03:54:11.785Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }

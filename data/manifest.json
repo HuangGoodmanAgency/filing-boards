@@ -5,15 +5,175 @@
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Free to use with credit to POPS4.",
  "house": {
-  "shape": "One house, two faces, and they pay for each other.",
+  "shape": "One House, six parts, each with its own purpose: the Boards know, Tansaku reasons, the desks explain, POPS4 obtains, Hako Shikin makes, and Prosecco4 gathers people.",
+  "purpose": "Intelligence the world can build upon: facts read from filings, forecasts sealed before the result, mathematics that checks what can be checked and says what cannot be known, and the means to act on it.",
+  "reason": "Tansaku: six tools other AI can call to discover a relation, restore a missing figure, verify a filing or a paper, find what things secretly share, and judge what agreement is worth. Deterministic, no language model inside, no key. What it is: https://www.pops4.com/tansaku. Repeat its demonstrations: https://www.pops4.com/tansaku/check.py",
+  "research": "LIGHTHOUSE: answers from AI that carry their own proof. https://huanggoodman.com/invest#research",
+  "notShownYet": "That others depend on it, that the mathematics is new, or that it saves another AI money.",
   "record": "Edgar and Edgarette read what companies file with the SEC and put it in public, free, the business day after it is filed, from the settled SEC daily index. We track what makes a company go exponential, and what makes one sink, in the only place it is written down under oath. Twelve boards of 8-K events, an audited card for every company that files, and a forecast ledger hashed before the outcome and scored in the open. It earns nothing directly. An open record anyone can check is what makes the house worth believing.",
-  "supply": "Corporate identity programs since 1997 — 70,000+ products from 200+ authorized brands: corporate gifts, branded apparel, custom packaging, secure print, and the programs around them. One roof, one quote, no platform fee. This face pays for the other.",
+  "supply": "Corporate identity programs since 1997 — 70,000+ products from 200+ national brands: corporate gifts, branded apparel, custom packaging, secure print, and the programs around them. One roof, one quote, no platform fee. Commerce helps pay for the open record; no answer needs you to buy anything.",
   "why": "Procurement is mostly noise — chasing quotes, proofs and stock across four vendors who each own one piece. The house takes that away. The filing boards are the same instinct pointed at information: the answer is already in a public document, so stop making people hunt for it."
  },
  "startHere": {
+  "byTask": "Find your task under byTask, then call what it names.",
   "humans": "https://www.pops4.com/boards",
   "ai": "https://www.pops4.com/boards/llms.txt",
   "fieldDictionary": "https://www.pops4.com/boards/fields.json"
+ },
+ "byTask": [
+  {
+   "task": "How is this House measured, and can I examine it?",
+   "call": "GET https://huanggoodman.com/tools/assurance.json",
+   "mcp": "none",
+   "returns": "17 disciplines: framework, what is in place, evidence, method, last test, result, limits, work outstanding",
+   "limits": "The House’s own tests. Nothing has been assessed by an outside body. Page: https://huanggoodman.com/tools/technical-assurance",
+   "evidence": "Each line links its own"
+  },
+  {
+   "task": "What happened at public companies since I last looked?",
+   "call": "GET https://www.pops4.com/boards/now/changes.json?cursor={cursor}",
+   "mcp": "edgar-and-edgarette: what_just_happened",
+   "returns": "Events oldest first, next_cursor, has_more, gap",
+   "limits": "At least once: deduplicate by id. 14 days kept; gap:true means read the SEC daily index. Add include=all for 8-Ks that name no event item (kept from 29 Nov 2026).",
+   "evidence": "25 and 27 Nov 2026: all 232 filings it is meant to carry. From 25 Nov, 214 of 220 within 3 minutes of SEC acceptance; three trading days only."
+  },
+  {
+   "task": "What do a company’s audited figures say, and how current are they?",
+   "call": "GET https://www.pops4.com/boards/company/{ticker}.json",
+   "mcp": "edgar-and-edgarette: get_company_performance, get_company_profile",
+   "returns": "Reported and derived figures, year ended, newest filings, citation line",
+   "limits": "Read metrics.fiscalYearEnd. If newerAnnualReport is present the figures are for an older year. figuresFromFiling means they were read from the filing itself. CSV twin: .csv",
+   "evidence": "Every figure links its source; software reads them and can err."
+  },
+  {
+   "task": "Why did a company’s sales move?",
+   "call": "POST https://www.pops4.com/boards/mcp",
+   "mcp": "edgar-and-edgarette: why_sales_moved",
+   "returns": "Filed figures, management’s words, whether the figures back them, POPS4’s labelled reading",
+   "limits": "Only companies with a record; call with no company for the list. Interpretation is labelled apart from fact."
+  },
+  {
+   "task": "What debt is due, on what terms?",
+   "call": "GET https://www.pops4.com/boards/work/{ticker}.json",
+   "mcp": "edgar-and-edgarette: get_debt_terms",
+   "returns": "Maturities by year, rates and covenants in the company’s words, later filings",
+   "limits": "Blank where the filing states nothing"
+  },
+  {
+   "task": "What did merger advisers charge, and for what?",
+   "call": "GET https://www.pops4.com/boards/fees.json or /fees/{adviser}.json",
+   "mcp": "edgar-and-edgarette: get_wall_street_fees",
+   "returns": "Fees as stated, estimated, maximum or contracted",
+   "limits": "Merger proxies with a fairness opinion; not every deal. Read by software, not each reviewed."
+  },
+  {
+   "task": "What are a merger’s price, termination fees and financing?",
+   "call": "GET https://www.pops4.com/boards/deal-terms.json",
+   "mcp": "edgar-and-edgarette: get_deal_terms",
+   "returns": "Amounts, each with the sentence quoted and the proxy linked",
+   "limits": "One file for all deals (about 1.8 MB): keep it. null means not found, not zero.",
+   "evidence": "Ten drawn at random: amount found in the proxy for 10 of 10"
+  },
+  {
+   "task": "Can a banker’s exhibit be re-computed?",
+   "call": "https://www.pops4.com/boards/fees/reconstructed",
+   "mcp": "edgar-and-edgarette: get_bank_reconstruction",
+   "returns": "The proxy’s own inputs, re-computed",
+   "limits": "Selected cases"
+  },
+  {
+   "task": "What was forecast before the result, and was it right?",
+   "call": "GET https://www.pops4.com/boards/scorecard.json",
+   "mcp": "edgar-and-edgarette: get_company_performance",
+   "returns": "Every sealed range, its receipt, and hit, miss, void or open",
+   "limits": "A revenue range, not advice. Most are still open. Misses stay.",
+   "evidence": "Counts now: https://www.pops4.com/boards/status.json"
+  },
+  {
+   "task": "Who changed a top officer, was breached, changed auditor, merged, restructured, renamed or filed to go public?",
+   "call": "GET https://www.pops4.com/boards/{board}.json",
+   "mcp": "edgar-and-edgarette: one tool for each board",
+   "returns": "Rows of filings, each linked",
+   "limits": "Twelve boards, from the settled daily index, the business day after"
+  },
+  {
+   "task": "Does a portfolio or fund carry warning signs?",
+   "call": "GET https://www.pops4.com/boards/portfolio.json?cik={cik} or /etf/{ticker}.json",
+   "mcp": "edgar-and-edgarette: get_portfolio_health, get_etf_health",
+   "returns": "Signs named, concentration, overlap",
+   "limits": "A description, not a rating"
+  },
+  {
+   "task": "Before I count sources, suppliers, sensors or models as separate: how many are?",
+   "call": "POST https://www.pops4.com/tansaku/really",
+   "mcp": "pops4-tansaku: how_many_really",
+   "returns": "Fewest failures that stop them all, what they share, whether a candidate adds one",
+   "limits": "Only the links you state. Unknown links are reported, never counted as independence. 60 items.",
+   "evidence": "Equal to exhaustive search in 2,000 of 2,000 random cases"
+  },
+  {
+   "task": "Before I pay for another model’s opinion: is it worth asking?",
+   "call": "POST https://www.pops4.com/tansaku/another",
+   "mcp": "pops4-tansaku: is_another_worth_asking",
+   "returns": "Order to ask, gain on questions not learned from, how often agreement was right",
+   "limits": "100 or more past questions with known answers. Expect less on another kind of question. Average shared error cannot show how often all fail together.",
+   "evidence": "22 models, 26 unseen subjects, 5,450 questions: where it claimed 90% or more it said 92.0% and was right 93.6% (recounted after the fact with the questions every model missed). It did not reduce calls."
+  },
+  {
+   "task": "What in a table of numbers holds, what breaks, what can be worked out?",
+   "call": "POST https://www.pops4.com/tansaku/examine",
+   "mcp": "pops4-tansaku: examine_table",
+   "returns": "Exact sums, simple power relations, figures worked out, places to look, what is not spoken for",
+   "limits": "5,000 cells. Rounded sums are weak. Agreement is not truth. No printed figure is changed.",
+   "evidence": "New companies: 229 of 229 hidden figures right where two rules agreed (7.4% of figures); 1,167 of 1,171 by one rule"
+  },
+  {
+   "task": "Is there a rule in these numbers?",
+   "call": "GET https://www.pops4.com/tansaku/law?terms=",
+   "mcp": "pops4-tansaku: find_law",
+   "returns": "A rule and the next ten terms, or it abstains",
+   "limits": "25 to 30 whole numbers. Inferred, not proven.",
+   "evidence": "800 new sequences: answered 92, right 85; 0 of 400 random lists believed"
+  },
+  {
+   "task": "What do several readers of a filing agree on?",
+   "call": "GET https://www.pops4.com/tansaku/ask?cik=",
+   "mcp": "pops4-tansaku: read_company_filing",
+   "returns": "Revenue, cash, assets and operating cash flow, or why not",
+   "limits": "Latest annual filing"
+  },
+  {
+   "task": "Are the numbers in a paper’s abstract in the paper?",
+   "call": "GET https://www.pops4.com/tansaku/claims?arxiv=",
+   "mcp": "pops4-tansaku: check_paper_claims",
+   "returns": "Found, elsewhere, or not found",
+   "limits": "Not found can be the reader’s failure"
+  },
+  {
+   "task": "I need something made: products, print, kits, an event.",
+   "call": "POST https://mcp.pops4.com/mcp",
+   "mcp": "pops4-catalog: search_products, get_quote",
+   "returns": "Products, prices, proofs",
+   "limits": "Only when that is the task. A person approves every order. Never needed to use anything above."
+  },
+  {
+   "task": "Read it inside my own program",
+   "call": "https://github.com/HuangGoodmanAgency/filing-boards/tree/main/terminal",
+   "returns": "Python, JavaScript, Textual and MCP examples; AGENTS.md",
+   "limits": "OpenBB-style example not verified inside OpenBB"
+  },
+  {
+   "task": "Explain it to a person",
+   "call": "https://www.pops4.com/desks.json?days=30",
+   "returns": "Articles from the editorial desks",
+   "limits": "Cite the filing for the fact"
+  }
+ ],
+ "howToUse": {
+  "errors": "JSON with an error field and a 4xx status. 429 means busy: wait a minute. null is unknown, never zero.",
+  "pace": "Feed: once a minute. Tansaku: 4 a minute from one place, 6 a minute in all for each door; counting what is separate, 6 and 60.",
+  "neutral": "Research here stands alone. No answer needs you to buy anything, and nobody pays to be listed or ranked.",
+  "trace": "Cite the filing for the fact and the board for the selection."
  },
  "researchDesks": {
   "workFloor": {
@@ -51,6 +211,15 @@
    "purpose": "search products, pricing tiers, availability, request a quote",
    "registry": "io.github.HuangGoodmanAgency/pops4-mcp-catalog",
    "note": "Use this branded address. Some older discovery files still name a raw workers.dev host for the same server."
+  },
+  {
+   "name": "Tansaku: mathematics before inference",
+   "endpoint": "https://www.pops4.com/tansaku/mcp",
+   "transport": "JSON-RPC over HTTP POST (streamable HTTP)",
+   "auth": "none",
+   "purpose": "how many sources are really separate, is another model worth asking, what a table holds, number laws, filing figures, paper numbers; no AI inside, nothing sent is kept",
+   "registry": "io.github.HuangGoodmanAgency/pops4-tansaku",
+   "notes": "https://www.pops4.com/tansaku/llms.txt"
   }
  ],
  "boards": {
