@@ -4,6 +4,34 @@
  "facts": [
   {
    "kind": "Receipts",
+   "text": "Dynatrace appointed a new finance chief. Here is the swing he inherits.",
+   "url": "https://www.pops4.com/boards/company/DT",
+   "label": "See the receipts",
+   "as_of": "2026-12-01"
+  },
+  {
+   "kind": "Receipts",
+   "text": "MARA bought a power plant this week. Here is the one number to know.",
+   "url": "https://www.pops4.com/boards/company/MARA",
+   "label": "See the receipts",
+   "as_of": "2026-12-01"
+  },
+  {
+   "kind": "Receipts",
+   "text": "Nielsen just bought DoubleVerify for $13.60 a share. Revenue quadrupled, margin halved.",
+   "url": "https://www.pops4.com/boards/company/DV",
+   "label": "See the receipts",
+   "as_of": "2026-12-01"
+  },
+  {
+   "kind": "Receipts",
+   "text": "Bowhead Specialty filed a change in control. Its cash was six times its profit.",
+   "url": "https://www.pops4.com/boards/company/BOW",
+   "label": "See the receipts",
+   "as_of": "2026-12-01"
+  },
+  {
+   "kind": "Receipts",
    "text": "America’s Car-Mart filed Chapter 11 with $722 million of debt. Here is where the cash went.",
    "url": "https://www.pops4.com/boards/company/CRMT",
    "label": "See the receipts",
@@ -143,34 +171,6 @@
    "as_of": "2026-11-22"
   },
   {
-   "kind": "Receipts",
-   "text": "COMMERCIAL METALS: THE $3.1B YEAR",
-   "url": "https://www.pops4.com/boards/company/CMC",
-   "label": "See the receipts",
-   "as_of": "2026-11-22"
-  },
-  {
-   "kind": "Receipts",
-   "text": "JACK IN THE BOX: THE MARGIN THAT MELTED",
-   "url": "https://www.pops4.com/boards/company/JACK",
-   "label": "See the receipts",
-   "as_of": "2026-11-22"
-  },
-  {
-   "kind": "Receipts",
-   "text": "HOME DEPOT: THE NEW BOSS & THE CASH",
-   "url": "https://www.pops4.com/boards/company/HD",
-   "label": "See the receipts",
-   "as_of": "2026-11-22"
-  },
-  {
-   "kind": "Receipts",
-   "text": "Ecolab filed restructuring costs on $16 billion in sales. Here is the margin that slipped.",
-   "url": "https://www.pops4.com/boards/company/ECL",
-   "label": "See the receipts",
-   "as_of": "2026-11-21"
-  },
-  {
    "kind": "Why sales moved",
    "text": "AEC subscriptions led a 17% revenue rise to $2.2B, with MaintainX lifting Other products 35%",
    "url": "https://www.pops4.com/boards/company/ADSK",
@@ -256,10 +256,10 @@
   },
   {
    "kind": "Just filed",
-   "text": "Utz Brands filed a completed deal or change of control on 20 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470261/0001193125-26-470261-index.htm",
+   "text": "DoubleVerify filed a completed deal or change of control on 30 Nov 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819928/000110465926132642/0001104659-26-132642-index.htm",
    "label": "The filing",
-   "as_of": "2026-11-20"
+   "as_of": "2026-11-30"
   },
   {
    "kind": "Just filed",
@@ -270,17 +270,10 @@
   },
   {
    "kind": "Just filed",
-   "text": "Braemar Hotels & Resorts filed a completed deal or change of control on 20 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1574085/000157408526000191/0001574085-26-000191-index.htm",
+   "text": "Ultragenyx Pharmaceutical filed a completed deal or change of control on 23 Nov 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526472306/0001193125-26-472306-index.htm",
    "label": "The filing",
-   "as_of": "2026-11-20"
-  },
-  {
-   "kind": "Just filed",
-   "text": "Enphase Energy filed restructuring or exit costs on 20 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000112/0001463101-26-000112-index.htm",
-   "label": "The filing",
-   "as_of": "2026-11-20"
+   "as_of": "2026-11-23"
   },
   {
    "kind": "Just filed",
@@ -291,17 +284,31 @@
   },
   {
    "kind": "Just filed",
-   "text": "Qualcomm filed an officer or director change on 24 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000138/0000804328-26-000138-index.htm",
+   "text": "Middleby filed an officer or director change on 30 Nov 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/769520/000110465926132613/0001104659-26-132613-index.htm",
    "label": "The filing",
-   "as_of": "2026-11-24"
+   "as_of": "2026-11-30"
   },
   {
    "kind": "Just filed",
-   "text": "Mondelez International filed an officer or director change on 25 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026075952/0001628280-26-075952-index.htm",
+   "text": "Citi Trends filed an officer or director change on 30 Nov 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926132604/0001104659-26-132604-index.htm",
    "label": "The filing",
-   "as_of": "2026-11-25"
+   "as_of": "2026-11-30"
+  },
+  {
+   "kind": "Just filed",
+   "text": "Netlist filed an officer or director change on 30 Nov 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1282631/000110465926132631/0001104659-26-132631-index.htm",
+   "label": "The filing",
+   "as_of": "2026-11-30"
+  },
+  {
+   "kind": "Just filed",
+   "text": "Honeywell International filed an officer or director change on 30 Nov 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm",
+   "label": "The filing",
+   "as_of": "2026-11-30"
   },
   {
    "kind": "Just filed",
@@ -311,18 +318,32 @@
    "as_of": "2026-11-27"
   },
   {
-   "kind": "Just filed",
-   "text": "International Paper filed an officer or director change on 25 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026075971/0001628280-26-075971-index.htm",
-   "label": "The filing",
-   "as_of": "2026-11-25"
+   "kind": "Scored",
+   "text": "Cerence filed $312M in revenue, outside the 80% range sealed before the answer: $165M to $259M.",
+   "url": "https://www.pops4.com/boards/company/CRNC",
+   "label": "Company card",
+   "as_of": "2026-12-01"
   },
   {
-   "kind": "Just filed",
-   "text": "Viatris filed an officer or director change on 27 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1792044/000114036126045892/0001140361-26-045892-index.htm",
-   "label": "The filing",
-   "as_of": "2026-11-27"
+   "kind": "Scored",
+   "text": "Matthews International filed $1.0B in revenue, outside the 80% range sealed before the answer: $1.1B to $1.5B.",
+   "url": "https://www.pops4.com/boards/company/MATW",
+   "label": "Company card",
+   "as_of": "2026-12-01"
+  },
+  {
+   "kind": "Scored",
+   "text": "Vestis filed $2.6B in revenue, inside the 80% range sealed before the answer: $2.4B to $2.9B.",
+   "url": "https://www.pops4.com/boards/company/VSTS",
+   "label": "Company card",
+   "as_of": "2026-12-01"
+  },
+  {
+   "kind": "Scored",
+   "text": "Analog Devices filed $15.2B in revenue, inside the 80% range sealed before the answer: $8.3B to $15.4B.",
+   "url": "https://www.pops4.com/boards/company/ADI",
+   "label": "Company card",
+   "as_of": "2026-12-01"
   },
   {
    "kind": "Scored",
@@ -337,34 +358,6 @@
    "url": "https://www.pops4.com/boards/company/UTI",
    "label": "Company card",
    "as_of": "2026-11-30"
-  },
-  {
-   "kind": "Scored",
-   "text": "StoneX Group filed $162.4B in revenue, inside the 80% range sealed before the answer: $126.8B to $212.6B.",
-   "url": "https://www.pops4.com/boards/company/SNEX",
-   "label": "Company card",
-   "as_of": "2026-11-27"
-  },
-  {
-   "kind": "Scored",
-   "text": "Pathward Financial filed $822M in revenue, inside the 80% range sealed before the answer: $779M to $1.0B.",
-   "url": "https://www.pops4.com/boards/company/CASH",
-   "label": "Company card",
-   "as_of": "2026-11-27"
-  },
-  {
-   "kind": "Scored",
-   "text": "Ingles Markets filed $5.4B in revenue, inside the 80% range sealed before the answer: $4.4B to $5.7B.",
-   "url": "https://www.pops4.com/boards/company/IMKTA",
-   "label": "Company card",
-   "as_of": "2026-11-26"
-  },
-  {
-   "kind": "Scored",
-   "text": "J&J Snack Foods filed $1.5B in revenue, inside the 80% range sealed before the answer: $1.4B to $1.8B.",
-   "url": "https://www.pops4.com/boards/company/JJSF",
-   "label": "Company card",
-   "as_of": "2026-11-26"
   },
   {
    "kind": "Brand Wars",
@@ -1678,7 +1671,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-01T03:54:11.785Z",
+ "updated": "2026-12-02T11:50:03.280Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
