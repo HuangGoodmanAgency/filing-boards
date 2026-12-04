@@ -4,6 +4,34 @@
  "facts": [
   {
    "kind": "Receipts",
+   "text": "Halliburton just named its next CEO. Sales slipped three percent; operating profit fell much harder.",
+   "url": "https://www.pops4.com/boards/company/HAL",
+   "label": "See the receipts",
+   "as_of": "2026-12-04"
+  },
+  {
+   "kind": "Receipts",
+   "text": "Corning wants to double sales. Last year it doubled profit on 19% more.",
+   "url": "https://www.pops4.com/boards/company/GLW",
+   "label": "See the receipts",
+   "as_of": "2026-12-04"
+  },
+  {
+   "kind": "Receipts",
+   "text": "AES went private for $10.7 billion. Here is how its spending outran its cash.",
+   "url": "https://www.pops4.com/boards/company/AES",
+   "label": "See the receipts",
+   "as_of": "2026-12-04"
+  },
+  {
+   "kind": "Receipts",
+   "text": "Snowflake has a new CFO. Here is the loss that still makes cash.",
+   "url": "https://www.pops4.com/boards/company/SNOW",
+   "label": "See the receipts",
+   "as_of": "2026-12-04"
+  },
+  {
+   "kind": "Receipts",
    "text": "Ford is ending car production in Cologne. Here is the swing behind it.",
    "url": "https://www.pops4.com/boards/company/F",
    "label": "See the receipts",
@@ -143,32 +171,39 @@
    "as_of": "2026-11-26"
   },
   {
-   "kind": "Receipts",
-   "text": "Ultragenyx closed a deal after burning $466 million. Here is the twist in its numbers.",
-   "url": "https://www.pops4.com/boards/company/RARE",
-   "label": "See the receipts",
-   "as_of": "2026-11-26"
+   "kind": "Why sales moved",
+   "text": "Six-month net sales fell 2%, mainly from weaker price/mix and the end of Korbel, partly offset by volume.",
+   "url": "https://www.pops4.com/boards/company/BF-B",
+   "label": "See why sales moved",
+   "as_of": "2026-12-03"
   },
   {
-   "kind": "Receipts",
-   "text": "Utz Brands just went private at a ninety-one percent premium. Here is the cash catch.",
-   "url": "https://www.pops4.com/boards/company/UTZ",
-   "label": "See the receipts",
-   "as_of": "2026-11-24"
+   "kind": "Why sales moved",
+   "text": "Revenue rose 13% to $11.6B on new business volume, with the Informatica deal also in the mix",
+   "url": "https://www.pops4.com/boards/company/CRM",
+   "label": "See why sales moved",
+   "as_of": "2026-12-03"
   },
   {
-   "kind": "Receipts",
-   "text": "GeneDx's CEO will step down. Here is how it went from burning $319M to making cash.",
-   "url": "https://www.pops4.com/boards/company/WGS",
-   "label": "See the receipts",
-   "as_of": "2026-11-24"
+   "kind": "Why sales moved",
+   "text": "A full quarter of Foot Locker drove most of the 23.2% jump; DICK'S comps rose 2.6% on bigger baskets",
+   "url": "https://www.pops4.com/boards/company/DKS",
+   "label": "See why sales moved",
+   "as_of": "2026-12-03"
   },
   {
-   "kind": "Receipts",
-   "text": "Viatris just bought Pacira for $36.50 a share. Here is the one year that turned it.",
-   "url": "https://www.pops4.com/boards/company/PCRX",
-   "label": "See the receipts",
-   "as_of": "2026-11-24"
+   "kind": "Why sales moved",
+   "text": "Foodservice gains nearly offset a Retail slide as volume fell 4.5%; sales slipped 0.4% to $12.1B",
+   "url": "https://www.pops4.com/boards/company/HRL",
+   "label": "See why sales moved",
+   "as_of": "2026-12-03"
+  },
+  {
+   "kind": "Why sales moved",
+   "text": "More store visits drove Ulta's 5.8% comparable sales gain; new stores added the rest of 7.8% growth",
+   "url": "https://www.pops4.com/boards/company/ULTA",
+   "label": "See why sales moved",
+   "as_of": "2026-12-03"
   },
   {
    "kind": "Why sales moved",
@@ -220,41 +255,6 @@
    "as_of": "2026-12-01"
   },
   {
-   "kind": "Why sales moved",
-   "text": "Data center sales jumped 75% on AI demand, lifting revenue 52% as communications slipped 9%",
-   "url": "https://www.pops4.com/boards/company/MRVL",
-   "label": "See why sales moved",
-   "as_of": "2026-12-01"
-  },
-  {
-   "kind": "Why sales moved",
-   "text": "Comp sales up 4% and new stores lifted TJX sales 6%, with HomeGoods and Canada outpacing Marmaxx",
-   "url": "https://www.pops4.com/boards/company/TJX",
-   "label": "See why sales moved",
-   "as_of": "2026-12-01"
-  },
-  {
-   "kind": "Why sales moved",
-   "text": "Maritime's first full year drove most of ESCO's 20.7% sales rise, with navy revenue leading the gains",
-   "url": "https://www.pops4.com/boards/company/ESE",
-   "label": "See why sales moved",
-   "as_of": "2026-11-30"
-  },
-  {
-   "kind": "Why sales moved",
-   "text": "Software renewals and a 9% larger customer base lifted both product and support revenue",
-   "url": "https://www.pops4.com/boards/company/NTNX",
-   "label": "See why sales moved",
-   "as_of": "2026-11-30"
-  },
-  {
-   "kind": "Why sales moved",
-   "text": "Sam's Club and international led a 5.2% revenue rise, helped by higher fuel prices and currency",
-   "url": "https://www.pops4.com/boards/company/WMT",
-   "label": "See why sales moved",
-   "as_of": "2026-11-30"
-  },
-  {
    "kind": "Just filed",
    "text": "DoubleVerify filed a completed deal or change of control on 30 Nov 2026.",
    "url": "https://www.sec.gov/Archives/edgar/data/1819928/000110465926132642/0001104659-26-132642-index.htm",
@@ -284,15 +284,15 @@
   },
   {
    "kind": "Just filed",
-   "text": "Playtika filed restructuring or exit costs on 2 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1828016/000182801626000059/0001828016-26-000059-index.htm",
+   "text": "Victoria's Secret filed restructuring or exit costs on 3 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/0001856437-26-000029-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-03"
   },
   {
    "kind": "Just filed",
-   "text": "Knightscope filed restructuring or exit costs on 2 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/0001104659-26-133853-index.htm",
+   "text": "Playtika filed restructuring or exit costs on 2 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828016/000182801626000059/0001828016-26-000059-index.htm",
    "label": "The filing",
    "as_of": "2026-12-02"
   },
@@ -319,17 +319,38 @@
   },
   {
    "kind": "Just filed",
-   "text": "Middleby filed an officer or director change on 30 Nov 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/769520/000110465926132613/0001104659-26-132613-index.htm",
-   "label": "The filing",
-   "as_of": "2026-11-30"
-  },
-  {
-   "kind": "Just filed",
    "text": "SPX Technologies filed an officer or director change on 2 Dec 2026.",
    "url": "https://www.sec.gov/Archives/edgar/data/88205/000110465926133783/0001104659-26-133783-index.htm",
    "label": "The filing",
    "as_of": "2026-12-02"
+  },
+  {
+   "kind": "Just filed",
+   "text": "Mativ filed an officer or director change on 1 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000623/000100062326000080/0001000623-26-000080-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-01"
+  },
+  {
+   "kind": "Scored",
+   "text": "Hormel Foods filed $12.1B in revenue, inside the 80% range sealed before the answer: $10.8B to $12.7B.",
+   "url": "https://www.pops4.com/boards/company/HRL",
+   "label": "Company card",
+   "as_of": "2026-12-04"
+  },
+  {
+   "kind": "Scored",
+   "text": "Blue Bird filed $1.8B in revenue, inside the 80% range sealed before the answer: $1.4B to $2.0B.",
+   "url": "https://www.pops4.com/boards/company/BLBD",
+   "label": "Company card",
+   "as_of": "2026-12-03"
+  },
+  {
+   "kind": "Scored",
+   "text": "RGC Resources filed $108M in revenue, inside the 80% range sealed before the answer: $72M to $139M.",
+   "url": "https://www.pops4.com/boards/company/RGCO",
+   "label": "Company card",
+   "as_of": "2026-12-03"
   },
   {
    "kind": "Scored",
@@ -351,27 +372,6 @@
    "url": "https://www.pops4.com/boards/company/VSTS",
    "label": "Company card",
    "as_of": "2026-12-01"
-  },
-  {
-   "kind": "Scored",
-   "text": "Analog Devices filed $15.2B in revenue, inside the 80% range sealed before the answer: $8.3B to $15.4B.",
-   "url": "https://www.pops4.com/boards/company/ADI",
-   "label": "Company card",
-   "as_of": "2026-12-01"
-  },
-  {
-   "kind": "Scored",
-   "text": "Esco Technologies filed $1.3B in revenue, inside the 80% range sealed before the answer: $1.1B to $1.4B.",
-   "url": "https://www.pops4.com/boards/company/ESE",
-   "label": "Company card",
-   "as_of": "2026-11-30"
-  },
-  {
-   "kind": "Scored",
-   "text": "Universal Technical Institute filed $897M in revenue, inside the 80% range sealed before the answer: $831M to $1.2B.",
-   "url": "https://www.pops4.com/boards/company/UTI",
-   "label": "Company card",
-   "as_of": "2026-11-30"
   },
   {
    "kind": "Brand Wars",
@@ -1685,7 +1685,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-03T15:54:27.409Z",
+ "updated": "2026-12-04T21:30:13.298Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
