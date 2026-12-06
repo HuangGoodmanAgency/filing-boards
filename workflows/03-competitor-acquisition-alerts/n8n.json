@@ -1,0 +1,179 @@
+{
+ "name": "Alerts when competitors announce acquisitions (SEC 8-K, Apify)",
+ "nodes": [
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "5 10-23 * * 1-5"
+      }
+     ]
+    }
+   },
+   "id": "305f0cd7-023a-4433-94a4-7521ae037c7c",
+   "name": "Schedule",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    0,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.apify.com/v2/acts/pops4~sec-deal-events-ipo-mergers-agreements/run-sync-get-dataset-items?timeout=300&format=json&clean=true",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={\"event_types\": [\"mergers_completed\", \"material_agreements\"], \"days\": 2, \"new_only\": true, \"min_revenue_usd\": 0, \"max_items\": 300}",
+    "options": {
+     "timeout": 300000
+    }
+   },
+   "id": "6e364087-7124-474c-97c4-acc443751adf",
+   "name": "M&A & IPO Deal Tracker (Apify)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    260,
+    0
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Apify API token"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": false,
+      "leftValue": "",
+      "typeValidation": "loose"
+     },
+     "conditions": [
+      {
+       "id": "ab836e49-ac1a-43d5-a8db-c5232e51c0b4",
+       "leftValue": "={{ $json.company }} {{ $json.what_the_filing_says }}",
+       "rightValue": "Competitor One|Competitor Two|Competitor Three",
+       "operator": {
+        "type": "string",
+        "operation": "regex"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "a49d1a65-9287-4849-a570-1a0d7b8986b1",
+   "name": "Competitors only",
+   "type": "n8n-nodes-base.filter",
+   "typeVersion": 2.2,
+   "position": [
+    520,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "post",
+    "select": "channel",
+    "channelId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "#competitors"
+    },
+    "text": "=*{{ $json.event_type }}* · {{ $json.company }} ({{ $json.ticker }}) · {{ $json.form }} item {{ $json.items }}\n{{ $json.what_the_filing_says }}\nFiled {{ $json.sec_accepted }} · <{{ $json.filing_url }}|SEC filing>",
+    "otherOptions": {}
+   },
+   "id": "35233f9d-7910-47c2-b89a-f1bf87f5c25a",
+   "name": "Alert",
+   "type": "n8n-nodes-base.slack",
+   "typeVersion": 2.3,
+   "position": [
+    780,
+    0
+   ],
+   "credentials": {
+    "slackApi": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Slack"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "content": "M&A & IPO Deal Tracker — New Deals & Financial Terms\nApify Store: https://apify.com/pops4/sec-deal-events-ipo-mergers-agreements  ($0.005 per event, $0.02 per deal-terms row; the start event is $0.00005 a run; no platform cost to you)\nCredential: HTTP Header Auth, name Authorization, value 'Bearer <your Apify API token>' (Apify Console > Settings > API & Integrations).\nHourly during EDGAR hours, new_only=true. Replace the regex in 'Competitors only' with your competitors' names (as they appear in SEC filings). The live feed delivers the event within minutes; detailed deal terms (fees, cash per share) follow in the deal_terms event type on its own daily schedule.",
+    "height": 240,
+    "width": 420
+   },
+   "id": "40d11149-ceac-4f2b-854c-6196f6c8e616",
+   "name": "Read me",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    0,
+    -300
+   ]
+  }
+ ],
+ "connections": {
+  "Schedule": {
+   "main": [
+    [
+     {
+      "node": "M&A & IPO Deal Tracker (Apify)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "M&A & IPO Deal Tracker (Apify)": {
+   "main": [
+    [
+     {
+      "node": "Competitors only",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Competitors only": {
+   "main": [
+    [
+     {
+      "node": "Alert",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "UTC"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": false
+ },
+ "tags": [
+  {
+   "name": "SEC filings"
+  },
+  {
+   "name": "Apify"
+  }
+ ]
+}

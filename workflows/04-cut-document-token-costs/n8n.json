@@ -1,0 +1,229 @@
+{
+ "name": "Reduce AI document-processing token costs (verify numbers first, Apify)",
+ "nodes": [
+  {
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "verify-tables",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "id": "c0a65403-894d-4225-9e79-a82835f53ca3",
+   "name": "Webhook: tables from your document parser",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "webhookId": "899dfd6b-0845-48c9-a304-004fff426709"
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.apify.com/v2/acts/pops4~verify-numbers-tables-and-paper-claims/run-sync-get-dataset-items?timeout=300&format=json&clean=true",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ check: 'table', tables: $json.body.tables, max_items: 100 }) }}",
+    "options": {
+     "timeout": 300000
+    }
+   },
+   "id": "42eaa766-7f3b-478e-b0e3-dfe157f626b2",
+   "name": "AI Token Saver (Apify)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    260,
+    0
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Apify API token"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "rules": {
+     "values": [
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "loose"
+        },
+        "conditions": [
+         {
+          "id": "492a4b35-6215-4fb4-9bcb-8db0f22bd094",
+          "leftValue": "={{ $json.status }}",
+          "rightValue": "holds",
+          "operator": {
+           "type": "string",
+           "operation": "equals"
+          }
+         }
+        ],
+        "combinator": "and"
+       },
+       "renameOutput": true,
+       "outputKey": "verified, no model needed"
+      },
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "loose"
+        },
+        "conditions": [
+         {
+          "id": "0868a08c-e744-40a8-a107-fd2979f0081d",
+          "leftValue": "={{ $json.status }}",
+          "rightValue": "holds",
+          "operator": {
+           "type": "string",
+           "operation": "notEquals"
+          }
+         }
+        ],
+        "combinator": "and"
+       },
+       "renameOutput": true,
+       "outputKey": "breaks or abstains: send to your model"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "id": "7b4bf191-c93e-48ce-9f66-e590267e4d47",
+   "name": "Did the arithmetic hold?",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    520,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://REPLACE_WITH_YOUR_MODEL_ENDPOINT",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ table: $json.input_name, what_broke: $json.result }) }}",
+    "options": {}
+   },
+   "id": "a2d7856c-2c59-4653-ae04-a36db75ea0f9",
+   "name": "Your model (only the rows code could not settle)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    780,
+    200
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "allIncomingItems",
+    "options": {}
+   },
+   "id": "56a8401a-7f59-46a2-b628-eda53945e11b",
+   "name": "Respond",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    1040,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "content": "AI Token Saver — 62% Fewer Tokens in Testing\nApify Store: https://apify.com/pops4/verify-numbers-tables-and-paper-claims  ($0.01 per check; the start event is $0.00005 a run; no platform cost to you)\nCredential: HTTP Header Auth, name Authorization, value 'Bearer <your Apify API token>' (Apify Console > Settings > API & Integrations).\nPOST {\"tables\":[{\"name\":\"...\",\"columns\":[[...],[...]]}]} from your parser to the webhook. Tables whose arithmetic holds go back verified with zero model tokens; only tables that break or abstain reach your model. In the House's controlled run this order used 62% fewer tokens for the same accuracy (one run of 30 questions).",
+    "height": 240,
+    "width": 420
+   },
+   "id": "43cb2b36-3c3b-4f40-a47a-00a3dcc4f509",
+   "name": "Read me",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    0,
+    -300
+   ]
+  }
+ ],
+ "connections": {
+  "Webhook: tables from your document parser": {
+   "main": [
+    [
+     {
+      "node": "AI Token Saver (Apify)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "AI Token Saver (Apify)": {
+   "main": [
+    [
+     {
+      "node": "Did the arithmetic hold?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Did the arithmetic hold?": {
+   "main": [
+    [
+     {
+      "node": "Respond",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Your model (only the rows code could not settle)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Your model (only the rows code could not settle)": {
+   "main": [
+    [
+     {
+      "node": "Respond",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "UTC"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": false
+ },
+ "tags": [
+  {
+   "name": "SEC filings"
+  },
+  {
+   "name": "Apify"
+  }
+ ]
+}

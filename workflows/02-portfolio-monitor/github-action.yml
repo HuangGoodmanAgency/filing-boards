@@ -1,0 +1,29 @@
+# Monitor every company in my portfolio
+# Copy this file to .github/workflows/ in your repository, add the secret APIFY_TOKEN (Settings > Secrets > Actions),
+# copy the folder 02-portfolio-monitor/ and shared/ from this repository, and the workflow commits a fresh CSV on every run.
+name: Monitor every company in my portfolio
+on:
+  schedule:
+    - cron: "0 14 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run the Apify Actor and write CSV
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: node shared/run-actor.mjs 02-portfolio-monitor
+      - name: Commit the results
+        run: |
+          git config user.name "filings-bot"
+          git config user.email "filings-bot@users.noreply.github.com"
+          git add 02-portfolio-monitor/output.csv 02-portfolio-monitor/output.json
+          git diff --cached --quiet || git commit -m "Monitor every company in my portfolio: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

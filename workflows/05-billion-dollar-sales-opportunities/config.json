@@ -1,0 +1,25 @@
+{
+ "actor": "pops4~sec-executive-appointments-and-departures",
+ "store": "https://apify.com/pops4/sec-executive-appointments-and-departures",
+ "title": "New Executive Leads — CEO, CFO & CMO Job Changes",
+ "price": "$0.005 per change",
+ "input": {
+  "days": 1,
+  "new_only": true,
+  "min_revenue_usd": 1000000000,
+  "max_items": 300
+ },
+ "csv_columns": [
+  "company",
+  "ticker",
+  "sector",
+  "revenue_usd",
+  "city",
+  "state",
+  "sec_accepted",
+  "people_named",
+  "what_the_filing_says",
+  "filing_url",
+  "company_card"
+ ]
+}
