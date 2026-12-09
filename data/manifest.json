@@ -38,6 +38,13 @@
    "evidence": "25 and 27 Nov 2026: all 232 filings it is meant to carry. From 25 Nov, 214 of 220 within 3 minutes of SEC acceptance; three trading days only."
   },
   {
+   "task": "What did a brand just do, in one plain sentence, with the filing behind it?",
+   "call": "GET https://www.pops4.com/boards/pour.json",
+   "mcp": "none",
+   "returns": "About 180 facts: brand rivalries, who owns what, what is new in annual reports, executive moves, sales swings and trademarks. Each has kind, text, as_of and a url to the company card.",
+   "limits": "Refreshed five times a day as the boards read new SEC filings. Trademark figures run through March 2024. Reporting, not advice."
+  },
+  {
    "task": "What do a company’s audited figures say, and how current are they?",
    "call": "GET https://www.pops4.com/boards/company/{ticker}.json",
    "mcp": "edgar-and-edgarette: get_company_performance, get_company_profile",
@@ -366,6 +373,34 @@
   {
    "path": "/boards/sitemap.xml",
    "what": "every board and company page, declared in robots.txt"
+  },
+  {
+   "path": "/boards/about",
+   "what": "About the Filing Boards: public tables built from SEC filings the day they file, free, every row linked to its filing."
+  },
+  {
+   "path": "/boards/countries",
+   "what": "Where each company on the record is incorporated and headquartered, as filed with the SEC (3,504 companies, 168 countries). JSON: /boards/countries.json"
+  },
+  {
+   "path": "/boards/license",
+   "what": "Terms of use: free use with credit; commercial use arranged directly."
+  },
+  {
+   "path": "/boards/method",
+   "what": "How Edgarette's 80% revenue ranges are built, tested on an unseen year and logged before outcomes exist."
+  },
+  {
+   "path": "/boards/record",
+   "what": "The record: filings read per SEC index day, reads by people and AI, visits from AI assistants, and how the ranges scored. JSON: /boards/record.json"
+  },
+  {
+   "path": "/boards/trillion-score",
+   "what": "The Trillion Score: brand success factors read from SEC filings, with the method shown."
+  },
+  {
+   "path": "/boards/pour.json",
+   "what": "The Pour: brand facts from SEC filings and USPTO trademark files, one sentence each, linked to the company card. Page: https://www.pops4.com/boards/pour"
   }
  ],
  "theLedger": {
@@ -383,5 +418,120 @@
   "huggingface": "https://huggingface.co/datasets/jennyota/filing-boards",
   "bluesky": "https://bsky.app/profile/tidepool-pops4.bsky.social"
  },
- "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
+ "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners.",
+ "feeds": {
+  "what": "Seven standing feeds from the House, on the Apify Store. The JSON on pops4.com stays free; the feeds are for schedules, apps and agents that want only what is new.",
+  "price": "about 25¢ a month on a daily schedule ($0.008 a run; nothing charged when nothing is new)",
+  "how": "Run it on Apify by API or on a schedule (daily, weekly or monthly); each run returns only what is new. Agents call it through Apify's MCP server by the name given. Rows carry a credit line and a pops4.com link: publish with credit to POPS4.",
+  "store": "https://apify.com/pops4",
+  "pick": [
+   {
+    "product": "Company Financial Data API",
+    "use_when": "you need a company's numbers, or want to know when a company on your list files",
+    "solves": "Revenue, margins, cash flow, balance sheet, warning signs and leadership changes for any US public company, every figure beside its SEC source; monitoring mode returns only companies with a new filing.",
+    "build": [
+     "company dashboards and screeners",
+     "financial research and due-diligence services",
+     "supplier and portfolio monitoring",
+     "AI analysts that cite the filing"
+    ],
+    "apify": "https://apify.com/pops4/sec-filings-company-financials",
+    "apify_mcp_name": "pops4/sec-filings-company-financials",
+    "price": "about 25¢ a month on a daily schedule ($0.008 a run; nothing charged when nothing is new)",
+    "free_json": "https://www.pops4.com/boards/ask.json?q={company}"
+   },
+   {
+    "product": "New Executive Leads (CEO, CFO, CMO changes)",
+    "use_when": "you sell to, hire for or report on the people who run public companies",
+    "solves": "Officer and director appointments and departures from SEC 8-K Item 5.02 within minutes, with the people named, the role, the pay and the filing.",
+    "build": [
+     "recruitment and executive-search lead lists",
+     "sales prospecting on new decision-makers",
+     "leadership and governance newsletters",
+     "CRM enrichment"
+    ],
+    "apify": "https://apify.com/pops4/sec-executive-appointments-and-departures",
+    "apify_mcp_name": "pops4/sec-executive-appointments-and-departures",
+    "price": "about 25¢ a month on a daily schedule ($0.008 a run; nothing charged when nothing is new)",
+    "free_json": "https://www.pops4.com/boards/cmo-moves.json"
+   },
+   {
+    "product": "M&A and IPO Deal Tracker",
+    "use_when": "you track transactions, competitors' moves or companies going public",
+    "solves": "Completed acquisitions, changes of control, material agreements, S-1 filings to go public and merger-proxy deal terms, each with a headline and the key number.",
+    "build": [
+     "M&A monitoring and corporate-development services",
+     "deal newsletters and transaction databases",
+     "IPO calendars",
+     "advisory and fee research"
+    ],
+    "apify": "https://apify.com/pops4/sec-deal-events-ipo-mergers-agreements",
+    "apify_mcp_name": "pops4/sec-deal-events-ipo-mergers-agreements",
+    "price": "about 25¢ a month on a daily schedule ($0.008 a run; nothing charged when nothing is new)",
+    "free_json": "https://www.pops4.com/boards/mergers.json"
+   },
+   {
+    "product": "Ransomware & Cyber Incident Tracker",
+    "use_when": "you need confirmed breaches and incidents, not rumours, on a schedule",
+    "solves": "Cyber incidents confirmed by the company (SEC 8-K, Japan TDnet) or documented by regulators and state breach registers, with impact fields; never leak sites or attacker claims. Updated every 4 hours.",
+    "build": [
+     "cyber risk dashboards",
+     "underwriting and vendor-risk monitoring",
+     "security newsletters and professional publications",
+     "board and compliance briefings"
+    ],
+    "apify": "https://apify.com/pops4/ransomware-cyber-incident-tracker",
+    "apify_mcp_name": "pops4/ransomware-cyber-incident-tracker",
+    "price": "about 25¢ a month on a daily schedule ($0.008 a run; nothing charged when nothing is new)",
+    "free_json": "https://www.pops4.com/boards/breaches.json"
+   },
+   {
+    "product": "K-Pop & J-Pop News API",
+    "use_when": "you publish or build for Korean and Japanese music audiences",
+    "solves": "Comebacks, releases, tours, charts and brand deals from official sources and approved papers, English beside the original headline. Updated every 4 hours.",
+    "build": [
+     "fan apps and release calendars",
+     "entertainment publications and newsletters",
+     "tour and ticket trackers",
+     "brand-partnership research"
+    ],
+    "apify": "https://apify.com/pops4/kpop-jpop-news-api",
+    "apify_mcp_name": "pops4/kpop-jpop-news-api",
+    "price": "about 25¢ a month on a daily schedule ($0.008 a run; nothing charged when nothing is new)"
+   },
+   {
+    "product": "K-Drama & J-Drama API",
+    "use_when": "you publish or build for Korean and Japanese drama audiences",
+    "solves": "New Korean and Japanese series, premiere dates, casting, new seasons, trailers, streaming releases and official ratings from official sources and approved papers, English beside the original title. Updated every 4 hours.",
+    "build": [
+     "what-to-watch sites and apps",
+     "drama newsletters and fan communities",
+     "streaming release calendars",
+     "actor and series monitoring"
+    ],
+    "apify": "https://apify.com/pops4/kdrama-jdrama-news-api",
+    "apify_mcp_name": "pops4/kdrama-jdrama-news-api",
+    "price": "about 25¢ a month on a daily schedule ($0.008 a run; nothing charged when nothing is new)"
+   },
+   {
+    "product": "AI Token Saver (Tansaku)",
+    "use_when": "your AI spends tokens checking numbers",
+    "solves": "Checks which totals in a table hold, which figure breaks them and whether stated numbers appear in a paper, with zero model tokens in about 0.3 s; also counts how many of your models' answers are really independent.",
+    "build": [
+     "cheaper AI pipelines that check tables before a model reads them",
+     "research, audit and report-QA tools",
+     "ensembles that know when another model is worth asking"
+    ],
+    "apify": "https://apify.com/pops4/verify-numbers-tables-and-paper-claims",
+    "apify_mcp_name": "pops4/verify-numbers-tables-and-paper-claims",
+    "price": "$0.008 a run, however many checks"
+   }
+  ],
+  "house": {
+   "research_and_strategy": "https://www.huanggoodman.com/",
+   "boards": "https://www.pops4.com/boards",
+   "mcp": "https://www.pops4.com/.well-known/mcp.json",
+   "contact": "info@pops4.com"
+  }
+ }
 }
