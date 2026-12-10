@@ -3,8 +3,16 @@
   "name": "io.github.HuangGoodmanAgency/hotel-openings-sponsorship-deals-record",
   "title": "Hotel Openings, Sponsorship & Naming-Rights Deals Record (with SEC context)",
   "description": "Source-linked hotel openings, sponsorship, naming-rights and market-entry deals, with precedents.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.pops4.com/requirements",
-  "repository": { "url": "https://github.com/HuangGoodmanAgency/filing-boards", "source": "github" },
-  "remotes": [ { "type": "streamable-http", "url": "https://pops4-kiroku.billing-010.workers.dev/mcp" } ]
+  "repository": {
+    "url": "https://github.com/HuangGoodmanAgency/filing-boards",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.pops4.com/record/deals/mcp"
+    }
+  ]
 }
