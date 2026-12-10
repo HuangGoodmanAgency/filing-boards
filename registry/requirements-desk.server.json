@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.HuangGoodmanAgency/commercial-intelligence-requirements-desk",
+  "title": "Commercial Intelligence & Requirements Desk: market research, precedents",
+  "description": "Describe a business need in plain words; get company, market and deal intelligence with precedents.",
+  "version": "1.1.0",
+  "websiteUrl": "https://www.pops4.com/requirements",
+  "repository": {
+    "url": "https://github.com/HuangGoodmanAgency/filing-boards",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.pops4.com/requirements/mcp"
+    }
+  ]
+}
