@@ -1,9 +1,14 @@
-# Publish this repository's server.json to the official MCP Registry (registry.modelcontextprotocol.io).
-# Runs only when started by hand (Actions tab -> "Publish to MCP Registry" -> Run workflow, or `gh workflow run`).
+# Publish a server file from this repository to the official MCP Registry (registry.modelcontextprotocol.io).
+# Runs only when started by hand (Actions tab -> "Publish to MCP Registry" -> Run workflow, or `gh workflow run publish-mcp.yml -f file=...`).
 # Signs in with GitHub's own OIDC identity for this repository: no password, token or code is stored anywhere.
 name: Publish to MCP Registry
 on:
   workflow_dispatch:
+    inputs:
+      file:
+        description: "Server file to publish (default server.json)"
+        required: false
+        default: "server.json"
 permissions:
   id-token: write
   contents: read
@@ -14,8 +19,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install mcp-publisher
         run: curl -sSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
-      - name: Check server.json
-        run: cat server.json
+      - name: Use the chosen server file
+        env:
+          FILE: ${{ inputs.file }}
+        run: |
+          case "$FILE" in server.json|registry/*.server.json) ;; *) echo "not allowed: $FILE"; exit 1;; esac
+          if [ "$FILE" != "server.json" ]; then cp "$FILE" server.json; fi
+          cat server.json
       - name: Sign in (GitHub OIDC)
         run: ./mcp-publisher login github-oidc
       - name: Publish
