@@ -232,6 +232,24 @@
    "as_of": "2026-12-03"
   },
   {
+   "id": "f-1vorz1h",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1vorz1h",
+   "kind": "Why sales moved",
+   "text": "Aerie revenue rose 22% on more traffic and higher prices, while American Eagle slipped 2% on weaker stores",
+   "url": "https://www.pops4.com/boards/company/AEO",
+   "label": "See why sales moved",
+   "as_of": "2026-12-04"
+  },
+  {
+   "id": "f-0z1u2gv",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0z1u2gv",
+   "kind": "Why sales moved",
+   "text": "China natural gas sales nearly tripled, covering no HRS product sales and zero Waste to Energy revenue",
+   "url": "https://www.pops4.com/boards/company/CETY",
+   "label": "See why sales moved",
+   "as_of": "2026-12-04"
+  },
+  {
    "id": "f-0xfkmjm",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0xfkmjm",
    "kind": "Why sales moved",
@@ -255,6 +273,15 @@
    "kind": "Why sales moved",
    "text": "PC price increases lifted Personal Systems 14.1% as units fell 10.9%. Printing slipped 1.3%.",
    "url": "https://www.pops4.com/boards/company/HPQ",
+   "label": "See why sales moved",
+   "as_of": "2026-12-04"
+  },
+  {
+   "id": "f-17obo5t",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-17obo5t",
+   "kind": "Why sales moved",
+   "text": "A weaker EMEA wholesale business outweighed Americas wholesale gains, leaving Q3 revenue down 1%",
+   "url": "https://www.pops4.com/boards/company/PVH",
    "label": "See why sales moved",
    "as_of": "2026-12-04"
   },
@@ -313,33 +340,6 @@
    "as_of": "2026-12-03"
   },
   {
-   "id": "f-03lg2i7",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-03lg2i7",
-   "kind": "Why sales moved",
-   "text": "More shopper trips at existing stores drove 25.4% sales growth, and new stores added $102.9M",
-   "url": "https://www.pops4.com/boards/company/FIVE",
-   "label": "See why sales moved",
-   "as_of": "2026-12-03"
-  },
-  {
-   "id": "f-1bbox3j",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1bbox3j",
-   "kind": "Why sales moved",
-   "text": "Foodservice gains nearly offset a Retail slide as volume fell 4.5%; sales slipped 0.4% to $12.1B",
-   "url": "https://www.pops4.com/boards/company/HRL",
-   "label": "See why sales moved",
-   "as_of": "2026-12-03"
-  },
-  {
-   "id": "f-0x8sw9t",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0x8sw9t",
-   "kind": "Why sales moved",
-   "text": "Revenue rose 4% as work ramped up on existing and new contracts, helped by the SilverEdge acquisition",
-   "url": "https://www.pops4.com/boards/company/SAIC",
-   "label": "See why sales moved",
-   "as_of": "2026-12-03"
-  },
-  {
    "id": "f-1qxw3y3",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1qxw3y3",
    "kind": "Just filed",
@@ -367,22 +367,13 @@
    "as_of": "2026-12-02"
   },
   {
-   "id": "f-1z09o95",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1z09o95",
+   "id": "f-04k0kkp",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-04k0kkp",
    "kind": "Just filed",
-   "text": "Marinemax filed a completed deal or change of control on 1 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1057060/000119312526483675/0001193125-26-483675-index.htm",
+   "text": "STERIS filed a completed deal or change of control on 9 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1757898/000119312526492126/0001193125-26-492126-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-01"
-  },
-  {
-   "id": "f-0cljmxs",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0cljmxs",
-   "kind": "Just filed",
-   "text": "Ford filed restructuring or exit costs on 1 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000197/0000037996-26-000197-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-09"
   },
   {
    "id": "f-19oe77q",
@@ -403,13 +394,13 @@
    "as_of": "2026-12-03"
   },
   {
-   "id": "f-0i742f4",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0i742f4",
+   "id": "f-1aip3nq",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1aip3nq",
    "kind": "Just filed",
-   "text": "CHS filed an officer or director change on 7 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/823277/000082327726000044/0000823277-26-000044-index.htm",
+   "text": "Playtika filed restructuring or exit costs on 2 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828016/000182801626000059/0001828016-26-000059-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-07"
+   "as_of": "2026-12-02"
   },
   {
    "id": "f-02s0m80",
@@ -419,6 +410,15 @@
    "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/0000004904-26-000074-index.htm",
    "label": "The filing",
    "as_of": "2026-12-08"
+  },
+  {
+   "id": "f-08h5qn0",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-08h5qn0",
+   "kind": "Just filed",
+   "text": "Modine Manufacturing filed an officer or director change on 9 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/0001104659-26-135799-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-09"
   },
   {
    "id": "f-0bg6wyq",
@@ -439,13 +439,40 @@
    "as_of": "2026-12-08"
   },
   {
-   "id": "f-12rpryk",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-12rpryk",
+   "id": "f-00lvmlj",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-00lvmlj",
    "kind": "Just filed",
-   "text": "Clean Harbors filed an officer or director change on 7 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/822818/000082281826000050/0000822818-26-000050-index.htm",
+   "text": "Nvidia filed an officer or director change on 9 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-07"
+   "as_of": "2026-12-09"
+  },
+  {
+   "id": "f-1dom9dc",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1dom9dc",
+   "kind": "Scored",
+   "text": "The Cooper Companies filed $4.2B in revenue, inside the 80% range sealed before the answer: $3.9B to $4.6B.",
+   "url": "https://www.pops4.com/boards/company/COO",
+   "label": "Company card",
+   "as_of": "2026-12-10"
+  },
+  {
+   "id": "f-18bwqpg",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-18bwqpg",
+   "kind": "Scored",
+   "text": "Dlh Holdings filed $209M in revenue, outside the 80% range sealed before the answer: $221M to $433M.",
+   "url": "https://www.pops4.com/boards/company/DLHC",
+   "label": "Company card",
+   "as_of": "2026-12-10"
+  },
+  {
+   "id": "f-1656e1z",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1656e1z",
+   "kind": "Scored",
+   "text": "Jack In The Box filed $1.1B in revenue, outside the 80% range sealed before the answer: $1.1B to $1.7B.",
+   "url": "https://www.pops4.com/boards/company/JACK",
+   "label": "Company card",
+   "as_of": "2026-12-10"
   },
   {
    "id": "f-1dqvxzt",
@@ -473,33 +500,6 @@
    "url": "https://www.pops4.com/boards/company/SIF",
    "label": "Company card",
    "as_of": "2026-12-09"
-  },
-  {
-   "id": "f-03cvb3l",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-03cvb3l",
-   "kind": "Scored",
-   "text": "HP filed $60.5B in revenue, outside the 80% range sealed before the answer: $47.9B to $58.9B.",
-   "url": "https://www.pops4.com/boards/company/HPQ",
-   "label": "Company card",
-   "as_of": "2026-12-07"
-  },
-  {
-   "id": "f-1ie7lfz",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1ie7lfz",
-   "kind": "Scored",
-   "text": "Hormel Foods filed $12.1B in revenue, inside the 80% range sealed before the answer: $10.8B to $12.7B.",
-   "url": "https://www.pops4.com/boards/company/HRL",
-   "label": "Company card",
-   "as_of": "2026-12-04"
-  },
-  {
-   "id": "f-06iz6ba",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-06iz6ba",
-   "kind": "Scored",
-   "text": "Blue Bird filed $1.8B in revenue, inside the 80% range sealed before the answer: $1.4B to $2.0B.",
-   "url": "https://www.pops4.com/boards/company/BLBD",
-   "label": "Company card",
-   "as_of": "2026-12-03"
   },
   {
    "id": "f-06o7of3",
@@ -2073,7 +2073,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-10T02:45:37.700Z",
+ "updated": "2026-12-11T06:37:44.447Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
