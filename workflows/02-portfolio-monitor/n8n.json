@@ -1,0 +1,136 @@
+{
+ "name": "Monitor every company in my portfolio (SEC filings, Apify)",
+ "nodes": [
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "0 14 * * 1-5"
+      }
+     ]
+    }
+   },
+   "id": "f1a10ade-7dcf-47c6-83d2-d6ab8dd11eee",
+   "name": "Schedule",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    0,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.apify.com/v2/acts/pops4~sec-filings-company-financials/run-sync-get-dataset-items?timeout=300&format=json&clean=true",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={\"mode\": \"company_financials\", \"companies\": [\"AAPL\", \"MSFT\", \"JNJ\", \"PG\", \"KO\", \"XOM\", \"JPM\", \"BRK-B\"], \"include_filings\": true, \"include_peers\": false, \"new_only\": true, \"max_items\": 200}",
+    "options": {
+     "timeout": 300000
+    }
+   },
+   "id": "64267a7f-113c-40b8-a6ee-6cc6500d1706",
+   "name": "Company Financial Data API (Apify)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    260,
+    0
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Apify API token"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "post",
+    "select": "channel",
+    "channelId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "#portfolio"
+    },
+    "text": "=*{{ $json.company }}* ({{ $json.ticker }}) filed something new. Revenue {{ $json.revenue_usd }} ({{ $json.revenue_growth_1y_pct }}% y/y), operating margin {{ $json.operating_margin_pct }}%, free cash flow {{ $json.free_cash_flow_usd }}. Warning signs: {{ $json.health_warning_signs }}. Growth profile: {{ $json.growth_profile_plain }}.\nSources: {{ $json.company_card }}",
+    "otherOptions": {}
+   },
+   "id": "593e6097-2b9e-4582-91b7-ee4c0c4722ea",
+   "name": "Post companies with new filings",
+   "type": "n8n-nodes-base.slack",
+   "typeVersion": 2.3,
+   "position": [
+    520,
+    0
+   ],
+   "credentials": {
+    "slackApi": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Slack"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "content": "Company Financial Data API — 60 Metrics, One Search\nApify Store: https://apify.com/pops4/sec-filings-company-financials  ($0.004 per company; the start event is $0.00005 a run; no platform cost to you)\nCredential: HTTP Header Auth, name Authorization, value 'Bearer <your Apify API token>' (Apify Console > Settings > API & Integrations).\nPut your holdings in the companies list (tickers, names or websites). With new_only=true a run returns, and charges, only companies whose newest SEC filing changed since the last run. 14:00 UTC weekdays follows the boards' 13:15 UTC rebuild.",
+    "height": 240,
+    "width": 420
+   },
+   "id": "d039c8d3-c79e-4718-a0aa-e0f26a4eb61f",
+   "name": "Read me",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    0,
+    -300
+   ]
+  }
+ ],
+ "connections": {
+  "Schedule": {
+   "main": [
+    [
+     {
+      "node": "Company Financial Data API (Apify)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Company Financial Data API (Apify)": {
+   "main": [
+    [
+     {
+      "node": "Post companies with new filings",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "UTC"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": false
+ },
+ "tags": [
+  {
+   "name": "SEC filings"
+  },
+  {
+   "name": "Apify"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "check": "table",
+  "input_name": "Segment revenue FY2024-FY2026 (USD m): Americas, Europe, Asia Pacific, Total",
+  "status": "relations found",
+  "result": {
+   "runs": "down",
+   "witnesses": 3,
+   "exact_relations": [
+    {
+     "total": 3,
+     "parts": [
+      0,
+      1,
+      2
+     ],
+     "how": "sum of parts",
+     "holds_in": 3,
+     "breaks_in": 0
+    }
+   ],
+   "measured_relations": [],
+   "look_at": [],
+   "odd_rows": [],
+   "worked_out": [],
+   "counts": {
+    "figures": 12,
+    "agree_with_an_exact_law": 12,
+    "not_spoken_for": 0
+   },
+   "status": "relations found",
+   "model_calls": 0,
+   "caution": "Agreement inside a table is not proof that it is true. No printed figure was changed."
+  },
+  "model_calls": 0,
+  "caution": "Agreement inside a table is not proof that it is true. No printed figure was changed.",
+  "checked_at": "2026-12-06T15:46:15.699Z",
+  "served_by": "Tansaku, pops4.com (deterministic; no language model)"
+ },
+ {
+  "check": "table",
+  "input_name": "Headcount by site, three years, one figure missing",
+  "status": "relations found",
+  "result": {
+   "runs": "down",
+   "witnesses": 3,
+   "exact_relations": [
+    {
+     "total": 3,
+     "parts": [
+      0,
+      1,
+      2
+     ],
+     "how": "sum of parts",
+     "holds_in": 2,
+     "breaks_in": 0
+    }
+   ],
+   "measured_relations": [],
+   "look_at": [],
+   "odd_rows": [],
+   "worked_out": [
+    {
+     "row": 2,
+     "column": 1,
+     "value": 440,
+     "laws": 1,
+     "strength": "one law only"
+    }
+   ],
+   "counts": {
+    "figures": 11,
+    "agree_with_an_exact_law": 0,
+    "not_spoken_for": 11
+   },
+   "status": "relations found",
+   "model_calls": 0,
+   "caution": "Agreement inside a table is not proof that it is true. No printed figure was changed."
+  },
+  "model_calls": 0,
+  "caution": "Agreement inside a table is not proof that it is true. No printed figure was changed.",
+  "checked_at": "2026-12-06T15:46:15.770Z",
+  "served_by": "Tansaku, pops4.com (deterministic; no language model)"
+ },
+ {
+  "check": "table",
+  "input_name": "A statement whose total does not add",
+  "status": "abstains",
+  "result": {
+   "runs": "down",
+   "witnesses": 2,
+   "exact_relations": [],
+   "measured_relations": [],
+   "look_at": [],
+   "odd_rows": [],
+   "worked_out": [],
+   "counts": {
+    "figures": 8,
+    "agree_with_an_exact_law": 0,
+    "not_spoken_for": 8
+   },
+   "status": "abstains",
+   "model_calls": 0,
+   "caution": "Agreement inside a table is not proof that it is true. No printed figure was changed."
+  },
+  "model_calls": 0,
+  "caution": "Agreement inside a table is not proof that it is true. No printed figure was changed.",
+  "checked_at": "2026-12-06T15:46:15.817Z",
+  "served_by": "Tansaku, pops4.com (deterministic; no language model)"
+ }
+]

@@ -1,0 +1,230 @@
+{
+ "name": "Monitor every company in my portfolio (SEC filings, Apify)",
+ "flow": [
+  {
+   "id": 1,
+   "module": "http:ActionSendData",
+   "version": 3,
+   "parameters": {
+    "handleErrors": false,
+    "useNewZLibDeCompress": true
+   },
+   "mapper": {
+    "url": "https://api.apify.com/v2/acts/pops4~sec-filings-company-financials/run-sync-get-dataset-items?timeout=300&format=json&clean=true",
+    "method": "post",
+    "headers": [
+     {
+      "name": "Authorization",
+      "value": "Bearer {{var.APIFY_TOKEN}}"
+     },
+     {
+      "name": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "qs": [],
+    "bodyType": "raw",
+    "contentType": "application/json",
+    "data": "{\"mode\": \"company_financials\", \"companies\": [\"AAPL\", \"MSFT\", \"JNJ\", \"PG\", \"KO\", \"XOM\", \"JPM\", \"BRK-B\"], \"include_filings\": true, \"include_peers\": false, \"new_only\": true, \"max_items\": 200}",
+    "parseResponse": true,
+    "timeout": "300",
+    "shareCookies": false,
+    "ca": "",
+    "rejectUnauthorized": true,
+    "followRedirect": true,
+    "useQuerystring": false,
+    "gzip": true,
+    "useMtls": false,
+    "followAllRedirects": false
+   },
+   "metadata": {
+    "designer": {
+     "x": 0,
+     "y": 0
+    },
+    "restore": {
+     "expect": {
+      "method": {
+       "mode": "chose",
+       "label": "POST"
+      },
+      "headers": {
+       "mode": "chose"
+      },
+      "qs": {
+       "mode": "chose"
+      },
+      "bodyType": {
+       "label": "Raw"
+      },
+      "contentType": {
+       "label": "JSON (application/json)"
+      }
+     }
+    },
+    "expect": [
+     {
+      "name": "url",
+      "type": "url",
+      "label": "URL",
+      "required": true
+     },
+     {
+      "name": "method",
+      "type": "select",
+      "label": "Method",
+      "required": true
+     },
+     {
+      "name": "headers",
+      "type": "array",
+      "label": "Headers"
+     },
+     {
+      "name": "qs",
+      "type": "array",
+      "label": "Query String"
+     },
+     {
+      "name": "bodyType",
+      "type": "select",
+      "label": "Body type"
+     },
+     {
+      "name": "parseResponse",
+      "type": "boolean",
+      "label": "Parse response",
+      "required": true
+     },
+     {
+      "name": "timeout",
+      "type": "uinteger",
+      "label": "Timeout"
+     },
+     {
+      "name": "contentType",
+      "type": "select",
+      "label": "Content type"
+     },
+     {
+      "name": "data",
+      "type": "buffer",
+      "label": "Request content"
+     }
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "module": "builtin:BasicFeeder",
+   "version": 1,
+   "parameters": {},
+   "mapper": {
+    "array": "{{1.data}}"
+   },
+   "metadata": {
+    "designer": {
+     "x": 300,
+     "y": 0
+    },
+    "restore": {
+     "expect": {
+      "array": {
+       "mode": "edit"
+      }
+     }
+    },
+    "expect": [
+     {
+      "name": "array",
+      "type": "array",
+      "label": "Array",
+      "mode": "edit",
+      "spec": []
+     }
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "module": "slack:CreateMessage",
+   "version": 4,
+   "parameters": {
+    "__IMTCONN__": null
+   },
+   "mapper": {
+    "text": "{{2.company}} ({{2.ticker}}) has a new filing. Revenue {{2.revenue_usd}}, operating margin {{2.operating_margin_pct}}%, warning signs: {{2.health_warning_signs}}. {{2.company_card}}",
+    "channel": "REPLACE_WITH_CHANNEL_ID",
+    "channelType": "public",
+    "parseLinks": true
+   },
+   "metadata": {
+    "designer": {
+     "x": 600,
+     "y": 0
+    },
+    "restore": {
+     "parameters": {
+      "__IMTCONN__": {
+       "label": "My Slack connection",
+       "data": {
+        "scoped": "true",
+        "connection": "slack2"
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "__IMTCONN__",
+      "type": "account",
+      "label": "Connection",
+      "required": true
+     }
+    ],
+    "expect": [
+     {
+      "name": "channel",
+      "type": "text",
+      "label": "Channel ID",
+      "required": true
+     },
+     {
+      "name": "text",
+      "type": "text",
+      "label": "Text"
+     }
+    ]
+   }
+  }
+ ],
+ "metadata": {
+  "instant": false,
+  "version": 1,
+  "scenario": {
+   "roundtrips": 1,
+   "maxErrors": 3,
+   "autoCommit": true,
+   "autoCommitTriggerLast": true,
+   "sequential": false,
+   "slots": null,
+   "confidential": false,
+   "dataloss": false,
+   "dlq": false,
+   "freshVariables": false
+  },
+  "designer": {
+   "orphans": []
+  },
+  "zone": "eu1.make.com",
+  "notes": [
+   {
+    "moduleIds": [
+     1
+    ],
+    "content": "Schedule every weekday at 14:00 UTC. Edit the companies list in module 1. Set APIFY_TOKEN. $0.004 per company",
+    "isFilterNote": false
+   }
+  ]
+ }
+}

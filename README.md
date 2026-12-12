@@ -196,6 +196,10 @@ Because the header is small, **every filing is read every day** rather than a sa
 pass opens the full document only for filings that land on a board, and takes one verbatim
 sentence from the press release exhibit. A third pass caches company facts per filer.
 
+## Ready-made automations
+
+Six schedules that run the POPS4 Apify Actors and deliver a morning list, an alert or a sheet: newly appointed CFOs every morning, a portfolio monitor, competitor acquisition alerts, number checks before an AI model reads a document, sales opportunities at billion-dollar companies, and company financials in Google Sheets. Each has an n8n export, a Make blueprint and a GitHub Actions file: [workflows/](workflows/).
+
 ## Also available
 
 - **JSON and CSV per board** — in `data/`, and live at `https://www.pops4.com/boards/<board>.json`
