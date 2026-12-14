@@ -21,6 +21,18 @@ Facts are made by software from public filings and USPTO trademark files. Tradem
 
 ---
 
+## Civil, engineering and logistics
+
+**https://www.pops4.com/civil** — 229 listed US construction, engineering, materials and logistics companies (grouped by SEC SIC code), with live SEC events, the largest new federal construction, engineering and logistics contract awards (USAspending.gov), rankings (Trillion Score, operating margin, revenue growth) and links to every company card.
+
+| File | What it holds |
+|---|---|
+| `data/civil-companies.csv`, `data/civil-companies.json` | Each company: name, ticker, CIK, exchange, group, SEC industry, Trillion Score, odds of outgrowing its field, rank in field, fiscal year, revenue, operating margin, revenue growth, company page |
+
+Live copies: https://www.pops4.com/civil.csv and https://www.pops4.com/civil.json. Daily feed of new contract awards joined to the winner's parent company and its SEC figures: https://apify.com/pops4/construction-contract-awards. Reporting, not investment advice.
+
+---
+
 ## What this is
 
 When a public company has something material happen — a cybersecurity incident, a completed

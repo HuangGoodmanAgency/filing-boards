@@ -1,0 +1,230 @@
+name,ticker,cik,exchange,group,industry,sic,trillion_score,odds_thrive_pct,field_rank,fiscal_year_end,revenue_usd,operating_margin,revenue_growth_per_year,company_page
+BOXABL Inc.,BXBL,1906364,Nasdaq,Civil and heavy construction,General building contractors,1520,,,,2025-12-31,,,,https://www.pops4.com/boards/company/BXBL
+FBS Global Ltd,FBGL,1938534,Nasdaq,Civil and heavy construction,General building contractors,1520,,,,2025-12-31,25860705,-0.07466702860575533,0.15404140772684083,https://www.pops4.com/boards/company/FBGL
+GEO GROUP INC,GEO,923796,NYSE,Civil and heavy construction,General building contractors,1520,469,32,2 of 4,2025-12-31,2631549000,0.09784731350242766,0.03917488472492425,https://www.pops4.com/boards/company/GEO
+"Installed Building Products, Inc.",IBP,1580905,NYSE,Civil and heavy construction,General building contractors,1520,671,65,1 of 4,2025-12-31,2970800000,0.13006597549481622,0.10834117720518477,https://www.pops4.com/boards/company/IBP
+LENNAR CORP /NEW/,LEN,920760,NYSE,Civil and heavy construction,General building contractors,1520,,,,2025-11-30,34186934000,,0.059497374020639704,https://www.pops4.com/boards/company/LEN
+OneConstruction Group Ltd,ONEG,2030834,Nasdaq,Civil and heavy construction,General building contractors,1520,446,28,4 of 4,2026-03-31,49358000,-0.25594635114875,-0.032445255644001914,https://www.pops4.com/boards/company/ONEG
+SPRINGVIEW HOLDINGS LTD,SPHL,2002236,Nasdaq,Civil and heavy construction,General building contractors,1520,,,,2025-12-31,7808860,-0.31779722008078004,0.02666492770902562,https://www.pops4.com/boards/company/SPHL
+"DirectBooking Technology Co., Ltd.",ZDAI,1966678,Nasdaq,Civil and heavy construction,Nonresidential building contractors,1540,,,,2026-03-31,8935021,-1.536613847913732,-0.03915900480326606,https://www.pops4.com/boards/company/ZDAI
+TUTOR PERINI CORP,TPC,77543,NYSE,Civil and heavy construction,Nonresidential building contractors,1540,457,30,3 of 4,2025-12-31,5543039000,0.041847261042182816,0.04535710605108001,https://www.pops4.com/boards/company/TPC
+Cardinal Infrastructure Group Inc.,CDNL,2079999,Nasdaq,Civil and heavy construction,Heavy construction (not buildings),1600,,,,2025-12-31,456045369,0.08859734084921714,0.35598274043194156,https://www.pops4.com/boards/company/CDNL
+"Construction Partners, Inc.",ROAD,1718227,Nasdaq,Civil and heavy construction,Heavy construction (not buildings),1600,583,50,2 of 10,2026-09-30,3674112000,0.0819196584099777,0.2961717153961425,https://www.pops4.com/boards/company/ROAD
+Ferrovial N.V.,FER,1468522,Nasdaq,Civil and heavy construction,Heavy construction (not buildings),1600,,,,2025-12-31,9627000000,,0.08431170666123733,https://www.pops4.com/boards/company/FER
+FLUOR CORP,FLR,1124198,NYSE,Civil and heavy construction,Heavy construction (not buildings),1600,380,20,9 of 10,2025-12-31,15503000000,-0.024382377604334645,0.0229838989310045,https://www.pops4.com/boards/company/FLR
+GRANITE CONSTRUCTION INC,GVA,861459,NYSE,Civil and heavy construction,Heavy construction (not buildings),1600,509,38,6 of 10,2025-12-31,4424379000,0.06383856355886329,0.06020105161869571,https://www.pops4.com/boards/company/GVA
+JACOBS SOLUTIONS INC.,J,52988,NYSE,Civil and heavy construction,Heavy construction (not buildings),1600,551,45,4 of 10,2026-10-02,15776851000,0.048788570038469654,0.12671821419397578,https://www.pops4.com/boards/company/J
+"KBR, INC.",KBR,1357615,NYSE,Civil and heavy construction,Heavy construction (not buildings),1600,526,41,5 of 10,2026-01-02,7786000000,0.09992293860775751,0.014870438204608538,https://www.pops4.com/boards/company/KBR
+Orion Group Holdings Inc,ORN,1402829,NYSE,Civil and heavy construction,Heavy construction (not buildings),1600,453,29,7 of 10,2025-12-31,852260000,0.017143829347851594,0.09108702717376849,https://www.pops4.com/boards/company/ORN
+Shimmick Corp,SHIM,1887944,Nasdaq,Civil and heavy construction,Heavy construction (not buildings),1600,443,28,8 of 10,2026-01-02,492844000,-0.03936539757002216,-0.09439168069961668,https://www.pops4.com/boards/company/SHIM
+"SOLV Energy, Inc.",MWH,2065636,Nasdaq,Civil and heavy construction,Heavy construction (not buildings),1600,,,,,,,,https://www.pops4.com/boards/company/MWH
+"Southland Holdings, Inc.",SLND,1883814,NYSE,Civil and heavy construction,Heavy construction (not buildings),1600,361,18,10 of 10,2025-12-31,772168000,-0.280874110297241,-0.11855640661712341,https://www.pops4.com/boards/company/SLND
+"STERLING INFRASTRUCTURE, INC.",STRL,874238,Nasdaq,Civil and heavy construction,Heavy construction (not buildings),1600,639,60,1 of 10,2025-12-31,2490049000,0.1630152659646457,0.1518897328204447,https://www.pops4.com/boards/company/STRL
+DYCOM INDUSTRIES INC,DY,67215,NYSE,Civil and heavy construction,"Water, sewer, pipeline and power lines",1623,,,,2026-01-31,5545912000,,0.15346462071867295,https://www.pops4.com/boards/company/DY
+Energy Services of America CORP,ESOA,1357971,Nasdaq,Civil and heavy construction,"Water, sewer, pipeline and power lines",1623,485,34,3 of 4,2025-09-30,411001373,0.010256591040633823,0.3534963506975226,https://www.pops4.com/boards/company/ESOA
+"ITG, Inc./DE/",ITG,2110117,Nasdaq,Civil and heavy construction,"Water, sewer, pipeline and power lines",1623,,,,,,,,https://www.pops4.com/boards/company/ITG
+MASTEC INC,MTZ,15615,NYSE,Civil and heavy construction,"Water, sewer, pipeline and power lines",1623,,,,2025-12-31,14299171000,,0.15800814025348875,https://www.pops4.com/boards/company/MTZ
+MYR GROUP INC.,MYRG,700923,Nasdaq,Civil and heavy construction,"Water, sewer, pipeline and power lines",1623,446,28,4 of 4,2025-12-31,3657889000,0.045619755000766836,0.1000108318289259,https://www.pops4.com/boards/company/MYRG
+PREFORMED LINE PRODUCTS CO,PLPC,80035,Nasdaq,Civil and heavy construction,"Water, sewer, pipeline and power lines",1623,591,52,1 of 4,2025-12-31,669338000,0.08237243365833107,0.06647627136176171,https://www.pops4.com/boards/company/PLPC
+Primoris Services Corp,PRIM,1361538,NYSE,Civil and heavy construction,"Water, sewer, pipeline and power lines",1623,515,39,2 of 4,2025-12-31,7574900000,0.05432414949372269,0.2131114379856771,https://www.pops4.com/boards/company/PRIM
+Rantizo,RNTZ,1991261,Nasdaq,Civil and heavy construction,"Water, sewer, pipeline and power lines",1623,,,,2025-12-31,12949000,-0.19569078693335393,0.10406725395428862,https://www.pops4.com/boards/company/RNTZ
+"Ameresco, Inc.",AMRC,1488139,NYSE,Civil and heavy construction,Specialty trade contractors,1700,,,,2024-12-31,1769928000,0.06144035237591586,0.14430039421031315,https://www.pops4.com/boards/company/AMRC
+ARGAN INC,AGX,100591,NYSE,Civil and heavy construction,Specialty trade contractors,1700,565,47,3 of 12,2026-01-31,944606000,0.1426001952136658,0.16695560469939008,https://www.pops4.com/boards/company/AGX
+Brookfield Business Corp,BBUC,1654795,NYSE,Civil and heavy construction,Specialty trade contractors,1700,,,,2025-12-31,27457000000,,-0.12381243610137815,https://www.pops4.com/boards/company/BBUC
+CEMTREX INC,CETX,1435064,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,574,49,2 of 12,2025-09-30,76488088,0.006665430047094392,0.15398784788446962,https://www.pops4.com/boards/company/CETX
+"Concrete Pumping Holdings, Inc.",BBCP,1703956,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,534,42,5 of 12,2025-10-31,392867000,0.10571262030152698,0.056101369532585155,https://www.pops4.com/boards/company/BBCP
+Founder Group Ltd,FGL,1989930,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,,,,2025-12-31,120697610,,0.23860320725849138,https://www.pops4.com/boards/company/FGL
+Legence Corp.,LGN,2052568,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,,,,2025-12-31,2550491000,0.02414515479568444,0.2564622188327641,https://www.pops4.com/boards/company/LGN
+"Limbach Holdings, Inc.",LMB,1606163,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,514,39,6 of 12,2025-12-31,646804000,0.07645902004316608,0.07168316368039385,https://www.pops4.com/boards/company/LMB
+Masonglory Ltd,FFTT,2020228,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,,,,2026-03-31,23555839,-0.33170786232661886,0.43606070413262765,https://www.pops4.com/boards/company/FFTT
+MATRIX SERVICE CO,MTRX,866273,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,347,17,12 of 12,2026-06-30,873632000,-0.01100921211677228,0.054041139196803645,https://www.pops4.com/boards/company/MTRX
+Phoenix Asia Holdings Ltd,PHOE,2035709,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,,,,2026-03-31,7205749,-0.16790981756372586,0.47860141575130966,https://www.pops4.com/boards/company/PHOE
+PMA Graphene Technology Group Inc.,PMA,1956166,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,362,18,11 of 12,2026-03-31,14628290,-0.37410797844450716,0.00421943630723165,https://www.pops4.com/boards/company/PMA
+POWERBANK Corp,POWB,2011053,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,,,,2026-06-30,27410000,-0.8259029551258664,0.14209835286946393,https://www.pops4.com/boards/company/POWB
+Skyline Builders Group Holding Ltd,CRMN,2031009,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,480,33,9 of 12,2026-03-31,50111828,-0.24112526886865912,0.039945200551006144,https://www.pops4.com/boards/company/CRMN
+"SolarMax Technology, Inc.",SMXT,1519472,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,494,36,8 of 12,2025-12-31,90982535,-0.06920309485771088,0.2670730937000032,https://www.pops4.com/boards/company/SMXT
+SunPower Inc.,SPWR,1838987,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,598,53,1 of 12,2025-12-28,300000000,-0.08977,0.6546387144519732,https://www.pops4.com/boards/company/SPWR
+Sunrun Inc.,RUN,1469367,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,497,36,7 of 12,2025-12-31,2956997000,-0.04265442271331354,0.16415110338886296,https://www.pops4.com/boards/company/RUN
+WF International Ltd.,WXM,1979610,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,463,31,10 of 12,2025-09-30,13397793,-0.21432544897506628,0.05782734541909651,https://www.pops4.com/boards/company/WXM
+Zeo Energy Corp.,ZEO,1865506,Nasdaq,Civil and heavy construction,Specialty trade contractors,1700,,,,2025-12-31,69349938,-0.29606561436291406,-0.20474640893574203,https://www.pops4.com/boards/company/ZEO
+COMFORT SYSTEMS USA INC,FIX,1035983,NYSE,Civil and heavy construction,Electrical work,1731,419,25,4 of 4,2025-12-31,9101641000,0.14443428388353266,0.311797554089682,https://www.pops4.com/boards/company/FIX
+"EMCOR Group, Inc.",EME,105634,NYSE,Civil and heavy construction,Electrical work,1731,426,26,3 of 4,2025-12-31,16986422000,0.10086985946775608,0.14439887915467886,https://www.pops4.com/boards/company/EME
+Energys Group Ltd,ENGS,1971828,Nasdaq,Civil and heavy construction,Electrical work,1731,,,,2026-06-30,13887627,-0.12306990963971022,,https://www.pops4.com/boards/company/ENGS
+"IES Holdings, Inc.",IESC,1048268,Nasdaq,Civil and heavy construction,Electrical work,1731,644,61,1 of 4,2026-09-30,4477915000,0.13526317493744297,0.19898528693687112,https://www.pops4.com/boards/company/IESC
+Magnitude International Ltd,MAGH,2046117,Nasdaq,Civil and heavy construction,Electrical work,1731,,,,2026-04-30,19050555,-0.11624207273751343,-0.04482557096906448,https://www.pops4.com/boards/company/MAGH
+"QUANTA SERVICES, INC.",PWR,1050915,NYSE,Civil and heavy construction,Electrical work,1731,492,35,2 of 4,2025-12-31,28479697000,0.05658448543184993,0.21706391560302318,https://www.pops4.com/boards/company/PWR
+"ACORN ENERGY, INC.",ACFN,880984,Nasdaq,Engineering and design,Engineering services,8711,580,50,2 of 8,2025-12-31,11478000,0.17328802927339257,0.14083596988406488,https://www.pops4.com/boards/company/ACFN
+AECOM,ACM,868857,NYSE,Engineering and design,Engineering services,8711,448,29,6 of 8,2026-09-30,15096370000,0.04104940459196482,0.035146233210857636,https://www.pops4.com/boards/company/ACM
+Julong Holding Ltd,JLHL,2007846,Nasdaq,Engineering and design,Engineering services,8711,,,,2025-09-30,35399312,0.12248723930001804,,https://www.pops4.com/boards/company/JLHL
+"Mistras Group, Inc.",MG,1436126,NYSE,Engineering and design,Engineering services,8711,391,21,8 of 8,2025-12-31,724024000,0.0560368164591229,0.016880844534058914,https://www.pops4.com/boards/company/MG
+OFA Group,OFAL,2036307,Nasdaq,Engineering and design,Engineering services,8711,,,,2026-03-31,716885,-11.185222176499718,-0.13276842806137457,https://www.pops4.com/boards/company/OFAL
+STANTEC INC,STN,1131383,NYSE,Engineering and design,Engineering services,8711,,,,2025-12-31,8144200000,,0.15497244710954772,https://www.pops4.com/boards/company/STN
+TETRA TECH INC,TTEK,831641,Nasdaq,Engineering and design,Engineering services,8711,454,29,5 of 8,2026-09-27,5076737000,0.1219054680201082,0.09746805673022707,https://www.pops4.com/boards/company/TTEK
+VSE CORP,VSEC,102752,Nasdaq,Engineering and design,Engineering services,8711,537,43,4 of 8,2025-12-31,1112275000,0.08055112269897283,0.23290646855701436,https://www.pops4.com/boards/company/VSEC
+"Willdan Group, Inc.",WLDN,1370450,Nasdaq,Engineering and design,Engineering services,8711,538,43,3 of 8,2026-01-02,681552000,0.06477422118928564,0.17788195742364388,https://www.pops4.com/boards/company/WLDN
+SIMPPLE LTD.,SPPL,1948697,Nasdaq,Engineering and design,Facilities support services,8744,,,,2025-12-31,5907981,-0.6284686765241797,0.09039508631067461,https://www.pops4.com/boards/company/SPPL
+"V2X, Inc.",VVX,1601548,NYSE,Engineering and design,Facilities support services,8744,493,35,13 of 26,2025-12-31,4480038000,0.04336347147055449,0.2589025168953636,https://www.pops4.com/boards/company/VVX
+VCI Global Ltd,VCIG,1930510,Nasdaq,Engineering and design,Facilities support services,8744,,,,2025-12-31,26087422,,0.4778963854147442,https://www.pops4.com/boards/company/VCIG
+"5E Advanced Materials, Inc.",FEAM,1888654,Nasdaq,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2026-06-30,,,,https://www.pops4.com/boards/company/FEAM
+AMERICAN BATTERY TECHNOLOGY Co,ABAT,1576873,Nasdaq,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2026-06-30,21741726,-3.4361572765658073,,https://www.pops4.com/boards/company/ABAT
+Atlas Lithium Corp,ATLX,1540684,Nasdaq,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2025-12-31,121388,-260.748212343889,0.38944369677831214,https://www.pops4.com/boards/company/ATLX
+Brazil Potash Corp.,GRO,1472326,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2025-12-31,,,,https://www.pops4.com/boards/company/GRO
+CENTRUS ENERGY CORP,LEU,1065059,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,573,49,3 of 8,2025-12-31,448700000,0.1118787608647203,0.10745402024367223,https://www.pops4.com/boards/company/LEU
+CHEMICAL & MINING CO OF CHILE INC,SQM,909037,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2025-12-31,4576224000,0.2323006915745383,0.12446893507322931,https://www.pops4.com/boards/company/SQM
+Chilwa Minerals Ltd,CHWM,2113605,Nasdaq,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2026-06-30,11181,,,https://www.pops4.com/boards/company/CHWM
+COMPASS MINERALS INTERNATIONAL INC,CMP,1227654,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,336,16,8 of 8,2026-09-30,1315500000,0.08810338274420372,0.013824857081063735,https://www.pops4.com/boards/company/CMP
+Electra Battery Materials Corp,ELBM,1907184,Nasdaq,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2025-12-31,,,,https://www.pops4.com/boards/company/ELBM
+Elevra Lithium Ltd,ELVR,1739016,Nasdaq,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2026-06-30,201675000,0.22659724804760134,0.23547495384283046,https://www.pops4.com/boards/company/ELVR
+ENERGY FUELS INC,UUUU,1385849,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,465,31,5 of 8,2025-12-31,65922000,-1.534464973756864,1.1331152912366171,https://www.pops4.com/boards/company/UUUU
+First Phosphate Corp.,PHOS,1490078,Nasdaq,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,,,,,https://www.pops4.com/boards/company/PHOS
+Galiano Gold Inc.,GAU,1377757,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2025-12-31,447767000,0.08161164176904506,,https://www.pops4.com/boards/company/GAU
+HECLA MINING CO/DE/,HL,719413,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,579,50,2 of 8,2025-12-31,1423019000,0.36176256255187034,0.1521809020987479,https://www.pops4.com/boards/company/HL
+"Intrepid Potash, Inc.",IPI,1421461,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2025-12-31,298328000,0.03574924244455767,0.03388066252844357,https://www.pops4.com/boards/company/IPI
+ioneer Ltd,IONR,1896084,Nasdaq,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2025-12-31,,,,https://www.pops4.com/boards/company/IONR
+Knife River Corp,KNF,1955520,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,447,28,7 of 8,2025-12-31,3146012000,0.09086869344427166,0.08997361805153803,https://www.pops4.com/boards/company/KNF
+Largo Inc.,LGO,1400438,Nasdaq,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2025-12-31,109887000,,-0.13718665890037895,https://www.pops4.com/boards/company/LGO
+MARTIN MARIETTA MATERIALS INC,MLM,916076,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,488,35,4 of 8,2025-12-31,6150000000,0.23365853658536587,0.03237912900015849,https://www.pops4.com/boards/company/MLM
+"Smart Sand, Inc.",SND,1529628,Nasdaq,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2025-12-31,330153000,-0.013508888303301802,0.270659617698201,https://www.pops4.com/boards/company/SND
+TECK RESOURCES LTD,TECK,886986,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2025-12-31,10756000000,0.20899962811454073,-0.04192614598289679,https://www.pops4.com/boards/company/TECK
+Titan America SA,TTAM,2035304,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,,,,2025-12-31,1664188000,0.16110619713638122,0.06849857139274351,https://www.pops4.com/boards/company/TTAM
+UNITED STATES LIME & MINERALS INC,USLM,82020,Nasdaq,Materials and equipment,Nonmetallic minerals (aggregates),1400,663,64,1 of 8,2025-12-31,372727000,0.423524456237407,0.18463858207172668,https://www.pops4.com/boards/company/USLM
+Vulcan Materials CO,VMC,1396009,NYSE,Materials and equipment,Nonmetallic minerals (aggregates),1400,458,30,6 of 8,2025-12-31,7941100000,0.20395159360793844,0.09358838968918981,https://www.pops4.com/boards/company/VMC
+Amrize Ltd,AMRZ,2035989,NYSE,Materials and equipment,Cement,3241,,,,2025-12-31,11815000000,0.16132035548032161,0.005887654214137283,https://www.pops4.com/boards/company/AMRZ
+CEMENTOS PACASMAYO SAA,CPAC,1221029,NYSE,Materials and equipment,Cement,3241,,,,2025-12-31,2116883000,0.1639679661086607,0.00017906009788304367,https://www.pops4.com/boards/company/CPAC
+CEMEX SAB DE CV,CX,1076378,NYSE,Materials and equipment,Cement,3241,,,,2025-12-31,16132000000,0.062298537069179274,0.029176550579053773,https://www.pops4.com/boards/company/CX
+CRH PUBLIC LTD CO,CRH,849395,NYSE,Materials and equipment,Cement,3241,564,47,2 of 10,2025-12-31,37447000000,0.14527198440462522,0.06410929667394982,https://www.pops4.com/boards/company/CRH
+EAGLE MATERIALS INC,EXP,918646,NYSE,Materials and equipment,Cement,3241,558,46,4 of 10,2026-03-31,2308658000,,0.05529251369355581,https://www.pops4.com/boards/company/EXP
+Loma Negra Compania Industrial Argentina Sociedad Anonima,LOMA,1711375,NYSE,Materials and equipment,Cement,3241,,,,2025-12-31,848086622000,,0.17371961561696359,https://www.pops4.com/boards/company/LOMA
+James Hardie Industries plc,JHX,1159152,NYSE,Materials and equipment,Concrete products,3272,563,47,3 of 10,2026-03-31,4835800000,0.09255965920840399,0.07547177706881913,https://www.pops4.com/boards/company/JHX
+SMITH MIDLAND CORP,SMID,924719,Nasdaq,Materials and equipment,Concrete products,3272,536,42,5 of 10,2025-12-31,93446000,0.18185904158551464,0.1655005069476374,https://www.pops4.com/boards/company/SMID
+"Suncrete, Inc.",RMIX,2094433,Nasdaq,Materials and equipment,Concrete products,3272,,,,,,,,https://www.pops4.com/boards/company/RMIX
+Aebi Schmidt Holding AG,AEBI,2048519,Nasdaq,Materials and equipment,Construction machinery,3531,,,,2025-12-31,1526625000,0.047861131581102105,0.22588656327211698,https://www.pops4.com/boards/company/AEBI
+ASTEC INDUSTRIES INC,ASTE,792987,Nasdaq,Materials and equipment,Construction machinery,3531,484,34,13 of 24,2025-12-31,1410400000,0.046724333522404994,0.06520324146647316,https://www.pops4.com/boards/company/ASTE
+CATERPILLAR INC,CAT,18230,NYSE,Materials and equipment,Construction machinery,3531,563,47,5 of 24,2025-12-31,67589000000,0.16498246756128956,0.073095112192894,https://www.pops4.com/boards/company/CAT
+CNH Industrial N.V.,CNH,1567094,NYSE,Materials and equipment,Construction machinery,3531,404,23,23 of 24,2025-12-31,18095000000,,-0.018470701357010233,https://www.pops4.com/boards/company/CNH
+COLUMBUS MCKINNON CORP,CMCO,1005229,Nasdaq,Materials and equipment,Construction machinery,3531,566,48,4 of 24,2026-03-31,1193451000,-0.0999898613349019,0.0711557138563188,https://www.pops4.com/boards/company/CMCO
+"DOUGLAS DYNAMICS, INC",PLOW,1287213,NYSE,Materials and equipment,Construction machinery,3531,471,32,15 of 24,2025-12-31,656053000,0.1121982522753497,0.04916680267896156,https://www.pops4.com/boards/company/PLOW
+GENCOR INDUSTRIES INC,GENC,64472,NYSE,Materials and equipment,Construction machinery,3531,522,40,9 of 24,2025-09-30,115437000,0.12143420220553203,0.07864120409790742,https://www.pops4.com/boards/company/GENC
+MANITOWOC CO INC,MTW,61986,NYSE,Materials and equipment,Construction machinery,3531,419,25,22 of 24,2025-12-31,2240900000,0.024008210986657147,0.0683434293803955,https://www.pops4.com/boards/company/MTW
+BlueLinx Holdings Inc.,BXC,1301787,NYSE,Materials and equipment,Lumber and construction materials wholesale,5031,395,22,19 of 20,2026-01-03,2954007000,0.010996250178147851,-0.08826529595282817,https://www.pops4.com/boards/company/BXC
+CANADIAN NATIONAL RAILWAY CO,CNI,16868,NYSE,Logistics and transport,Railroads,4011,,,,,,,,https://www.pops4.com/boards/company/CNI
+CANADIAN PACIFIC KANSAS CITY LTD/CN,CP,16875,NYSE,Logistics and transport,Railroads,4011,,,,,,,,https://www.pops4.com/boards/company/CP
+CSX CORP,CSX,277948,Nasdaq,Logistics and transport,Railroads,4011,477,33,3 of 4,2025-12-31,14092000000,0.3208203235878513,0.02997037612986131,https://www.pops4.com/boards/company/CSX
+FTAI Infrastructure Inc.,FIP,1899883,Nasdaq,Logistics and transport,Railroads,4011,,,,2025-12-31,502520000,,0.4298650799865156,https://www.pops4.com/boards/company/FIP
+NORFOLK SOUTHERN CORP,NSC,702165,NYSE,Logistics and transport,Railroads,4011,482,34,2 of 4,2025-12-31,12180000000,0.35763546798029555,0.02251816869393819,https://www.pops4.com/boards/company/NSC
+UNION PACIFIC CORP,UNP,100885,NYSE,Logistics and transport,Railroads,4011,594,52,1 of 4,2025-12-31,24510000000,0.40171358629130965,0.029678831546067652,https://www.pops4.com/boards/company/UNP
+BingEx Ltd,FLX,1858724,Nasdaq,Logistics and transport,Trucking and courier,4210,,,,2025-12-31,3992067000,0.01159825223374257,-0.0008870670140537218,https://www.pops4.com/boards/company/FLX
+Elite Express Holding Inc.,ETS,2053641,Nasdaq,Logistics and transport,Trucking and courier,4210,,,,2025-11-30,2665948,-0.9391949880492793,,https://www.pops4.com/boards/company/ETS
+Haoxin Holdings Ltd,HXHX,1936817,Nasdaq,Logistics and transport,Trucking and courier,4210,563,47,3 of 17,2025-12-31,33040012,0.2357690426988949,0.04504738569356759,https://www.pops4.com/boards/company/HXHX
+SHENGFENG DEVELOPMENT Ltd,SFWL,1863218,Nasdaq,Logistics and transport,Trucking and courier,4210,463,31,10 of 17,2025-12-31,572478000,0.02948584923787464,0.13357837701757158,https://www.pops4.com/boards/company/SFWL
+TFI International Inc.,TFII,1588823,NYSE,Logistics and transport,Trucking and courier,4210,,,,2025-12-31,7884671000,0.07169810890016844,0.02224534986638327,https://www.pops4.com/boards/company/TFII
+Toppoint Holdings Inc.,TOPP,1960847,NYSE,Logistics and transport,Trucking and courier,4210,,,,2025-12-31,16548734,-0.4458067910209929,-0.04207680923566248,https://www.pops4.com/boards/company/TOPP
+UNITED PARCEL SERVICE INC,UPS,1090727,NYSE,Logistics and transport,Trucking and courier,4210,519,40,6 of 17,2025-12-31,88661000000,0.08873123470296974,-0.022944005746722507,https://www.pops4.com/boards/company/UPS
+ZTO Express (Cayman) Inc.,ZTO,1677250,NYSE,Logistics and transport,Trucking and courier,4210,633,59,1 of 17,2025-12-31,7021016000,0.21334319705296215,0.10138688175550703,https://www.pops4.com/boards/company/ZTO
+ARCBEST CORP /TX/,ARCB,894405,Nasdaq,Logistics and transport,Trucking (not local),4213,447,28,13 of 17,2025-12-31,4010158000,0.02252006030685075,0.01581578863387545,https://www.pops4.com/boards/company/ARCB
+"COVENANT LOGISTICS GROUP, INC.",CVLG,928658,NYSE,Logistics and transport,Trucking (not local),4213,494,35,8 of 17,2025-12-31,1164472000,0.0025221731394142583,0.027185854494647055,https://www.pops4.com/boards/company/CVLG
+HEARTLAND EXPRESS INC,HTLD,799233,Nasdaq,Logistics and transport,Trucking (not local),4213,513,39,7 of 17,2025-12-31,805709000,-0.0712564958316216,0.07323936581064516,https://www.pops4.com/boards/company/HTLD
+HUNT J B TRANSPORT SERVICES INC,JBHT,728535,Nasdaq,Logistics and transport,Trucking (not local),4213,480,33,9 of 17,2025-12-31,11999096000,0.07209451445342216,-0.0034946445237546975,https://www.pops4.com/boards/company/JBHT
+Knight-Swift Transportation Holdings Inc.,KNX,1492691,NYSE,Logistics and transport,Trucking (not local),4213,544,44,4 of 17,2025-12-31,7469689000,0.02892516676397103,0.05638851468906436,https://www.pops4.com/boards/company/KNX
+LANDSTAR SYSTEM INC,LSTR,853816,Nasdaq,Logistics and transport,Trucking (not local),4213,438,27,17 of 17,2025-12-27,4743760000,0.03195292341939727,-0.07695212285655884,https://www.pops4.com/boards/company/LSTR
+MARTEN TRANSPORT LTD,MRTN,799167,Nasdaq,Logistics and transport,Trucking (not local),4213,458,30,12 of 17,2025-12-31,883652000,0.02592989095254693,-0.023954039932128413,https://www.pops4.com/boards/company/MRTN
+"OLD DOMINION FREIGHT LINE, INC.",ODFL,878927,Nasdaq,Logistics and transport,Trucking (not local),4213,526,41,5 of 17,2025-12-31,5496389000,0.247625304540854,0.011227219194666516,https://www.pops4.com/boards/company/ODFL
+PAMT CORP,PAMT,798287,Nasdaq,Logistics and transport,Trucking (not local),4213,439,27,16 of 17,2025-12-31,598056000,-0.10711705927204142,-0.04101418621587316,https://www.pops4.com/boards/company/PAMT
+SAIA INC,SAIA,1177702,Nasdaq,Logistics and transport,Trucking (not local),4213,594,52,2 of 17,2025-12-31,3234286000,0.10889575009754858,0.09030297739541915,https://www.pops4.com/boards/company/SAIA
+"Schneider National, Inc.",SNDR,1692063,NYSE,Logistics and transport,Trucking (not local),4213,460,30,11 of 17,2025-12-31,5674300000,0.029765786088151842,0.0029112906284460838,https://www.pops4.com/boards/company/SNDR
+"UNIVERSAL LOGISTICS HOLDINGS, INC.",ULH,1308208,Nasdaq,Logistics and transport,Trucking (not local),4213,442,28,15 of 17,2025-12-31,1558397000,-0.041290505564371596,-0.028709302106625145,https://www.pops4.com/boards/company/ULH
+WERNER ENTERPRISES INC,WERN,793074,Nasdaq,Logistics and transport,Trucking (not local),4213,443,28,14 of 17,2025-12-31,2974396000,0.003919115006878708,0.02125759072067912,https://www.pops4.com/boards/company/WERN
+Armlogi Holding Corp.,BTOC,1972529,Nasdaq,Logistics and transport,Warehousing and storage,4220,,,,2026-06-30,185835053,-0.11593373075853455,0.11226030452119806,https://www.pops4.com/boards/company/BTOC
+Carnival Corp Ltd.,CCL,815097,NYSE,Logistics and transport,Water transportation,4400,454,29,11 of 14,2025-11-30,26622000000,0.1683945608894899,0.9327050310959959,https://www.pops4.com/boards/company/CCL
+Costamare Bulkers Holdings Ltd,CMDB,2033535,NYSE,Logistics and transport,Water transportation,4400,,,,2025-12-31,597223000,-0.0512488634898522,,https://www.pops4.com/boards/company/CMDB
+Dynagas LNG Partners LP,DLNG,1578453,NYSE,Logistics and transport,Water transportation,4400,,,,2025-12-31,,,,https://www.pops4.com/boards/company/DLNG
+Eureka Acquisition Corp,EURK,2000410,Nasdaq,Logistics and transport,Water transportation,4400,,,,2025-09-30,,,,https://www.pops4.com/boards/company/EURK
+EuroDry Ltd.,EDRY,1731388,Nasdaq,Logistics and transport,Water transportation,4400,,,,2025-12-31,,,,https://www.pops4.com/boards/company/EDRY
+Flex LNG Ltd.,FLNG,1772253,NYSE,Logistics and transport,Water transportation,4400,532,42,4 of 14,2025-12-31,347637000,0.5057114173692674,0.0030353760870576174,https://www.pops4.com/boards/company/FLNG
+GasLog Partners LP,GLOP-PA,1598655,NYSE,Logistics and transport,Water transportation,4400,,,,2025-12-31,278217000,-0.05461564174726922,-0.038953871989270805,https://www.pops4.com/boards/company/GLOP-PA
+GOLAR LNG LTD,GLNG,1207179,Nasdaq,Logistics and transport,Water transportation,4400,529,41,5 of 14,2025-12-31,393522000,0.25340895807604147,0.10888108308937605,https://www.pops4.com/boards/company/GLNG
+"International Seaways, Inc.",INSW,1679049,NYSE,Logistics and transport,Water transportation,4400,510,38,6 of 14,2025-12-31,843302000,0.40956264778217055,0.32628185930565357,https://www.pops4.com/boards/company/INSW
+KIRBY CORP,KEX,56047,NYSE,Logistics and transport,Water transportation,4400,473,32,9 of 14,2025-12-31,3364050000,0.14752575021179828,0.10619393307707758,https://www.pops4.com/boards/company/KEX
+KNOT Offshore Partners LP,KNOP,1564180,NYSE,Logistics and transport,Water transportation,4400,544,44,3 of 14,2025-12-31,364443000,0.23226951814138289,0.06704071552732538,https://www.pops4.com/boards/company/KNOP
+"Matson, Inc.",MATX,3453,NYSE,Logistics and transport,Water transportation,4400,442,28,14 of 14,2025-12-31,3344500000,0.14943937808342053,-0.03924072336380735,https://www.pops4.com/boards/company/MATX
+NORDIC AMERICAN TANKERS Ltd,NAT,1000177,NYSE,Logistics and transport,Water transportation,4400,457,30,10 of 14,2025-12-31,291690000,0.15888443210257466,0.11155106228029621,https://www.pops4.com/boards/company/NAT
+Norwegian Cruise Line Holdings Ltd.,NCLH,1513761,NYSE,Logistics and transport,Water transportation,4400,489,35,8 of 14,2025-12-31,9827592000,0.15882507128908077,0.973423855488208,https://www.pops4.com/boards/company/NCLH
+ODYSSEY MARINE EXPLORATION INC,OMEX,798528,Nasdaq,Logistics and transport,Water transportation,4400,,,,2025-12-31,353719,-37.97124836381421,-0.2128243776426605,https://www.pops4.com/boards/company/OMEX
+ROYAL CARIBBEAN CRUISES LTD,RCL,884887,NYSE,Logistics and transport,Water transportation,4400,446,28,13 of 14,2025-12-31,17935000000,0.27376637858935043,0.8497398543209869,https://www.pops4.com/boards/company/RCL
+Rubico Inc.,RUBI,1943421,Nasdaq,Logistics and transport,Water transportation,4400,,,,2025-12-31,23523000,0.5271436466437104,-0.019688042868399536,https://www.pops4.com/boards/company/RUBI
+Seapeak LLC,SEAL-PA,1308106,NYSE,Logistics and transport,Water transportation,4400,610,55,1 of 14,2025-12-31,636958000,0.205460956609384,0.015975163521574354,https://www.pops4.com/boards/company/SEAL-PA
+TEEKAY TANKERS LTD.,TNK,1419945,NYSE,Logistics and transport,Water transportation,4400,501,37,7 of 14,2025-12-31,951797000,0.3247530723463091,0.15096672614514173,https://www.pops4.com/boards/company/TNK
+TIDEWATER INC,TDW,98222,NYSE,Logistics and transport,Water transportation,4400,547,44,2 of 14,2025-12-31,1352786000,0.20889926418517046,0.3818284836464332,https://www.pops4.com/boards/company/TDW
+United Maritime Corp,USEA,1912847,Nasdaq,Logistics and transport,Water transportation,4400,,,,2025-12-31,37785000,-0.012041815535265317,0.18362223306289427,https://www.pops4.com/boards/company/USEA
+Viking Holdings Ltd,VIK,1745201,NYSE,Logistics and transport,Water transportation,4400,,,,2025-12-31,6501419000,0.23095481155729233,0.2696573217719278,https://www.pops4.com/boards/company/VIK
+AI OKTO Corp.,AIOK,2095591,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,,,,,https://www.pops4.com/boards/company/AIOK
+Ardmore Shipping Corp,ASC,1577437,NYSE,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,310197000,,0.12670634372574852,https://www.pops4.com/boards/company/ASC
+C3is Inc.,CISS,1951067,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,34755612,0.039257832663110635,0.09963498078821642,https://www.pops4.com/boards/company/CISS
+Cadeler plc,CDLR,2063345,NYSE,Logistics and transport,Deep-sea freight,4412,,,,,,,,https://www.pops4.com/boards/company/CDLR
+Capital Clean Energy Carriers Corp.,CCEC,1392326,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,,,,https://www.pops4.com/boards/company/CCEC
+Castor Maritime Inc.,CTRM,1720161,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,81814405,-0.22520188223577497,-0.05545089220740573,https://www.pops4.com/boards/company/CTRM
+CMB.TECH NV,CMBT,1604481,NYSE,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,1666080000,0.3344077115144531,0.41146824997172793,https://www.pops4.com/boards/company/CMBT
+Costamare Inc.,CMRE,1503584,NYSE,Logistics and transport,Deep-sea freight,4412,501,37,10 of 21,2025-12-31,877900000,0.5196377719558036,0.025546866395925294,https://www.pops4.com/boards/company/CMRE
+Danaos Corp,DAC,1369241,NYSE,Logistics and transport,Deep-sea freight,4412,565,47,4 of 21,2025-12-31,1042456000,0.4784528076005126,0.10886858137162503,https://www.pops4.com/boards/company/DAC
+"DHT Holdings, Inc.",DHT,1331284,NYSE,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,498400000,0.4513884430176565,0.13926699018367494,https://www.pops4.com/boards/company/DHT
+DIANA SHIPPING INC.,DSX,1318885,NYSE,Logistics and transport,Deep-sea freight,4412,420,25,20 of 21,2025-12-31,213541000,0.19757329974103333,-0.0007735286261736363,https://www.pops4.com/boards/company/DSX
+DORIAN LPG LTD.,LPG,1596993,NYSE,Logistics and transport,Deep-sea freight,4412,550,45,6 of 21,2026-03-31,481511242,0.4364913851793309,0.15113498439878037,https://www.pops4.com/boards/company/LPG
+Euroholdings Ltd.,EHLD,2032779,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,13228351,1.1107279357797506,-0.18545150591732118,https://www.pops4.com/boards/company/EHLD
+EUROSEAS LTD.,ESEA,1341170,Nasdaq,Logistics and transport,Deep-sea freight,4412,595,53,2 of 21,2025-12-31,227873562,0.6560630012884074,0.24814981595619678,https://www.pops4.com/boards/company/ESEA
+Frontline plc,FRO,913290,NYSE,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,1971173000,0.30375416059371757,0.2718001535254697,https://www.pops4.com/boards/company/FRO
+GENCO SHIPPING & TRADING LTD,GNK,1326200,NYSE,Logistics and transport,Deep-sea freight,4412,449,29,16 of 21,2025-12-31,342054000,0.021838657054149346,-0.11079635416674127,https://www.pops4.com/boards/company/GNK
+"Global Ship Lease, Inc.",GSL,1430725,NYSE,Logistics and transport,Deep-sea freight,4412,585,51,3 of 21,2025-12-31,766451000,0.5677101341116392,0.14370164050613687,https://www.pops4.com/boards/company/GSL
+GLOBUS MARITIME LTD,GLBS,1499780,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,44206000,0.1021354567253314,0.004720850580120839,https://www.pops4.com/boards/company/GLBS
+Heidmar Maritime Holdings Corp.,HMR,2029471,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,55851858,-0.08730699702058256,0.2292600161701519,https://www.pops4.com/boards/company/HMR
+High-Trend International Group,HTCO,1928948,Nasdaq,Logistics and transport,Deep-sea freight,4412,500,36,11 of 21,2025-10-31,214415912,-0.09286733812927093,0.1514867845658976,https://www.pops4.com/boards/company/HTCO
+Himalaya Shipping Ltd.,HSHP,1959455,NYSE,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,131900000,0.5170583775587566,,https://www.pops4.com/boards/company/HSHP
+Icon Energy Corp,ICON,1995574,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,1671000,0.10771992818671454,,https://www.pops4.com/boards/company/ICON
+Imperial Petroleum Inc./Marshall Islands,IMPP,1876581,Nasdaq,Logistics and transport,Deep-sea freight,4412,519,40,9 of 21,2025-12-31,161004306,0.24783996770868974,0.7450394573811747,https://www.pops4.com/boards/company/IMPP
+Intercont (Cayman) Ltd,NCT,2018529,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2026-06-30,25433049,-0.2590889908638166,-0.07794723952095473,https://www.pops4.com/boards/company/NCT
+Navigator Gas plc,NVGS,2152859,NYSE,Logistics and transport,Deep-sea freight,4412,,,,,,,,https://www.pops4.com/boards/company/NVGS
+Navios Maritime Partners L.P.,NMM,1415921,NYSE,Logistics and transport,Deep-sea freight,4412,604,54,1 of 21,2025-12-31,1344143000,,0.17168896831222913,https://www.pops4.com/boards/company/NMM
+Okeanis Eco Tankers Corp.,ECO,1964954,NYSE,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,391548819,0.4150968771023161,0.2337465288502596,https://www.pops4.com/boards/company/ECO
+Pangaea Logistics Solutions Ltd.,PANL,1606909,Nasdaq,Logistics and transport,Deep-sea freight,4412,426,26,19 of 21,2025-12-31,632041000,0.06478060758716603,-0.03141125607266604,https://www.pops4.com/boards/company/PANL
+Performance Shipping Inc.,PSHG,1481241,Nasdaq,Logistics and transport,Deep-sea freight,4412,549,45,7 of 21,2025-12-31,84172000,0.6170222876966212,0.23238235171888877,https://www.pops4.com/boards/company/PSHG
+Pyxis Tankers Inc.,PXS,1640043,Nasdaq,Logistics and transport,Deep-sea freight,4412,435,27,17 of 21,2025-12-31,38994000,0.15176693850335948,0.11376485516160084,https://www.pops4.com/boards/company/PXS
+Robin Energy Ltd.,RBNE,2039060,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,9905602,0.07280597383177721,-0.2033262345544946,https://www.pops4.com/boards/company/RBNE
+"SAFE BULKERS, INC.",SB,1434754,NYSE,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,,,,https://www.pops4.com/boards/company/SB
+Scorpio Tankers Inc.,STNG,1483934,NYSE,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,938222000,0.37857138289232184,0.1476779641247199,https://www.pops4.com/boards/company/STNG
+SEACOR Marine Holdings Inc.,SMHI,1690334,NYSE,Logistics and transport,Deep-sea freight,4412,414,24,21 of 21,2025-12-31,227832000,0.06020225429263668,0.07446462243332785,https://www.pops4.com/boards/company/SMHI
+Seanergy Maritime Holdings Corp.,SHIP,1448397,Nasdaq,Logistics and transport,Deep-sea freight,4412,494,35,12 of 21,2025-12-31,158099000,0.2741446814970367,0.008051708137835956,https://www.pops4.com/boards/company/SHIP
+SFL Corp Ltd.,SFL,1289877,NYSE,Logistics and transport,Deep-sea freight,4412,488,35,14 of 21,2025-12-31,733041000,0.18645341802163862,0.09312278381822248,https://www.pops4.com/boards/company/SFL
+Star Bulk Carriers Corp.,SBLK,1386716,Nasdaq,Logistics and transport,Deep-sea freight,4412,429,26,18 of 21,2025-12-31,1042499000,0.13129029380363913,-0.07555572083874118,https://www.pops4.com/boards/company/SBLK
+StealthGas Inc.,GASS,1328919,Nasdaq,Logistics and transport,Deep-sea freight,4412,523,40,8 of 21,2025-12-31,173161478,0.3183903812602015,0.03619636753272881,https://www.pops4.com/boards/company/GASS
+"SVRN, Inc.",SVRN,1869467,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2024-12-31,25702000,-0.702085440821726,0.16036111283812948,https://www.pops4.com/boards/company/SVRN
+TEEKAY CORP LTD,TK,911971,NYSE,Logistics and transport,Deep-sea freight,4412,456,30,15 of 21,2025-12-31,949520000,0.31891271379223185,0.086048181214182,https://www.pops4.com/boards/company/TK
+TOP SHIPS INC.,TOPS,1296484,NYSE,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,80415000,0.3268047006155568,0.0332351446395287,https://www.pops4.com/boards/company/TOPS
+TORM plc,TRMD,1655891,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,1339500000,0.2659947741694662,0.2126217449302905,https://www.pops4.com/boards/company/TRMD
+TORO CORP.,TORO,1941131,Nasdaq,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,21081840,-0.2205585945059824,-0.07871773295553541,https://www.pops4.com/boards/company/TORO
+TSAKOS ENERGY NAVIGATION LTD,TEN,1166663,NYSE,Logistics and transport,Deep-sea freight,4412,489,35,13 of 21,2025-12-31,798689000,0.31591395399210453,0.0996953923471584,https://www.pops4.com/boards/company/TEN
+ZIM Integrated Shipping Services Ltd.,ZIM,1654126,NYSE,Logistics and transport,Deep-sea freight,4412,,,,2025-12-31,6904200000,0.14715680310535617,-0.10434332789873046,https://www.pops4.com/boards/company/ZIM
+AIR T INC,AIRT,353184,Nasdaq,Logistics and transport,Air courier,4513,509,38,7 of 15,2026-03-31,327090000,-0.034232168516310495,0.16580597755109427,https://www.pops4.com/boards/company/AIRT
+FEDEX CORP,FDX,1048911,NYSE,Logistics and transport,Air courier,4513,514,39,6 of 15,2026-05-31,94720000000,0.05767525337837838,0.0032140040785761936,https://www.pops4.com/boards/company/FDX
+"FedEx Freight Holding Company, Inc.",FDXF,2082247,NYSE,Logistics and transport,Air courier,4513,,,,2026-05-31,8795000000,0.061398521887436046,-0.03397134399621804,https://www.pops4.com/boards/company/FDXF
+Bristow Group Inc.,VTOL,1525221,NYSE,Logistics and transport,"Air transport, nonscheduled",4522,,,,2025-12-31,1490512000,0.10654459675601403,0.06296562345433121,https://www.pops4.com/boards/company/VTOL
+FLYEXCLUSIVE INC.,FLYX,1843973,NYSE,Logistics and transport,"Air transport, nonscheduled",4522,497,36,2 of 3,2025-12-31,375877000,-0.1256607879705329,0.055053012689358916,https://www.pops4.com/boards/company/FLYX
+Jet.AI Inc.,JTAI,1861622,Nasdaq,Logistics and transport,"Air transport, nonscheduled",4522,,,,2025-12-31,9177767,-1.0971862763567652,-0.2511878409478887,https://www.pops4.com/boards/company/JTAI
+"SOAR AI, Inc.",SOAR,1853070,NYSE,Logistics and transport,"Air transport, nonscheduled",4522,535,42,1 of 3,2025-12-31,78559000,0.05040797362491885,-0.06691536479017479,https://www.pops4.com/boards/company/SOAR
+SURF AIR MOBILITY INC.,SRFM,1936224,NYSE,Logistics and transport,"Air transport, nonscheduled",4522,,,,2025-12-31,106557000,-0.7214354758486069,0.738438724529916,https://www.pops4.com/boards/company/SRFM
+Wheels Up Experience Inc.,UP,1819516,NYSE,Logistics and transport,"Air transport, nonscheduled",4522,355,17,3 of 3,2025-12-31,736495000,-0.2761906055030923,-0.11382841565195623,https://www.pops4.com/boards/company/UP
+BRINKS CO,BCO,78890,NYSE,Logistics and transport,Freight arrangement,4731,598,53,1 of 10,2025-12-31,5261200000,0.11128639854025697,0.05792215011017765,https://www.pops4.com/boards/company/BCO
+"C. H. ROBINSON WORLDWIDE, INC.",CHRW,1043277,Nasdaq,Logistics and transport,Freight arrangement,4731,477,33,7 of 10,2025-12-31,16232763000,0.04897262406898936,-0.0844436722565669,https://www.pops4.com/boards/company/CHRW
+Eastern International Ltd.,ELOG,2013320,Nasdaq,Logistics and transport,Freight arrangement,4731,,,,2026-03-31,45631772,-0.02324012313175127,0.0622495581718856,https://www.pops4.com/boards/company/ELOG
+EXPEDITORS INTERNATIONAL OF WASHINGTON INC,EXPD,746515,NYSE,Logistics and transport,Freight arrangement,4731,519,39,5 of 10,2025-12-31,11069009000,0.09508945200062625,-0.09530630791059735,https://www.pops4.com/boards/company/EXPD
+FORWARD AIR CORP,FWRD,912728,Nasdaq,Logistics and transport,Freight arrangement,4731,551,45,4 of 10,2025-12-31,2495118000,0.014598107183708346,0.15807287394421832,https://www.pops4.com/boards/company/FWRD
+Freightos Ltd,CRGO,1927719,Nasdaq,Logistics and transport,Freight arrangement,4731,,,,2025-12-31,29460000,-0.6502376103190767,0.2758842730347961,https://www.pops4.com/boards/company/CRGO
+"Freight Technologies, Inc.",FRGT,1687542,Nasdaq,Logistics and transport,Freight arrangement,4731,,,,2025-12-31,13062534,-0.45121911261628106,-0.11686345261931241,https://www.pops4.com/boards/company/FRGT
+Globavend Holdings Ltd,GVH,1978527,Nasdaq,Logistics and transport,Freight arrangement,4731,556,46,2 of 10,2025-09-30,23563957,0.040655438303507346,0.1546710473656725,https://www.pops4.com/boards/company/GVH
+"Hub Group, Inc.",HUBG,940942,Nasdaq,Logistics and transport,Freight arrangement,4731,,,,2024-12-31,3946390000,0.035549198127909305,0.030785263749960823,https://www.pops4.com/boards/company/HUBG
+Jayud Global Logistics Ltd,JYD,1938186,Nasdaq,Logistics and transport,Freight arrangement,4731,494,35,6 of 10,2025-12-31,600775492,-0.06273531710577834,0.031126743439943372,https://www.pops4.com/boards/company/JYD
+New Century Logistics (BVI) Ltd,NCEW,1968043,Nasdaq,Logistics and transport,Freight arrangement,4731,435,27,10 of 10,2025-09-30,44083731,-0.2458674834033444,-0.1629889940970216,https://www.pops4.com/boards/company/NCEW
+PS International Group Ltd.,PSIG,1997201,Nasdaq,Logistics and transport,Freight arrangement,4731,452,29,9 of 10,2025-12-31,53151084,-0.028773542981738624,-0.18251804628221457,https://www.pops4.com/boards/company/PSIG
+"Quanome Technologies, Inc.",QNME,1996192,Nasdaq,Logistics and transport,Freight arrangement,4731,,,,2026-06-30,5850681,-1.7420790844689704,-0.23110067104905074,https://www.pops4.com/boards/company/QNME
+"RADIANT LOGISTICS, INC",RLGT,1171155,NYSE,Logistics and transport,Freight arrangement,4731,460,30,8 of 10,2026-06-30,934356000,0.026351840197954526,-0.10549433427230215,https://www.pops4.com/boards/company/RLGT
+Singularity Future Technology Ltd.,SGLY,1422892,Nasdaq,Logistics and transport,Freight arrangement,4731,,,,2026-06-30,1693264,-1.168475205283996,-0.19280012953520376,https://www.pops4.com/boards/company/SGLY
+Smart Logistics Global Ltd,SLGB,1987189,Nasdaq,Logistics and transport,Freight arrangement,4731,,,,2025-12-31,628508022,-0.02257258858026159,-0.056880460462989224,https://www.pops4.com/boards/company/SLGB
+Vantage Corp (Singapore),VNTG,2027160,NYSE,Logistics and transport,Freight arrangement,4731,553,45,3 of 10,2026-03-31,17837611,-0.046761811321033964,-0.09398542320045533,https://www.pops4.com/boards/company/VNTG
