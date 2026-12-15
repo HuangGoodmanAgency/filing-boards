@@ -48,6 +48,33 @@ jobs:
           # than keeping a second hand-written one that quietly goes stale.
           curl -fsS --retry 3 --max-time 60 "$BASE/manifest.json" -o data/manifest.json
 
+      # The live board CSVs open with one "# total=... license=... contact=..." line.
+      # Dataset viewers read that as the header, so the real column names must be
+      # line 1 here. The line moves to data/csv-meta.json, one entry per file.
+      - name: Move the CSV metadata line into data/csv-meta.json
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import glob, json, os
+          path = "data/csv-meta.json"
+          meta = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+          for f in sorted(glob.glob("data/*.csv")):
+              with open(f, encoding="utf-8", newline="") as h:
+                  text = h.read()
+              if not text.startswith("#"):
+                  continue
+              first, _, rest = text.partition("\n")
+              meta[os.path.basename(f)] = dict(p.split("=", 1) for p in first.lstrip("# ").split() if "=" in p)
+              with open(f, "w", encoding="utf-8", newline="") as h:
+                  h.write(rest)
+          with open(path, "w", encoding="utf-8") as h:
+              json.dump(dict(sorted(meta.items())), h, indent=1)
+              h.write("\n")
+          for f in glob.glob("data/*.csv"):
+              assert not open(f, encoding="utf-8").readline().startswith("#"), f
+          print("csv-meta.json:", len(meta), "files")
+          PY
+
       - name: Refuse to commit an empty pull
         run: |
           set -euo pipefail

@@ -85,6 +85,7 @@ Dataset home: **https://huggingface.co/datasets/jennyota/filing-boards**
 | `data/the-pour.csv`, `data/the-pour.json` | Every fact, its date, its source and its page |
 | `data/brands.csv` | Brands traced to the company that files, each named in that company's annual report |
 | `data/numbers.json` | What the boards have read, each number with its source |
+| `data/csv-meta.json` | For each board CSV: row total, source page, license, citation, DOI and contact (info@pops4.com); every CSV's first line is its column header |
 
 Facts are made by software from public filings and USPTO trademark files. Trademark figures run through March 2024. Reporting, not advice.
 
