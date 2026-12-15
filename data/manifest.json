@@ -442,13 +442,13 @@
    },
    {
     "product": "New Executive Leads (CEO, CFO, CMO changes)",
-    "use_when": "you sell to, hire for or report on the people who run public companies",
+    "use_when": "you follow, research or report on the people who run public companies",
     "solves": "Officer and director appointments and departures from SEC 8-K Item 5.02 within minutes, with the people named, the role, the pay and the filing.",
     "build": [
-     "recruitment and executive-search lead lists",
-     "sales prospecting on new decision-makers",
-     "leadership and governance newsletters",
-     "CRM enrichment"
+     "leadership-change monitoring for accounts and suppliers",
+     "governance research",
+     "newsrooms reading the filing",
+     "AI answers that cite the source"
     ],
     "apify": "https://apify.com/pops4/sec-executive-appointments-and-departures",
     "apify_mcp_name": "pops4/sec-executive-appointments-and-departures",
