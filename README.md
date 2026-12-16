@@ -212,7 +212,7 @@ sentence from the press release exhibit. A third pass caches company facts per f
 
 - **JSON and CSV per board** — in `data/`, and live at `https://www.pops4.com/boards/<board>.json`
 - **RSS** — `https://www.pops4.com/boards/<board>/feed.xml`
-- **MCP** — `https://www.pops4.com/boards/mcp`, open, no authentication, 35 read-only tools: one per
+- **MCP** — `https://www.pops4.com/boards/mcp`, open, no authentication, 34 read-only tools: one per
   board, plus company cards and profiles with quarters, every SEC line item (`get_line_items`), deal and debt terms
 - **In Claude** — one click from Claude's connector directory: https://claude.ai/plugins/id/plugin_01LT1raHqHkhg8nQJUjbQxjh ·
   **Claude Code** — `claude mcp add --transport http pops4-filing-boards https://www.pops4.com/boards/mcp`
