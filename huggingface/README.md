@@ -149,7 +149,7 @@ The same boards are live at https://www.pops4.com/boards, read by two voices: **
 reports what was filed, and **Edgarette**, an actuarial reading of any SEC filer (exposure,
 experience, credibility, an 80% range, peers). Her range held 76% of past company-years
 against an 80% target, and every miss is published at https://www.pops4.com/boards/scorecard.
-Any AI can reach both through the open MCP endpoint https://www.pops4.com/boards/mcp. Numbers,
+Any AI can reach both through the open MCP endpoint https://www.pops4.com/boards/mcp (in Claude: one click from the connector directory, https://claude.ai/plugins/id/plugin_01LT1raHqHkhg8nQJUjbQxjh). Numbers,
 never buy or sell views.
 
 ## The method's own data
