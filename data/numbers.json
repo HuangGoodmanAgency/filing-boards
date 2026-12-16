@@ -5,8 +5,8 @@
  "numbers": [
   {
    "label": "8-K and event filings read",
-   "value": 18306,
-   "shown_as": "18,306",
+   "value": 18545,
+   "shown_as": "18,545",
    "source": "SEC daily index",
    "url": "https://www.sec.gov/Archives/edgar/daily-index/",
    "updates_live": true

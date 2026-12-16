@@ -16,6 +16,42 @@
  },
  "facts": [
   {
+   "id": "f-1pnj8cv",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1pnj8cv",
+   "kind": "Receipts",
+   "text": "Coca-Cola added Howard Buffett to its board. Here is the margin twist behind $47.9 billion in sales.",
+   "url": "https://www.pops4.com/boards/company/KO",
+   "label": "See the receipts",
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-1nn609l",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1nn609l",
+   "kind": "Receipts",
+   "text": "Lincoln National named its next CFO. Its cash from operations has been negative three years running.",
+   "url": "https://www.pops4.com/boards/company/LNC",
+   "label": "See the receipts",
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-0wf8wvt",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0wf8wvt",
+   "kind": "Receipts",
+   "text": "TechnipFMC's finance chief retires. Here is how its cash grew sevenfold-plus in three years.",
+   "url": "https://www.pops4.com/boards/company/FTI",
+   "label": "See the receipts",
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-0f0nzsh",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0f0nzsh",
+   "kind": "Receipts",
+   "text": "Brighthouse Financial's CFO is stepping down, and its equity cushion fell from $16.1 billion to $6.8 billion.",
+   "url": "https://www.pops4.com/boards/company/BHF",
+   "label": "See the receipts",
+   "as_of": "2026-12-16"
+  },
+  {
    "id": "f-1x0l04v",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1x0l04v",
    "kind": "Receipts",
@@ -196,42 +232,6 @@
    "as_of": "2026-12-09"
   },
   {
-   "id": "f-1rx7tuk",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1rx7tuk",
-   "kind": "Receipts",
-   "text": "Air Products named a new finance chief. Its operating profit fell from $4.5 billion to $23 million.",
-   "url": "https://www.pops4.com/boards/company/APD",
-   "label": "See the receipts",
-   "as_of": "2026-12-08"
-  },
-  {
-   "id": "f-1c625vx",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1c625vx",
-   "kind": "Receipts",
-   "text": "PLAYSTUDIOS filed restructuring this week. Revenue is down 18.8%. Here is the twist.",
-   "url": "https://www.pops4.com/boards/company/MYPS",
-   "label": "See the receipts",
-   "as_of": "2026-12-08"
-  },
-  {
-   "id": "f-1xa43ia",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1xa43ia",
-   "kind": "Receipts",
-   "text": "Visium Technologies says its old financials can't be relied on. Zero revenue.",
-   "url": "https://www.pops4.com/boards/company/VISM",
-   "label": "See the receipts",
-   "as_of": "2026-12-08"
-  },
-  {
-   "id": "f-0r5npjf",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0r5npjf",
-   "kind": "Receipts",
-   "text": "SOBR Safe changed auditors this week, after burning $7 million.",
-   "url": "https://www.pops4.com/boards/company/SOBR",
-   "label": "See the receipts",
-   "as_of": "2026-12-08"
-  },
-  {
    "id": "f-0x2y05r",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0x2y05r",
    "kind": "Why sales moved",
@@ -259,11 +259,38 @@
    "as_of": "2026-12-11"
   },
   {
+   "id": "f-06ugign",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-06ugign",
+   "kind": "Why sales moved",
+   "text": "Investment product fees rose $6.3M on bigger assets, nearly offsetting a $6.0M drop in cash management fees",
+   "url": "https://www.pops4.com/boards/company/WLTH",
+   "label": "See why sales moved",
+   "as_of": "2026-12-11"
+  },
+  {
    "id": "f-0zz5ftb",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0zz5ftb",
    "kind": "Why sales moved",
    "text": "Sales rose 3.8% to $4.2B, with both contact lenses and CooperSurgical's surgical and fertility lines growing",
    "url": "https://www.pops4.com/boards/company/COO",
+   "label": "See why sales moved",
+   "as_of": "2026-12-10"
+  },
+  {
+   "id": "f-1tqc5ya",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1tqc5ya",
+   "kind": "Why sales moved",
+   "text": "Sales rose 7.8% as cases grew 4.2% and average price rose 3.5%, across Power+ and soft drinks",
+   "url": "https://www.pops4.com/boards/company/FIZZ",
+   "label": "See why sales moved",
+   "as_of": "2026-12-10"
+  },
+  {
+   "id": "f-0hwett6",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0hwett6",
+   "kind": "Why sales moved",
+   "text": "Expiring Calvin Klein and Tommy Hilfiger licenses cut sales; Marc Jacobs and owned brands offset part",
+   "url": "https://www.pops4.com/boards/company/GIII",
    "label": "See why sales moved",
    "as_of": "2026-12-10"
   },
@@ -277,6 +304,33 @@
    "as_of": "2026-12-10"
   },
   {
+   "id": "f-0u2thxi",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0u2thxi",
+   "kind": "Why sales moved",
+   "text": "Revenue rose 32% to $107.1M as defense and intelligence customers expanded large existing contracts",
+   "url": "https://www.pops4.com/boards/company/PL",
+   "label": "See why sales moved",
+   "as_of": "2026-12-10"
+  },
+  {
+   "id": "f-11pfn4d",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-11pfn4d",
+   "kind": "Why sales moved",
+   "text": "RH revenue rose to $909.0M from $884.0M, led by the RH Segment, with Waterworks also up",
+   "url": "https://www.pops4.com/boards/company/RH",
+   "label": "See why sales moved",
+   "as_of": "2026-12-10"
+  },
+  {
+   "id": "f-0xby7fk",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0xby7fk",
+   "kind": "Why sales moved",
+   "text": "Free People, Nuuly rentals and wholesale led a $135.7M rise, while Anthropologie comps lagged at 1.7%",
+   "url": "https://www.pops4.com/boards/company/URBN",
+   "label": "See why sales moved",
+   "as_of": "2026-12-10"
+  },
+  {
    "id": "f-1g1a3fo",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1g1a3fo",
    "kind": "Why sales moved",
@@ -284,69 +338,6 @@
    "url": "https://www.pops4.com/boards/company/AVAV",
    "label": "See why sales moved",
    "as_of": "2026-12-09"
-  },
-  {
-   "id": "f-1koarj7",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1koarj7",
-   "kind": "Why sales moved",
-   "text": "More active customers, each spending a bit more, lifted sales 8.3%, with acquisitions adding some growth",
-   "url": "https://www.pops4.com/boards/company/CHWY",
-   "label": "See why sales moved",
-   "as_of": "2026-12-09"
-  },
-  {
-   "id": "f-15h1s2v",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-15h1s2v",
-   "kind": "Why sales moved",
-   "text": "Revenue rose 103% to $115.8B as Data Center sales of Blackwell and new Rubin systems climbed 110%",
-   "url": "https://www.pops4.com/boards/company/NVDA",
-   "label": "See why sales moved",
-   "as_of": "2026-12-09"
-  },
-  {
-   "id": "f-07dqly8",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-07dqly8",
-   "kind": "Why sales moved",
-   "text": "Revenue rose 51% on higher FlashArray and FlashBlade shipments, price rises and faster overseas growth",
-   "url": "https://www.pops4.com/boards/company/P",
-   "label": "See why sales moved",
-   "as_of": "2026-12-09"
-  },
-  {
-   "id": "f-146ixhn",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-146ixhn",
-   "kind": "Why sales moved",
-   "text": "Subscription revenue rose 18% to $313.2M, covering all of the 17% revenue gain while services dipped",
-   "url": "https://www.pops4.com/boards/company/SAIL",
-   "label": "See why sales moved",
-   "as_of": "2026-12-09"
-  },
-  {
-   "id": "f-19wmllp",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-19wmllp",
-   "kind": "Why sales moved",
-   "text": "AI server demand lifted ISG net revenue 198%, roughly doubling Dell's quarter; CSG grew just 3%",
-   "url": "https://www.pops4.com/boards/company/DELL",
-   "label": "See why sales moved",
-   "as_of": "2026-12-08"
-  },
-  {
-   "id": "f-0p6wim3",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0p6wim3",
-   "kind": "Why sales moved",
-   "text": "Specialty rental revenue jumped 26% on a bigger, busier fleet, driving most of Sunbelt's 13% revenue gain",
-   "url": "https://www.pops4.com/boards/company/SUNB",
-   "label": "See why sales moved",
-   "as_of": "2026-12-08"
-  },
-  {
-   "id": "f-1qxw3y3",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1qxw3y3",
-   "kind": "Just filed",
-   "text": "AGCO filed a cybersecurity incident on 7 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/0001104659-26-135257-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-07"
   },
   {
    "id": "f-095jpa9",
@@ -367,22 +358,22 @@
    "as_of": "2026-12-11"
   },
   {
-   "id": "f-04k0kkp",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-04k0kkp",
+   "id": "f-1i4hlpr",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1i4hlpr",
    "kind": "Just filed",
-   "text": "STERIS filed a completed deal or change of control on 9 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1757898/000119312526492126/0001193125-26-492126-index.htm",
+   "text": "CVR Energy filed a completed deal or change of control on 15 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/0001376139-26-000054-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-09"
+   "as_of": "2026-12-15"
   },
   {
-   "id": "f-19oe77q",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-19oe77q",
+   "id": "f-1gg91ao",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1gg91ao",
    "kind": "Just filed",
-   "text": "Albemarle filed restructuring or exit costs on 7 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/0000915913-26-000136-index.htm",
+   "text": "Del Monte filed restructuring or exit costs on 15 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1047340/000104734026000054/0001047340-26-000054-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-07"
+   "as_of": "2026-12-15"
   },
   {
    "id": "f-0c66zei",
@@ -403,6 +394,15 @@
    "as_of": "2026-12-14"
   },
   {
+   "id": "f-1y0lfzo",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1y0lfzo",
+   "kind": "Just filed",
+   "text": "Lowe's filed an officer or director change on 15 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000143/0000060667-26-000143-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-15"
+  },
+  {
    "id": "f-0xq1eok",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0xq1eok",
    "kind": "Just filed",
@@ -412,13 +412,13 @@
    "as_of": "2026-12-14"
   },
   {
-   "id": "f-1nfujbm",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1nfujbm",
+   "id": "f-1fxa3fl",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1fxa3fl",
    "kind": "Just filed",
-   "text": "Jack in the Box filed an officer or director change on 11 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/807882/000080788226000113/0000807882-26-000113-index.htm",
+   "text": "Village Super Market filed an officer or director change on 15 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/103595/000010359526000025/0000103595-26-000025-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-11"
+   "as_of": "2026-12-15"
   },
   {
    "id": "f-11cloch",
@@ -439,13 +439,40 @@
    "as_of": "2026-12-14"
   },
   {
-   "id": "f-1815x4z",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1815x4z",
-   "kind": "Just filed",
-   "text": "Best Buy filed an officer or director change on 11 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000052/0000764478-26-000052-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-11"
+   "id": "f-1vacnh1",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1vacnh1",
+   "kind": "Scored",
+   "text": "The Toro filed $4.9B in revenue, inside the 80% range sealed before the answer: $3.9B to $4.9B.",
+   "url": "https://www.pops4.com/boards/company/TTC",
+   "label": "Company card",
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-0yhlvso",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0yhlvso",
+   "kind": "Scored",
+   "text": "BNB Plus filed $2M in revenue, inside the 80% range sealed before the answer: $1M to $5M.",
+   "url": "https://www.pops4.com/boards/company/BNBX",
+   "label": "Company card",
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-0x3qkte",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0x3qkte",
+   "kind": "Scored",
+   "text": "Live Ventures filed $430M in revenue, inside the 80% range sealed before the answer: $369M to $569M.",
+   "url": "https://www.pops4.com/boards/company/LIVE",
+   "label": "Company card",
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-13ew7cm",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-13ew7cm",
+   "kind": "Scored",
+   "text": "Leslie’s filed $1.1B in revenue, inside the 80% range sealed before the answer: $973M to $1.3B.",
+   "url": "https://www.pops4.com/boards/company/LESL",
+   "label": "Company card",
+   "as_of": "2026-12-16"
   },
   {
    "id": "f-1ybg5zc",
@@ -464,42 +491,6 @@
    "url": "https://www.pops4.com/boards/company/BRN",
    "label": "Company card",
    "as_of": "2026-12-15"
-  },
-  {
-   "id": "f-0lssvft",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0lssvft",
-   "kind": "Scored",
-   "text": "Rci Hospitality Holdings filed $285M in revenue, inside the 80% range sealed before the answer: $215M to $336M.",
-   "url": "https://www.pops4.com/boards/company/RICK",
-   "label": "Company card",
-   "as_of": "2026-12-15"
-  },
-  {
-   "id": "f-07rgl8h",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-07rgl8h",
-   "kind": "Scored",
-   "text": "Energy Services of America filed $461M in revenue, inside the 80% range sealed before the answer: $389M to $625M.",
-   "url": "https://www.pops4.com/boards/company/ESOA",
-   "label": "Company card",
-   "as_of": "2026-12-14"
-  },
-  {
-   "id": "f-0h7024d",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0h7024d",
-   "kind": "Scored",
-   "text": "Gencor Industries filed $119M in revenue, inside the 80% range sealed before the answer: $100M to $136M.",
-   "url": "https://www.pops4.com/boards/company/GENC",
-   "label": "Company card",
-   "as_of": "2026-12-14"
-  },
-  {
-   "id": "f-064dxyg",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-064dxyg",
-   "kind": "Scored",
-   "text": "Embecta filed $1.1B in revenue, inside the 80% range sealed before the answer: $943M to $1.1B.",
-   "url": "https://www.pops4.com/boards/company/EMBC",
-   "label": "Company card",
-   "as_of": "2026-12-14"
   },
   {
    "id": "f-06o7of3",
@@ -2073,7 +2064,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-16T06:36:28.139Z",
+ "updated": "2026-12-16T21:46:53.232Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
