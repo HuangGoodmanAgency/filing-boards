@@ -349,6 +349,15 @@
    "as_of": "2026-12-11"
   },
   {
+   "id": "f-1a8xkbd",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1a8xkbd",
+   "kind": "Just filed",
+   "text": "Sysco filed a completed deal or change of control on 16 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/0001104659-26-137621-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-16"
+  },
+  {
    "id": "f-0rzkwtf",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0rzkwtf",
    "kind": "Just filed",
@@ -356,15 +365,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026078650/0001628280-26-078650-index.htm",
    "label": "The filing",
    "as_of": "2026-12-11"
-  },
-  {
-   "id": "f-1i4hlpr",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1i4hlpr",
-   "kind": "Just filed",
-   "text": "CVR Energy filed a completed deal or change of control on 15 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/0001376139-26-000054-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-15"
   },
   {
    "id": "f-1gg91ao",
@@ -394,6 +394,15 @@
    "as_of": "2026-12-14"
   },
   {
+   "id": "f-0fle17i",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0fle17i",
+   "kind": "Just filed",
+   "text": "Hecla Mining filed an auditor change on 16 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/0001437749-26-040042-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-16"
+  },
+  {
    "id": "f-1y0lfzo",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1y0lfzo",
    "kind": "Just filed",
@@ -403,13 +412,13 @@
    "as_of": "2026-12-15"
   },
   {
-   "id": "f-0xq1eok",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0xq1eok",
+   "id": "f-0wk8zja",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0wk8zja",
    "kind": "Just filed",
-   "text": "Mettler-Toledo filed an officer or director change on 14 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1037646/000103764626000124/0001037646-26-000124-index.htm",
+   "text": "Globe Life filed an officer or director change on 16 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320335/000032033526000240/0000320335-26-000240-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-14"
+   "as_of": "2026-12-16"
   },
   {
    "id": "f-1fxa3fl",
@@ -421,22 +430,58 @@
    "as_of": "2026-12-15"
   },
   {
-   "id": "f-11cloch",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-11cloch",
+   "id": "f-07nt96o",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-07nt96o",
    "kind": "Just filed",
-   "text": "Plug Power filed an officer or director change on 14 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926136747/0001104659-26-136747-index.htm",
+   "text": "General Motors filed an officer or director change on 15 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/0001193125-26-496757-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-14"
+   "as_of": "2026-12-15"
   },
   {
-   "id": "f-13s0ugz",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-13s0ugz",
+   "id": "f-12ftml9",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-12ftml9",
    "kind": "Just filed",
-   "text": "Johnson & Johnson filed an officer or director change on 14 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/0000200406-26-000221-index.htm",
+   "text": "United Natural Foods filed an officer or director change on 16 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000042/0001020859-26-000042-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-14"
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-0d9yd91",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0d9yd91",
+   "kind": "Scored",
+   "text": "Deere & filed $47.7B in revenue, inside the 80% range sealed before the answer: $33.6B to $48.6B.",
+   "url": "https://www.pops4.com/boards/company/DE",
+   "label": "Company card",
+   "as_of": "2026-12-17"
+  },
+  {
+   "id": "f-1kbsk8e",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1kbsk8e",
+   "kind": "Scored",
+   "text": "Deere John Capital filed $4.7B in revenue, inside the 80% range sealed before the answer: $4.4B to $6.5B.",
+   "url": "https://www.pops4.com/boards/company/27673",
+   "label": "Company card",
+   "as_of": "2026-12-17"
+  },
+  {
+   "id": "f-0l30yul",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0l30yul",
+   "kind": "Scored",
+   "text": "Nordson filed $3.1B in revenue, inside the 80% range sealed before the answer: $2.6B to $3.1B.",
+   "url": "https://www.pops4.com/boards/company/NDSN",
+   "label": "Company card",
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-13sxoje",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-13sxoje",
+   "kind": "Scored",
+   "text": "Broadcom filed $106.5B in revenue, outside the 80% range sealed before the answer: $67.1B to $87.2B.",
+   "url": "https://www.pops4.com/boards/company/AVGO",
+   "label": "Company card",
+   "as_of": "2026-12-16"
   },
   {
    "id": "f-1vacnh1",
@@ -455,42 +500,6 @@
    "url": "https://www.pops4.com/boards/company/BNBX",
    "label": "Company card",
    "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-0x3qkte",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0x3qkte",
-   "kind": "Scored",
-   "text": "Live Ventures filed $430M in revenue, inside the 80% range sealed before the answer: $369M to $569M.",
-   "url": "https://www.pops4.com/boards/company/LIVE",
-   "label": "Company card",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-13ew7cm",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-13ew7cm",
-   "kind": "Scored",
-   "text": "Leslie’s filed $1.1B in revenue, inside the 80% range sealed before the answer: $973M to $1.3B.",
-   "url": "https://www.pops4.com/boards/company/LESL",
-   "label": "Company card",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-1ybg5zc",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1ybg5zc",
-   "kind": "Scored",
-   "text": "Optex Systems Holdings filed $44M in revenue, inside the 80% range sealed before the answer: $30M to $82M.",
-   "url": "https://www.pops4.com/boards/company/OPXS",
-   "label": "Company card",
-   "as_of": "2026-12-15"
-  },
-  {
-   "id": "f-12aery7",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-12aery7",
-   "kind": "Scored",
-   "text": "Barnwell Industries filed $12M in revenue, inside the 80% range sealed before the answer: $5M to $20M.",
-   "url": "https://www.pops4.com/boards/company/BRN",
-   "label": "Company card",
-   "as_of": "2026-12-15"
   },
   {
    "id": "f-06o7of3",
@@ -2064,7 +2073,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-16T21:46:53.232Z",
+ "updated": "2026-12-17T17:36:17.200Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
