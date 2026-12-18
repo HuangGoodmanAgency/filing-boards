@@ -16,6 +16,42 @@
  },
  "facts": [
   {
+   "id": "f-1j2fqlc",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1j2fqlc",
+   "kind": "Receipts",
+   "text": "Nucor just named a new CEO. Its free cash fell from eight billion to below zero.",
+   "url": "https://www.pops4.com/boards/company/NUE",
+   "label": "See the receipts",
+   "as_of": "2026-12-18"
+  },
+  {
+   "id": "f-0i22kqc",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0i22kqc",
+   "kind": "Receipts",
+   "text": "Sysco just paid $21.6 billion in cash. Here is what its own numbers say.",
+   "url": "https://www.pops4.com/boards/company/SYY",
+   "label": "See the receipts",
+   "as_of": "2026-12-18"
+  },
+  {
+   "id": "f-157ehnh",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-157ehnh",
+   "kind": "Receipts",
+   "text": "Globe Life's co-CEO will retire. Here is the cash number behind $6 billion.",
+   "url": "https://www.pops4.com/boards/company/GL",
+   "label": "See the receipts",
+   "as_of": "2026-12-18"
+  },
+  {
+   "id": "f-1wyo5nc",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1wyo5nc",
+   "kind": "Receipts",
+   "text": "Encompass Health’s CEO will retire. Its capital spending nearly tripled.",
+   "url": "https://www.pops4.com/boards/company/EHC",
+   "label": "See the receipts",
+   "as_of": "2026-12-18"
+  },
+  {
    "id": "f-1pnj8cv",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1pnj8cv",
    "kind": "Receipts",
@@ -196,40 +232,58 @@
    "as_of": "2026-12-11"
   },
   {
-   "id": "f-0vvyzok",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0vvyzok",
-   "kind": "Receipts",
-   "text": "AGCO filed a cyber incident. Here is how its cash doubled while sales fell.",
-   "url": "https://www.pops4.com/boards/company/AGCO",
-   "label": "See the receipts",
-   "as_of": "2026-12-09"
+   "id": "f-079tvh5",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-079tvh5",
+   "kind": "Why sales moved",
+   "text": "Revenue rose 4% to $19.4B, led by EMEA and the Americas, while a stronger dollar shaved about 1 point",
+   "url": "https://www.pops4.com/boards/company/ACN",
+   "label": "See why sales moved",
+   "as_of": "2026-12-17"
   },
   {
-   "id": "f-089kbu7",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-089kbu7",
-   "kind": "Receipts",
-   "text": "Albemarle will never restart this lithium plant. Up to $2.6 billion, written off.",
-   "url": "https://www.pops4.com/boards/company/ALB",
-   "label": "See the receipts",
-   "as_of": "2026-12-09"
+   "id": "f-0gmg807",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0gmg807",
+   "kind": "Why sales moved",
+   "text": "Demand for aftermarket parts and defense electronics, plus acquisitions, lifted sales 21% to a record",
+   "url": "https://www.pops4.com/boards/company/HEI",
+   "label": "See why sales moved",
+   "as_of": "2026-12-17"
   },
   {
-   "id": "f-084v509",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-084v509",
-   "kind": "Receipts",
-   "text": "Netcapital changed auditors this week. Its revenue fell eighty-two percent.",
-   "url": "https://www.pops4.com/boards/company/NCPL",
-   "label": "See the receipts",
-   "as_of": "2026-12-09"
+   "id": "f-1fd9n1j",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1fd9n1j",
+   "kind": "Why sales moved",
+   "text": "AI network testing lifted communications revenue 39%; acquisitions added 6 points of the 33% rise",
+   "url": "https://www.pops4.com/boards/company/KEYS",
+   "label": "See why sales moved",
+   "as_of": "2026-12-17"
   },
   {
-   "id": "f-1ak4zqp",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1ak4zqp",
-   "kind": "Receipts",
-   "text": "Archer Aviation made $300,000 last year. This week it bought $200 million in sales.",
-   "url": "https://www.pops4.com/boards/company/ACHR",
-   "label": "See the receipts",
-   "as_of": "2026-12-09"
+   "id": "f-0lukll1",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0lukll1",
+   "kind": "Why sales moved",
+   "text": "A full year of Ansys added $2.3B; Design Automation rose 49.3% while Design IP grew 6.1%",
+   "url": "https://www.pops4.com/boards/company/SNPS",
+   "label": "See why sales moved",
+   "as_of": "2026-12-17"
+  },
+  {
+   "id": "f-0mc5i32",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0mc5i32",
+   "kind": "Why sales moved",
+   "text": "Chip revenue roughly doubled to $74.9B, driving most of a 67% jump; software grew 17.0% to $31.6B",
+   "url": "https://www.pops4.com/boards/company/AVGO",
+   "label": "See why sales moved",
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-06j9f1l",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-06j9f1l",
+   "kind": "Why sales moved",
+   "text": "Sales rose 13% on higher comparable sales and gas prices, with 27 net new warehouses adding the rest",
+   "url": "https://www.pops4.com/boards/company/COST",
+   "label": "See why sales moved",
+   "as_of": "2026-12-16"
   },
   {
    "id": "f-0x2y05r",
@@ -284,60 +338,6 @@
    "url": "https://www.pops4.com/boards/company/FIZZ",
    "label": "See why sales moved",
    "as_of": "2026-12-10"
-  },
-  {
-   "id": "f-0hwett6",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0hwett6",
-   "kind": "Why sales moved",
-   "text": "Expiring Calvin Klein and Tommy Hilfiger licenses cut sales; Marc Jacobs and owned brands offset part",
-   "url": "https://www.pops4.com/boards/company/GIII",
-   "label": "See why sales moved",
-   "as_of": "2026-12-10"
-  },
-  {
-   "id": "f-13a858o",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-13a858o",
-   "kind": "Why sales moved",
-   "text": "Revenue rose 40% on more booking and payment volume plus wider Expense Management subscriptions",
-   "url": "https://www.pops4.com/boards/company/NAVN",
-   "label": "See why sales moved",
-   "as_of": "2026-12-10"
-  },
-  {
-   "id": "f-0u2thxi",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0u2thxi",
-   "kind": "Why sales moved",
-   "text": "Revenue rose 32% to $107.1M as defense and intelligence customers expanded large existing contracts",
-   "url": "https://www.pops4.com/boards/company/PL",
-   "label": "See why sales moved",
-   "as_of": "2026-12-10"
-  },
-  {
-   "id": "f-11pfn4d",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-11pfn4d",
-   "kind": "Why sales moved",
-   "text": "RH revenue rose to $909.0M from $884.0M, led by the RH Segment, with Waterworks also up",
-   "url": "https://www.pops4.com/boards/company/RH",
-   "label": "See why sales moved",
-   "as_of": "2026-12-10"
-  },
-  {
-   "id": "f-0xby7fk",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0xby7fk",
-   "kind": "Why sales moved",
-   "text": "Free People, Nuuly rentals and wholesale led a $135.7M rise, while Anthropologie comps lagged at 1.7%",
-   "url": "https://www.pops4.com/boards/company/URBN",
-   "label": "See why sales moved",
-   "as_of": "2026-12-10"
-  },
-  {
-   "id": "f-1g1a3fo",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1g1a3fo",
-   "kind": "Why sales moved",
-   "text": "Drone sales, the ESAero deal and funded R&D lifted revenue 16%, while space and cyber work shrank",
-   "url": "https://www.pops4.com/boards/company/AVAV",
-   "label": "See why sales moved",
-   "as_of": "2026-12-09"
   },
   {
    "id": "f-095jpa9",
@@ -403,13 +403,13 @@
    "as_of": "2026-12-16"
   },
   {
-   "id": "f-1y0lfzo",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1y0lfzo",
+   "id": "f-02gtowo",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-02gtowo",
    "kind": "Just filed",
-   "text": "Lowe's filed an officer or director change on 15 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000143/0000060667-26-000143-index.htm",
+   "text": "BNB Standard filed an auditor change on 17 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000103/0001482541-26-000103-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-15"
+   "as_of": "2026-12-17"
   },
   {
    "id": "f-0wk8zja",
@@ -421,24 +421,6 @@
    "as_of": "2026-12-16"
   },
   {
-   "id": "f-1fxa3fl",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1fxa3fl",
-   "kind": "Just filed",
-   "text": "Village Super Market filed an officer or director change on 15 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/103595/000010359526000025/0000103595-26-000025-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-15"
-  },
-  {
-   "id": "f-07nt96o",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-07nt96o",
-   "kind": "Just filed",
-   "text": "General Motors filed an officer or director change on 15 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/0001193125-26-496757-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-15"
-  },
-  {
    "id": "f-12ftml9",
    "ref": "https://www.pops4.com/boards/pour/ref/f-12ftml9",
    "kind": "Just filed",
@@ -448,58 +430,85 @@
    "as_of": "2026-12-16"
   },
   {
-   "id": "f-0d9yd91",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0d9yd91",
+   "id": "f-0adn9gk",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0adn9gk",
+   "kind": "Just filed",
+   "text": "EOG Resources filed an officer or director change on 16 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/821189/000119312526499372/0001193125-26-499372-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-03s7gzm",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-03s7gzm",
+   "kind": "Just filed",
+   "text": "AutoZone filed an officer or director change on 16 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-08xzv5g",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-08xzv5g",
+   "kind": "Just filed",
+   "text": "Expand Energy filed an officer or director change on 16 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/895126/000110465926137888/0001104659-26-137888-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-16"
+  },
+  {
+   "id": "f-0w2gnhd",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0w2gnhd",
    "kind": "Scored",
-   "text": "Deere & filed $47.7B in revenue, inside the 80% range sealed before the answer: $33.6B to $48.6B.",
-   "url": "https://www.pops4.com/boards/company/DE",
+   "text": "Mission Produce filed $1.5B in revenue, inside the 80% range sealed before the answer: $1.3B to $1.8B.",
+   "url": "https://www.pops4.com/boards/company/AVO",
+   "label": "Company card",
+   "as_of": "2026-12-18"
+  },
+  {
+   "id": "f-0ff95tm",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0ff95tm",
+   "kind": "Scored",
+   "text": "Synopsys filed $9.8B in revenue, outside the 80% range sealed before the answer: $7.0B to $8.7B.",
+   "url": "https://www.pops4.com/boards/company/SNPS",
+   "label": "Company card",
+   "as_of": "2026-12-18"
+  },
+  {
+   "id": "f-0aukh79",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0aukh79",
+   "kind": "Scored",
+   "text": "Heico filed $5.4B in revenue, inside the 80% range sealed before the answer: $4.8B to $6.0B.",
+   "url": "https://www.pops4.com/boards/company/HEI",
+   "label": "Company card",
+   "as_of": "2026-12-18"
+  },
+  {
+   "id": "f-1y61djk",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1y61djk",
+   "kind": "Scored",
+   "text": "Keysight Technologies filed $7.2B in revenue, outside the 80% range sealed before the answer: $4.8B to $6.2B.",
+   "url": "https://www.pops4.com/boards/company/KEYS",
    "label": "Company card",
    "as_of": "2026-12-17"
   },
   {
-   "id": "f-1kbsk8e",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1kbsk8e",
+   "id": "f-1h47t8y",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1h47t8y",
    "kind": "Scored",
-   "text": "Deere John Capital filed $4.7B in revenue, inside the 80% range sealed before the answer: $4.4B to $6.5B.",
-   "url": "https://www.pops4.com/boards/company/27673",
+   "text": "Photronics filed $871M in revenue, inside the 80% range sealed before the answer: $694M to $990M.",
+   "url": "https://www.pops4.com/boards/company/PLAB",
    "label": "Company card",
    "as_of": "2026-12-17"
   },
   {
-   "id": "f-0l30yul",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0l30yul",
+   "id": "f-0wm67c4",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0wm67c4",
    "kind": "Scored",
-   "text": "Nordson filed $3.1B in revenue, inside the 80% range sealed before the answer: $2.6B to $3.1B.",
-   "url": "https://www.pops4.com/boards/company/NDSN",
+   "text": "Good         Times Restaurants filed $133M in revenue, inside the 80% range sealed before the answer: $122M to $159M.",
+   "url": "https://www.pops4.com/boards/company/GTIM",
    "label": "Company card",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-13sxoje",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-13sxoje",
-   "kind": "Scored",
-   "text": "Broadcom filed $106.5B in revenue, outside the 80% range sealed before the answer: $67.1B to $87.2B.",
-   "url": "https://www.pops4.com/boards/company/AVGO",
-   "label": "Company card",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-1vacnh1",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1vacnh1",
-   "kind": "Scored",
-   "text": "The Toro filed $4.9B in revenue, inside the 80% range sealed before the answer: $3.9B to $4.9B.",
-   "url": "https://www.pops4.com/boards/company/TTC",
-   "label": "Company card",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-0yhlvso",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0yhlvso",
-   "kind": "Scored",
-   "text": "BNB Plus filed $2M in revenue, inside the 80% range sealed before the answer: $1M to $5M.",
-   "url": "https://www.pops4.com/boards/company/BNBX",
-   "label": "Company card",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "id": "f-06o7of3",
@@ -2073,7 +2082,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-17T17:36:17.200Z",
+ "updated": "2026-12-18T18:10:21.033Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
