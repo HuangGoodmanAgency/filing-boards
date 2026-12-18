@@ -1,0 +1,205 @@
+{
+ "name": "Newly appointed CFOs every morning (SEC 8-K, Apify)",
+ "nodes": [
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "0 14 * * 1-5"
+      }
+     ]
+    }
+   },
+   "id": "94a51e27-60ef-4ccd-a253-ae90b9dc6264",
+   "name": "Schedule",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    0,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.apify.com/v2/acts/pops4~sec-executive-appointments-and-departures/run-sync-get-dataset-items?timeout=300&format=json&clean=true",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={\"days\": 2, \"new_only\": false, \"min_revenue_usd\": 0, \"max_items\": 300}",
+    "options": {
+     "timeout": 300000
+    }
+   },
+   "id": "3691172b-dd4e-4cbb-a764-b8c9d6ec07e1",
+   "name": "New Executive Leads (Apify)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    260,
+    0
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Apify API token"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": false,
+      "leftValue": "",
+      "typeValidation": "loose"
+     },
+     "conditions": [
+      {
+       "id": "09a9c16c-67e3-4e4c-9c91-d17543267264",
+       "leftValue": "={{ $json.what_the_filing_says }} {{ $json.items }}",
+       "rightValue": "chief financial officer|\\bCFO\\b|principal financial officer",
+       "operator": {
+        "type": "string",
+        "operation": "regex"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "aef94531-91bf-4fdd-8536-f4791fbf4eaf",
+   "name": "CFO only",
+   "type": "n8n-nodes-base.filter",
+   "typeVersion": 2.2,
+   "position": [
+    520,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "removeItemsSeenInPreviousExecutions",
+    "dedupeValue": "={{ $json.filing_url }}",
+    "options": {}
+   },
+   "id": "aac57578-b0ac-4668-8aef-c2a4097986be",
+   "name": "Only filings not seen before",
+   "type": "n8n-nodes-base.removeDuplicates",
+   "typeVersion": 2,
+   "position": [
+    780,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "post",
+    "select": "channel",
+    "channelId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "#new-cfos"
+    },
+    "text": "=*New CFO at {{ $json.company }}* ({{ $json.ticker }}, {{ $json.sector }}, revenue {{ $json.revenue_usd }})\n{{ $json.what_the_filing_says }}\nFiled {{ $json.sec_accepted }} - <{{ $json.filing_url }}|SEC filing> - <{{ $json.company_card }}|company card>",
+    "otherOptions": {}
+   },
+   "id": "634f64ae-8b5a-450f-9793-939aa1372a4e",
+   "name": "Post new CFOs",
+   "type": "n8n-nodes-base.slack",
+   "typeVersion": 2.3,
+   "position": [
+    1040,
+    0
+   ],
+   "credentials": {
+    "slackApi": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Slack"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "content": "New Executive Leads — CEO, CFO & CMO Job Changes\nApify Store: https://apify.com/pops4/sec-executive-appointments-and-departures  ($0.005 per change; the start event is $0.00005 a run; no platform cost to you)\nCredential: HTTP Header Auth, name Authorization, value 'Bearer <your Apify API token>' (Apify Console > Settings > API & Integrations).\nRuns 14:00 UTC Mon-Fri (09:00 New York), reads two days of officer changes, keeps the CFO lines and drops filings already posted. The filing's own sentence with the title arrives at the 13:15 UTC rebuild of the next business day, which is why the run is after it. About 30 changes a day: roughly $0.15 a day.",
+    "height": 240,
+    "width": 420
+   },
+   "id": "1c0fee0a-5419-46e9-90a1-ce926830abab",
+   "name": "Read me",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    0,
+    -300
+   ]
+  }
+ ],
+ "connections": {
+  "Schedule": {
+   "main": [
+    [
+     {
+      "node": "New Executive Leads (Apify)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "New Executive Leads (Apify)": {
+   "main": [
+    [
+     {
+      "node": "CFO only",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "CFO only": {
+   "main": [
+    [
+     {
+      "node": "Only filings not seen before",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Only filings not seen before": {
+   "main": [
+    [
+     {
+      "node": "Post new CFOs",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "UTC"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": false
+ },
+ "tags": [
+  {
+   "name": "SEC filings"
+  },
+  {
+   "name": "Apify"
+  }
+ ]
+}

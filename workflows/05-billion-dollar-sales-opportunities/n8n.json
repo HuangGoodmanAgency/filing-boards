@@ -1,0 +1,183 @@
+{
+ "name": "New sales opportunities at billion-dollar companies (SEC 8-K, Apify)",
+ "nodes": [
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "0 12 * * 1-5"
+      }
+     ]
+    }
+   },
+   "id": "fb1e866f-fdaa-444e-ba48-9025d99e5efa",
+   "name": "Schedule",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    0,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.apify.com/v2/acts/pops4~sec-executive-appointments-and-departures/run-sync-get-dataset-items?timeout=300&format=json&clean=true",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={\"days\": 1, \"new_only\": true, \"min_revenue_usd\": 1000000000, \"max_items\": 300}",
+    "options": {
+     "timeout": 300000
+    }
+   },
+   "id": "0bfae4c2-cdd2-459b-bfbc-3a2535f1b824",
+   "name": "New Executive Leads, revenue ≥ $1B (Apify)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    260,
+    0
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Apify API token"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "append",
+    "documentId": {
+     "__rl": true,
+     "mode": "url",
+     "value": "https://docs.google.com/spreadsheets/d/REPLACE_WITH_YOUR_SHEET_ID/edit"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Leads"
+    },
+    "options": {},
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [],
+     "schema": []
+    }
+   },
+   "id": "afdc8b47-5696-47d7-9c1b-b99fc14eaea0",
+   "name": "Append to Leads sheet",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    520,
+    0
+   ],
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Google Sheets"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "resource": "message",
+    "operation": "post",
+    "select": "channel",
+    "channelId": {
+     "__rl": true,
+     "mode": "name",
+     "value": "#sales-leads"
+    },
+    "text": "=*{{ $json.company }}* ({{ $json.ticker }}, {{ $json.sector }}, revenue {{ $json.revenue_usd }}, {{ $json.city }} {{ $json.state }}): {{ $json.what_the_filing_says }}\n<{{ $json.filing_url }}|SEC filing> · <{{ $json.company_card }}|company card>",
+    "otherOptions": {}
+   },
+   "id": "757ac1f8-42fb-45c8-bfb8-3dc982ecdb68",
+   "name": "Tell the sales channel",
+   "type": "n8n-nodes-base.slack",
+   "typeVersion": 2.3,
+   "position": [
+    780,
+    0
+   ],
+   "credentials": {
+    "slackApi": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Slack"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "content": "New Executive Leads — CEO, CFO & CMO Job Changes\nApify Store: https://apify.com/pops4/sec-executive-appointments-and-departures  ($0.005 per change; the start event is $0.00005 a run; no platform cost to you)\nCredential: HTTP Header Auth, name Authorization, value 'Bearer <your Apify API token>' (Apify Console > Settings > API & Integrations).\n12:00 UTC weekdays, new_only=true, min_revenue_usd=1e9: every officer or director change at a company with at least $1B revenue in its own 10-K, appended to a Leads sheet and posted to Slack. Add sectors: [\"Software\"] or exchanges to the input to narrow it.",
+    "height": 240,
+    "width": 420
+   },
+   "id": "43b850cd-b2ee-4436-9198-2e9a1f8e20f3",
+   "name": "Read me",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    0,
+    -300
+   ]
+  }
+ ],
+ "connections": {
+  "Schedule": {
+   "main": [
+    [
+     {
+      "node": "New Executive Leads, revenue ≥ $1B (Apify)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "New Executive Leads, revenue ≥ $1B (Apify)": {
+   "main": [
+    [
+     {
+      "node": "Append to Leads sheet",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Append to Leads sheet": {
+   "main": [
+    [
+     {
+      "node": "Tell the sales channel",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "UTC"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": false
+ },
+ "tags": [
+  {
+   "name": "SEC filings"
+  },
+  {
+   "name": "Apify"
+  }
+ ]
+}

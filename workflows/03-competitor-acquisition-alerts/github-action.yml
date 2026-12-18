@@ -1,0 +1,30 @@
+# Alerts when competitors announce acquisitions
+# Copy this file to .github/workflows/ in your repository, add the secret APIFY_TOKEN (Settings > Secrets > Actions),
+# copy the folder 03-competitor-acquisition-alerts/ and shared/ from this repository, and the workflow commits a fresh CSV on every run.
+name: Alerts when competitors announce acquisitions
+on:
+  schedule:
+    - cron: "5 10-23 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run the Apify Actor and write CSV
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          COMPETITORS: ${{ vars.COMPETITORS }}
+        run: node shared/run-actor.mjs 03-competitor-acquisition-alerts
+      - name: Commit the results
+        run: |
+          git config user.name "filings-bot"
+          git config user.email "filings-bot@users.noreply.github.com"
+          git add 03-competitor-acquisition-alerts/output.csv 03-competitor-acquisition-alerts/output.json
+          git diff --cached --quiet || git commit -m "Alerts when competitors announce acquisitions: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

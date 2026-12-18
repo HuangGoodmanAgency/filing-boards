@@ -1,0 +1,36 @@
+{
+ "actor": "pops4~sec-deal-events-ipo-mergers-agreements",
+ "store": "https://apify.com/pops4/sec-deal-events-ipo-mergers-agreements",
+ "title": "M&A & IPO Deal Tracker — New Deals & Financial Terms",
+ "price": "$0.005 per event, $0.02 per deal-terms row",
+ "input": {
+  "event_types": [
+   "mergers_completed",
+   "material_agreements"
+  ],
+  "days": 2,
+  "new_only": true,
+  "min_revenue_usd": 0,
+  "max_items": 300
+ },
+ "filter": {
+  "fields": [
+   "company",
+   "what_the_filing_says"
+  ],
+  "regex": "Competitor One|Competitor Two|Competitor Three",
+  "env": "COMPETITORS"
+ },
+ "csv_columns": [
+  "event_type",
+  "company",
+  "ticker",
+  "form",
+  "items",
+  "sec_accepted",
+  "what_the_filing_says",
+  "cash_per_share",
+  "termination_fee_usd",
+  "filing_url"
+ ]
+}
