@@ -16,6 +16,42 @@
  },
  "facts": [
   {
+   "id": "f-15e9bzh",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-15e9bzh",
+   "kind": "Receipts",
+   "text": "AMCON declared a dividend. Its operating cash fell from $18.7 million to $15,827.",
+   "url": "https://www.pops4.com/boards/company/DIT",
+   "label": "See the receipts",
+   "as_of": "2026-12-22"
+  },
+  {
+   "id": "f-1bnrlqz",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1bnrlqz",
+   "kind": "Receipts",
+   "text": "V2X changed auditors on a four point five billion dollar business. Here is what its numbers say.",
+   "url": "https://www.pops4.com/boards/company/VVX",
+   "label": "See the receipts",
+   "as_of": "2026-12-22"
+  },
+  {
+   "id": "f-187lg2f",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-187lg2f",
+   "kind": "Receipts",
+   "text": "Hecla Mining changed auditors this week. Here is its cash swing.",
+   "url": "https://www.pops4.com/boards/company/HL",
+   "label": "See the receipts",
+   "as_of": "2026-12-22"
+  },
+  {
+   "id": "f-0t9twfg",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0t9twfg",
+   "kind": "Receipts",
+   "text": "Rocket Lab just bought Iridium. Here is the cash swing behind the deal.",
+   "url": "https://www.pops4.com/boards/company/IRDM",
+   "label": "See the receipts",
+   "as_of": "2026-12-22"
+  },
+  {
    "id": "f-15cbqws",
    "ref": "https://www.pops4.com/boards/pour/ref/f-15cbqws",
    "kind": "Receipts",
@@ -196,40 +232,13 @@
    "as_of": "2026-12-15"
   },
   {
-   "id": "f-1krrmda",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1krrmda",
-   "kind": "Receipts",
-   "text": "LiveWire filed Chapter 11 this week. Here is where the cash went.",
-   "url": "https://www.pops4.com/boards/company/LVWR",
-   "label": "See the receipts",
-   "as_of": "2026-12-14"
-  },
-  {
-   "id": "f-1rlyi7c",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1rlyi7c",
-   "kind": "Receipts",
-   "text": "Treeline Biosciences filed a control change with $446 million in cash. Here is the burn.",
-   "url": "https://www.pops4.com/boards/company/LAB",
-   "label": "See the receipts",
-   "as_of": "2026-12-14"
-  },
-  {
-   "id": "f-05ks7p7",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-05ks7p7",
-   "kind": "Receipts",
-   "text": "TOMI changed auditors. Sales fell from twenty-five million to five point six.",
-   "url": "https://www.pops4.com/boards/company/TOMZ",
-   "label": "See the receipts",
-   "as_of": "2026-12-14"
-  },
-  {
-   "id": "f-048ozsp",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-048ozsp",
-   "kind": "Receipts",
-   "text": "Palisades Venture's auditor resigned. Sales grew, yet cash went negative.",
-   "url": "https://www.pops4.com/boards/company/PVIT",
-   "label": "See the receipts",
-   "as_of": "2026-12-14"
+   "id": "f-1n98zrg",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1n98zrg",
+   "kind": "Why sales moved",
+   "text": "All three segments grew, led by Life Sciences and Diagnostics; currency added 2 points of the 9% rise",
+   "url": "https://www.pops4.com/boards/company/A",
+   "label": "See why sales moved",
+   "as_of": "2026-12-21"
   },
   {
    "id": "f-0qug03x",
@@ -273,6 +282,15 @@
    "kind": "Why sales moved",
    "text": "Revenue rose 4% to $19.4B, led by EMEA and the Americas, while a stronger dollar shaved about 1 point",
    "url": "https://www.pops4.com/boards/company/ACN",
+   "label": "See why sales moved",
+   "as_of": "2026-12-17"
+  },
+  {
+   "id": "f-17jm62z",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-17jm62z",
+   "kind": "Why sales moved",
+   "text": "Calavo deal added avocado volume and Prepared Foods sales, while avocado prices fell 20% on bigger supply",
+   "url": "https://www.pops4.com/boards/company/AVO",
    "label": "See why sales moved",
    "as_of": "2026-12-17"
   },
@@ -322,31 +340,13 @@
    "as_of": "2026-12-16"
   },
   {
-   "id": "f-13gsjb0",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-13gsjb0",
-   "kind": "Why sales moved",
-   "text": "Sales rose 10.2% to $3.1B, led by 23.8% organic growth in electronics (ATS), helped by a weaker dollar",
-   "url": "https://www.pops4.com/boards/company/NDSN",
-   "label": "See why sales moved",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-02la7yk",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-02la7yk",
-   "kind": "Why sales moved",
-   "text": "Net price, the Tornado deal and more volume lifted sales 7.5%, led by Professional's 8.5% rise",
-   "url": "https://www.pops4.com/boards/company/TTC",
-   "label": "See why sales moved",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-095jpa9",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-095jpa9",
+   "id": "f-0eowfl4",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0eowfl4",
    "kind": "Just filed",
-   "text": "Franklin Electric filed a completed deal or change of control on 11 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/38725/000003872526000078/0000038725-26-000078-index.htm",
+   "text": "Ani Pharmaceuticals filed a completed deal or change of control on 21 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/0001023024-26-000086-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-11"
+   "as_of": "2026-12-21"
   },
   {
    "id": "f-1a8xkbd",
@@ -358,13 +358,13 @@
    "as_of": "2026-12-16"
   },
   {
-   "id": "f-0rzkwtf",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0rzkwtf",
+   "id": "f-1i4hlpr",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1i4hlpr",
    "kind": "Just filed",
-   "text": "International Paper filed a completed deal or change of control on 11 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026078650/0001628280-26-078650-index.htm",
+   "text": "CVR Energy filed a completed deal or change of control on 15 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/0001376139-26-000054-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-11"
+   "as_of": "2026-12-15"
   },
   {
    "id": "f-1gg91ao",
@@ -439,31 +439,58 @@
    "as_of": "2026-12-18"
   },
   {
-   "id": "f-1hefg53",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1hefg53",
+   "id": "f-00v8mmg",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-00v8mmg",
    "kind": "Just filed",
-   "text": "Kimberly-Clark filed an officer or director change on 18 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026080397/0001628280-26-080397-index.htm",
+   "text": "Stoneridge filed an officer or director change on 21 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1043337/000104333726000095/0001043337-26-000095-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-18"
+   "as_of": "2026-12-21"
   },
   {
-   "id": "f-0ixawgs",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0ixawgs",
+   "id": "f-1j58whe",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1j58whe",
    "kind": "Just filed",
-   "text": "C.H. Robinson filed an officer or director change on 18 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1043277/000119312526503242/0001193125-26-503242-index.htm",
+   "text": "Starling Oncology filed an officer or director change on 21 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326001645/0001079973-26-001645-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-18"
+   "as_of": "2026-12-21"
   },
   {
-   "id": "f-0u10hci",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0u10hci",
+   "id": "f-0pwook3",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0pwook3",
    "kind": "Just filed",
-   "text": "Whirlpool filed an officer or director change on 18 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000080/0000106640-26-000080-index.htm",
+   "text": "United Airlines filed an officer or director change on 21 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/100517/000110465926139611/0001104659-26-139611-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-18"
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "f-0zr42vq",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0zr42vq",
+   "kind": "Scored",
+   "text": "Track Group filed $37M in revenue, inside the 80% range sealed before the answer: $23M to $49M.",
+   "url": "https://www.pops4.com/boards/company/TRCK",
+   "label": "Company card",
+   "as_of": "2026-12-22"
+  },
+  {
+   "id": "f-1j3yt03",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1j3yt03",
+   "kind": "Scored",
+   "text": "Innovative Solutions And Support filed $105M in revenue, inside the 80% range sealed before the answer: $90M to $193M.",
+   "url": "https://www.pops4.com/boards/company/IA",
+   "label": "Company card",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "f-1h32z6h",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1h32z6h",
+   "kind": "Scored",
+   "text": "R F Industries filed $89M in revenue, inside the 80% range sealed before the answer: $57M to $137M.",
+   "url": "https://www.pops4.com/boards/company/RFIL",
+   "label": "Company card",
+   "as_of": "2026-12-21"
   },
   {
    "id": "f-1kcxtz8",
@@ -491,33 +518,6 @@
    "url": "https://www.pops4.com/boards/company/FWDI",
    "label": "Company card",
    "as_of": "2026-12-21"
-  },
-  {
-   "id": "f-03sqeh9",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-03sqeh9",
-   "kind": "Scored",
-   "text": "Csp filed $57M in revenue, inside the 80% range sealed before the answer: $40M to $88M.",
-   "url": "https://www.pops4.com/boards/company/CSPI",
-   "label": "Company card",
-   "as_of": "2026-12-21"
-  },
-  {
-   "id": "f-0jny8sb",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0jny8sb",
-   "kind": "Scored",
-   "text": "ABM Industries filed $9.3B in revenue, inside the 80% range sealed before the answer: $7.8B to $10.2B.",
-   "url": "https://www.pops4.com/boards/company/ABM",
-   "label": "Company card",
-   "as_of": "2026-12-18"
-  },
-  {
-   "id": "f-1ptf1uw",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1ptf1uw",
-   "kind": "Scored",
-   "text": "Fuelcell Energy filed $152M in revenue, inside the 80% range sealed before the answer: $127M to $293M.",
-   "url": "https://www.pops4.com/boards/company/FCEL",
-   "label": "Company card",
-   "as_of": "2026-12-18"
   },
   {
    "id": "f-06o7of3",
@@ -2091,7 +2091,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-21T21:42:00.634Z",
+ "updated": "2026-12-22T19:56:09.445Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
