@@ -1,22 +1,22 @@
 {
   "name": "POPS4 forecast ledger",
   "what": "Every calibrated 80% range Edgarette has published, logged before the outcome is known and scored when the company files its next annual report. Open means the answer has not arrived yet.",
-  "asOf": "2026-12-24",
-  "rows": 5015,
+  "asOf": "2026-12-25",
+  "rows": 5016,
   "byMethod": {
     "v1": 51,
     "v2": 62,
-    "v3": 1369,
+    "v3": 1370,
     "v4": 40,
     "v4.1": 3493
   },
   "byStatus": {
     "hit": 152,
     "miss": 60,
-    "open": 4696,
+    "open": 4697,
     "void": 107
   },
-  "root": "2aa7ba5853fc182354c237d8f12061cc4ec37eb563ee7ff689da598d53876447",
+  "root": "53176f7c325627c2439507c38bf2b7a8b7196c44dc7dd7cb035fd98642ff0cbd",
   "algorithm": "SHA-256, lowercase hex",
   "canonicalisation": {
     "perRow": "cik|fiscalYearEnd|low|high|method|rowHash|status",

@@ -16,6 +16,42 @@
  },
  "facts": [
   {
+   "id": "f-1uiuk2t",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1uiuk2t",
+   "kind": "Receipts",
+   "text": "FIS just appointed a new CFO. Here is where the owners' stake went.",
+   "url": "https://www.pops4.com/boards/company/FIS",
+   "label": "See the receipts",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "f-0tubfzg",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0tubfzg",
+   "kind": "Receipts",
+   "text": "Scholastic just named a new CEO. Here is where the profit went.",
+   "url": "https://www.pops4.com/boards/company/SCHL",
+   "label": "See the receipts",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "f-06n35ri",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-06n35ri",
+   "kind": "Receipts",
+   "text": "H.B. Fuller closed a takeover and borrowed $600 million more. Here is its cash.",
+   "url": "https://www.pops4.com/boards/company/FUL",
+   "label": "See the receipts",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "f-0i34k56",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0i34k56",
+   "kind": "Receipts",
+   "text": "AAR CORP bought control of a $4 billion firm this week. Here is its debt.",
+   "url": "https://www.pops4.com/boards/company/AIR",
+   "label": "See the receipts",
+   "as_of": "2026-12-25"
+  },
+  {
    "id": "f-15e9bzh",
    "ref": "https://www.pops4.com/boards/pour/ref/f-15e9bzh",
    "kind": "Receipts",
@@ -196,40 +232,40 @@
    "as_of": "2026-12-16"
   },
   {
-   "id": "f-1x0l04v",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1x0l04v",
-   "kind": "Receipts",
-   "text": "Sun Pharma just bought Organon for $14 a share. Here is the debt flip behind it.",
-   "url": "https://www.pops4.com/boards/company/OGN",
-   "label": "See the receipts",
-   "as_of": "2026-12-15"
+   "id": "f-0auefs6",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0auefs6",
+   "kind": "Why sales moved",
+   "text": "Early revenue as Electrified Materials ramps; 2025 had none, so compared here with first-half 2026",
+   "url": "https://www.pops4.com/boards/company/AREC",
+   "label": "See why sales moved",
+   "as_of": "2026-12-23"
   },
   {
-   "id": "f-1nd3qlw",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1nd3qlw",
-   "kind": "Receipts",
-   "text": "Franklin Electric just spent $170 million on pumps. Here is the number that explains it.",
-   "url": "https://www.pops4.com/boards/company/FELE",
-   "label": "See the receipts",
-   "as_of": "2026-12-15"
+   "id": "f-1xt8qzq",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1xt8qzq",
+   "kind": "Why sales moved",
+   "text": "No revenue total in these passages; operating cash rose to $2.8M from $0.8M during a balance sheet restructuring",
+   "url": "https://www.pops4.com/boards/company/GOVB",
+   "label": "See why sales moved",
+   "as_of": "2026-12-23"
   },
   {
-   "id": "f-1geyyq4",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1geyyq4",
-   "kind": "Receipts",
-   "text": "Elauwit fell below Nasdaq's $35 million minimum. Here is the cash burn behind it.",
-   "url": "https://www.pops4.com/boards/company/ELWT",
-   "label": "See the receipts",
-   "as_of": "2026-12-15"
+   "id": "f-1x9ofyw",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1x9ofyw",
+   "kind": "Why sales moved",
+   "text": "Renewals and new policies lifted core revenue 13%, while contingent commissions more than doubled",
+   "url": "https://www.pops4.com/boards/company/GSHD",
+   "label": "See why sales moved",
+   "as_of": "2026-12-23"
   },
   {
-   "id": "f-1rfmo1i",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1rfmo1i",
-   "kind": "Receipts",
-   "text": "GridAI changed auditors this week. Its yearly sales: $36,251.",
-   "url": "https://www.pops4.com/boards/company/GRDX",
-   "label": "See the receipts",
-   "as_of": "2026-12-15"
+   "id": "f-1ok6673",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1ok6673",
+   "kind": "Why sales moved",
+   "text": "Home sales revenue fell 6.9% as deliveries dropped 7.6%; a richer mix lifted average price 0.8%",
+   "url": "https://www.pops4.com/boards/company/HOV",
+   "label": "See why sales moved",
+   "as_of": "2026-12-22"
   },
   {
    "id": "f-1n98zrg",
@@ -237,6 +273,24 @@
    "kind": "Why sales moved",
    "text": "All three segments grew, led by Life Sciences and Diagnostics; currency added 2 points of the 9% rise",
    "url": "https://www.pops4.com/boards/company/A",
+   "label": "See why sales moved",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "f-06wb4fp",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-06wb4fp",
+   "kind": "Why sales moved",
+   "text": "Tech-solutions sales fell on weaker U.S. and UK customer demand while supply delays swelled backlog",
+   "url": "https://www.pops4.com/boards/company/CSPI",
+   "label": "See why sales moved",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "f-10a0l1a",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-10a0l1a",
+   "kind": "Why sales moved",
+   "text": "Commercial aftermarket parts and acquired lines lifted sales 25.1%, offsetting a drop in F-16 military work",
+   "url": "https://www.pops4.com/boards/company/IA",
    "label": "See why sales moved",
    "as_of": "2026-12-21"
   },
@@ -284,60 +338,6 @@
    "url": "https://www.pops4.com/boards/company/ACN",
    "label": "See why sales moved",
    "as_of": "2026-12-17"
-  },
-  {
-   "id": "f-17jm62z",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-17jm62z",
-   "kind": "Why sales moved",
-   "text": "Calavo deal added avocado volume and Prepared Foods sales, while avocado prices fell 20% on bigger supply",
-   "url": "https://www.pops4.com/boards/company/AVO",
-   "label": "See why sales moved",
-   "as_of": "2026-12-17"
-  },
-  {
-   "id": "f-0gmg807",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0gmg807",
-   "kind": "Why sales moved",
-   "text": "Demand for aftermarket parts and defense electronics, plus acquisitions, lifted sales 21% to a record",
-   "url": "https://www.pops4.com/boards/company/HEI",
-   "label": "See why sales moved",
-   "as_of": "2026-12-17"
-  },
-  {
-   "id": "f-1fd9n1j",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1fd9n1j",
-   "kind": "Why sales moved",
-   "text": "AI network testing lifted communications revenue 39%; acquisitions added 6 points of the 33% rise",
-   "url": "https://www.pops4.com/boards/company/KEYS",
-   "label": "See why sales moved",
-   "as_of": "2026-12-17"
-  },
-  {
-   "id": "f-0lukll1",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0lukll1",
-   "kind": "Why sales moved",
-   "text": "A full year of Ansys added $2.3B; Design Automation rose 49.3% while Design IP grew 6.1%",
-   "url": "https://www.pops4.com/boards/company/SNPS",
-   "label": "See why sales moved",
-   "as_of": "2026-12-17"
-  },
-  {
-   "id": "f-0mc5i32",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0mc5i32",
-   "kind": "Why sales moved",
-   "text": "Chip revenue roughly doubled to $74.9B, driving most of a 67% jump; software grew 17.0% to $31.6B",
-   "url": "https://www.pops4.com/boards/company/AVGO",
-   "label": "See why sales moved",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-06j9f1l",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-06j9f1l",
-   "kind": "Why sales moved",
-   "text": "Sales rose 13% on higher comparable sales and gas prices, with 27 net new warehouses adding the rest",
-   "url": "https://www.pops4.com/boards/company/COST",
-   "label": "See why sales moved",
-   "as_of": "2026-12-16"
   },
   {
    "id": "f-0m4spcx",
@@ -2082,7 +2082,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-24T19:32:45.717Z",
+ "updated": "2026-12-25T19:20:46.497Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
