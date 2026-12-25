@@ -1,0 +1,25 @@
+{
+ "actor": "pops4~sec-filings-company-financials",
+ "store": "https://apify.com/pops4/sec-filings-company-financials",
+ "title": "Company Financial Data API — 60 Metrics, One Search",
+ "price": "$0.004 per company",
+ "input_file": "actor-input.json",
+ "csv_columns": [
+  "ticker",
+  "company",
+  "fiscal_year_end",
+  "revenue_usd",
+  "revenue_growth_1y_pct",
+  "operating_margin_pct",
+  "net_margin_pct",
+  "free_cash_flow_usd",
+  "cash_usd",
+  "total_debt_usd",
+  "current_ratio",
+  "return_on_equity_pct",
+  "payout_ratio_pct",
+  "health_warning_signs",
+  "growth_profile_plain",
+  "company_card"
+ ]
+}

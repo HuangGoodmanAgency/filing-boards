@@ -1,0 +1,41 @@
+{
+ "actor": "pops4~sec-filings-company-financials",
+ "store": "https://apify.com/pops4/sec-filings-company-financials",
+ "title": "Company Financial Data API — 60 Metrics, One Search",
+ "price": "$0.004 per company",
+ "input": {
+  "mode": "company_financials",
+  "companies": [
+   "AAPL",
+   "MSFT",
+   "JNJ",
+   "PG",
+   "KO",
+   "XOM",
+   "JPM",
+   "BRK-B"
+  ],
+  "include_filings": true,
+  "include_peers": false,
+  "new_only": true,
+  "max_items": 200
+ },
+ "csv_columns": [
+  "company",
+  "ticker",
+  "fiscal_year_end",
+  "revenue_usd",
+  "revenue_growth_1y_pct",
+  "operating_margin_pct",
+  "net_margin_pct",
+  "free_cash_flow_usd",
+  "cash_usd",
+  "total_debt_usd",
+  "current_ratio",
+  "return_on_equity_pct",
+  "health_warning_signs",
+  "growth_profile_plain",
+  "events_8k_12m",
+  "company_card"
+ ]
+}

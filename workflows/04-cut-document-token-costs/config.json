@@ -1,0 +1,15 @@
+{
+ "actor": "pops4~verify-numbers-tables-and-paper-claims",
+ "store": "https://apify.com/pops4/verify-numbers-tables-and-paper-claims",
+ "title": "AI Token Saver — 62% Fewer Tokens in Testing",
+ "price": "$0.01 per check",
+ "input_file": "actor-input.json",
+ "csv_columns": [
+  "check",
+  "input_name",
+  "status",
+  "model_calls",
+  "caution",
+  "checked_at"
+ ]
+}
