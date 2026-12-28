@@ -16,6 +16,114 @@
  },
  "facts": [
   {
+   "id": "f-1lq7w4d",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1lq7w4d",
+   "kind": "Receipts",
+   "text": "Ocean Power Technologies says its old numbers can't be relied on. Here is the loss behind it.",
+   "url": "https://www.pops4.com/boards/company/OPTT",
+   "label": "See the receipts",
+   "as_of": "2026-12-28"
+  },
+  {
+   "id": "f-0p81rdv",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0p81rdv",
+   "kind": "Receipts",
+   "text": "Matinas BioPharma is raising $5.5 million. Its research spending fell from $14.6 million to $85 thousand.",
+   "url": "https://www.pops4.com/boards/company/MTNB",
+   "label": "See the receipts",
+   "as_of": "2026-12-28"
+  },
+  {
+   "id": "f-05x167r",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-05x167r",
+   "kind": "Receipts",
+   "text": "Massimo Group changed auditors this week. Its cash from operations went negative.",
+   "url": "https://www.pops4.com/boards/company/MAMO",
+   "label": "See the receipts",
+   "as_of": "2026-12-28"
+  },
+  {
+   "id": "f-0qxl3w5",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0qxl3w5",
+   "kind": "Receipts",
+   "text": "XWELL's cash fell from $105 million to $2.6 million. Then came a new executive chairman deal.",
+   "url": "https://www.pops4.com/boards/company/XWEL",
+   "label": "See the receipts",
+   "as_of": "2026-12-28"
+  },
+  {
+   "id": "f-0s3857a",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0s3857a",
+   "kind": "Receipts",
+   "text": "ANI Pharmaceuticals just closed a $540 million deal. Four years ago it was burning cash.",
+   "url": "https://www.pops4.com/boards/company/ANIP",
+   "label": "See the receipts",
+   "as_of": "2026-12-27"
+  },
+  {
+   "id": "f-1nbsn9b",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1nbsn9b",
+   "kind": "Receipts",
+   "text": "Powerfleet's CEO is stepping down. His last year flipped the margin from red to black.",
+   "url": "https://www.pops4.com/boards/company/AIOT",
+   "label": "See the receipts",
+   "as_of": "2026-12-27"
+  },
+  {
+   "id": "f-14n3f3s",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-14n3f3s",
+   "kind": "Receipts",
+   "text": "NerdWallet changed auditors this week. Here is the margin jump behind it.",
+   "url": "https://www.pops4.com/boards/company/NRDS",
+   "label": "See the receipts",
+   "as_of": "2026-12-27"
+  },
+  {
+   "id": "f-1x9yamt",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1x9yamt",
+   "kind": "Receipts",
+   "text": "Vishay Precision appointed a new CFO. Its margin fell from twelve percent to four and a half.",
+   "url": "https://www.pops4.com/boards/company/VPG",
+   "label": "See the receipts",
+   "as_of": "2026-12-27"
+  },
+  {
+   "id": "f-14kw0t3",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-14kw0t3",
+   "kind": "Receipts",
+   "text": "Sinclair is selling stations to Gray. Its margin fell from 15.5% to 5.5% in one year.",
+   "url": "https://www.pops4.com/boards/company/SBGI",
+   "label": "See the receipts",
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "f-0zvioiw",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0zvioiw",
+   "kind": "Receipts",
+   "text": "Gray Media is selling stations while owing $5.7 billion. Here is what happened to its cash.",
+   "url": "https://www.pops4.com/boards/company/GTN",
+   "label": "See the receipts",
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "f-0zin3y3",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0zin3y3",
+   "kind": "Receipts",
+   "text": "Hub Group changed auditors. Margin fell from 8.9% to 3.6%.",
+   "url": "https://www.pops4.com/boards/company/HUBG",
+   "label": "See the receipts",
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "f-0ngo5xg",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0ngo5xg",
+   "kind": "Receipts",
+   "text": "SSR Mining just paid cash for Roxmore. A year earlier its free cash flow was negative.",
+   "url": "https://www.pops4.com/boards/company/SSRM",
+   "label": "See the receipts",
+   "as_of": "2026-12-26"
+  },
+  {
    "id": "f-1uiuk2t",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1uiuk2t",
    "kind": "Receipts",
@@ -124,119 +232,47 @@
    "as_of": "2026-12-21"
   },
   {
-   "id": "f-1u0ucyg",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1u0ucyg",
-   "kind": "Receipts",
-   "text": "Parsons just appointed a new CFO. Here is what he inherits: cash left over more than doubled.",
-   "url": "https://www.pops4.com/boards/company/PSN",
-   "label": "See the receipts",
-   "as_of": "2026-12-20"
-  },
-  {
-   "id": "f-1miuljp",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1miuljp",
-   "kind": "Receipts",
-   "text": "Optimum filed chapter 11 owing $25 billion. Here is how its profit vanished.",
-   "url": "https://www.pops4.com/boards/company/OPTU",
-   "label": "See the receipts",
-   "as_of": "2026-12-20"
-  },
-  {
-   "id": "f-1jw8vk8",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1jw8vk8",
-   "kind": "Receipts",
-   "text": "Mettler-Toledo's CEO plans to retire. Its book equity went from $590M to negative.",
-   "url": "https://www.pops4.com/boards/company/MTD",
-   "label": "See the receipts",
-   "as_of": "2026-12-20"
-  },
-  {
-   "id": "f-03fcd8c",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-03fcd8c",
-   "kind": "Receipts",
-   "text": "Advantage Solutions named a new CFO. Sales barely moved, equity shrank.",
-   "url": "https://www.pops4.com/boards/company/ADV",
-   "label": "See the receipts",
-   "as_of": "2026-12-20"
-  },
-  {
-   "id": "f-1j2fqlc",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1j2fqlc",
-   "kind": "Receipts",
-   "text": "Nucor just named a new CEO. Its free cash fell from eight billion to below zero.",
-   "url": "https://www.pops4.com/boards/company/NUE",
-   "label": "See the receipts",
-   "as_of": "2026-12-18"
-  },
-  {
-   "id": "f-0i22kqc",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0i22kqc",
-   "kind": "Receipts",
-   "text": "Sysco just paid $21.6 billion in cash. Here is what its own numbers say.",
-   "url": "https://www.pops4.com/boards/company/SYY",
-   "label": "See the receipts",
-   "as_of": "2026-12-18"
-  },
-  {
-   "id": "f-157ehnh",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-157ehnh",
-   "kind": "Receipts",
-   "text": "Globe Life's co-CEO will retire. Here is the cash number behind $6 billion.",
-   "url": "https://www.pops4.com/boards/company/GL",
-   "label": "See the receipts",
-   "as_of": "2026-12-18"
-  },
-  {
-   "id": "f-1wyo5nc",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1wyo5nc",
-   "kind": "Receipts",
-   "text": "Encompass Health’s CEO will retire. Its capital spending nearly tripled.",
-   "url": "https://www.pops4.com/boards/company/EHC",
-   "label": "See the receipts",
-   "as_of": "2026-12-18"
-  },
-  {
-   "id": "f-1pnj8cv",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1pnj8cv",
-   "kind": "Receipts",
-   "text": "Coca-Cola added Howard Buffett to its board. Here is the margin twist behind $47.9 billion in sales.",
-   "url": "https://www.pops4.com/boards/company/KO",
-   "label": "See the receipts",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-1nn609l",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1nn609l",
-   "kind": "Receipts",
-   "text": "Lincoln National named its next CFO. Its cash from operations has been negative three years running.",
-   "url": "https://www.pops4.com/boards/company/LNC",
-   "label": "See the receipts",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-0wf8wvt",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0wf8wvt",
-   "kind": "Receipts",
-   "text": "TechnipFMC's finance chief retires. Here is how its cash grew sevenfold-plus in three years.",
-   "url": "https://www.pops4.com/boards/company/FTI",
-   "label": "See the receipts",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-0f0nzsh",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0f0nzsh",
-   "kind": "Receipts",
-   "text": "Brighthouse Financial's CFO is stepping down, and its equity cushion fell from $16.1 billion to $6.8 billion.",
-   "url": "https://www.pops4.com/boards/company/BHF",
-   "label": "See the receipts",
-   "as_of": "2026-12-16"
-  },
-  {
    "id": "f-0auefs6",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0auefs6",
    "kind": "Why sales moved",
    "text": "Early revenue as Electrified Materials ramps; 2025 had none, so compared here with first-half 2026",
    "url": "https://www.pops4.com/boards/company/AREC",
+   "label": "See why sales moved",
+   "as_of": "2026-12-23"
+  },
+  {
+   "id": "f-1wmg3y4",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1wmg3y4",
+   "kind": "Why sales moved",
+   "text": "HawkSearch-led Core products grew to $9.5M from $8.5M, just outrunning declines in legacy products",
+   "url": "https://www.pops4.com/boards/company/BLIN",
+   "label": "See why sales moved",
+   "as_of": "2026-12-23"
+  },
+  {
+   "id": "f-0y8byaw",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0y8byaw",
+   "kind": "Why sales moved",
+   "text": "Revenue fell to $165 from $55,000 because the company sold no leveling units this quarter",
+   "url": "https://www.pops4.com/boards/company/CLEV",
+   "label": "See why sales moved",
+   "as_of": "2026-12-23"
+  },
+  {
+   "id": "f-1lj7bqk",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1lj7bqk",
+   "kind": "Why sales moved",
+   "text": "First-ever sales of $9.2M as LYMPHIR launched in the U.S. in December 2025; the prior year had no revenue",
+   "url": "https://www.pops4.com/boards/company/CTXR",
+   "label": "See why sales moved",
+   "as_of": "2026-12-23"
+  },
+  {
+   "id": "f-0ios0ex",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0ios0ex",
+   "kind": "Why sales moved",
+   "text": "E-filing and online payment fees led a 9.7% revenue rise as court software outgrew newspapers",
+   "url": "https://www.pops4.com/boards/company/DJCO",
    "label": "See why sales moved",
    "as_of": "2026-12-23"
   },
@@ -259,11 +295,38 @@
    "as_of": "2026-12-23"
   },
   {
+   "id": "f-1wxqrsy",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1wxqrsy",
+   "kind": "Why sales moved",
+   "text": "Revenue fell 45% as service revenue dropped more steeply than product revenue, which slipped on weaker connector sales",
+   "url": "https://www.pops4.com/boards/company/MOBX",
+   "label": "See why sales moved",
+   "as_of": "2026-12-23"
+  },
+  {
+   "id": "f-0ty9uum",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0ty9uum",
+   "kind": "Why sales moved",
+   "text": "Quarterly revenue more than halved to $43,420; the passages give no reason for the drop",
+   "url": "https://www.pops4.com/boards/company/SRCO",
+   "label": "See why sales moved",
+   "as_of": "2026-12-23"
+  },
+  {
    "id": "f-1ok6673",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1ok6673",
    "kind": "Why sales moved",
    "text": "Home sales revenue fell 6.9% as deliveries dropped 7.6%; a richer mix lifted average price 0.8%",
    "url": "https://www.pops4.com/boards/company/HOV",
+   "label": "See why sales moved",
+   "as_of": "2026-12-22"
+  },
+  {
+   "id": "f-1li16sp",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1li16sp",
+   "kind": "Why sales moved",
+   "text": "Revenue rose about 5%, led by monitoring services as more people were monitored in Florida, Illinois, Indiana",
+   "url": "https://www.pops4.com/boards/company/TRCK",
    "label": "See why sales moved",
    "as_of": "2026-12-22"
   },
@@ -275,69 +338,6 @@
    "url": "https://www.pops4.com/boards/company/A",
    "label": "See why sales moved",
    "as_of": "2026-12-21"
-  },
-  {
-   "id": "f-06wb4fp",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-06wb4fp",
-   "kind": "Why sales moved",
-   "text": "Tech-solutions sales fell on weaker U.S. and UK customer demand while supply delays swelled backlog",
-   "url": "https://www.pops4.com/boards/company/CSPI",
-   "label": "See why sales moved",
-   "as_of": "2026-12-21"
-  },
-  {
-   "id": "f-10a0l1a",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-10a0l1a",
-   "kind": "Why sales moved",
-   "text": "Commercial aftermarket parts and acquired lines lifted sales 25.1%, offsetting a drop in F-16 military work",
-   "url": "https://www.pops4.com/boards/company/IA",
-   "label": "See why sales moved",
-   "as_of": "2026-12-21"
-  },
-  {
-   "id": "f-0qug03x",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0qug03x",
-   "kind": "Why sales moved",
-   "text": "QNX royalties drove a 15.4% revenue rise to $163.7M; Secure Communications fell on weaker UEM sales",
-   "url": "https://www.pops4.com/boards/company/BB",
-   "label": "See why sales moved",
-   "as_of": "2026-12-18"
-  },
-  {
-   "id": "f-0mz3w5n",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0mz3w5n",
-   "kind": "Why sales moved",
-   "text": "Revenue rose 366% as DRAM and NAND prices jumped far more than the number of bits shipped",
-   "url": "https://www.pops4.com/boards/company/MU",
-   "label": "See why sales moved",
-   "as_of": "2026-12-18"
-  },
-  {
-   "id": "f-0cga3r8",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0cga3r8",
-   "kind": "Why sales moved",
-   "text": "Revenue held flat: 7% fewer homes delivered, offset by higher prices and land sales from the apartment exit",
-   "url": "https://www.pops4.com/boards/company/TOL",
-   "label": "See why sales moved",
-   "as_of": "2026-12-18"
-  },
-  {
-   "id": "f-1iwwzay",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1iwwzay",
-   "kind": "Why sales moved",
-   "text": "Semiconductor and life sciences work, UK airport wins and two acquisitions lifted revenue 6.1%; B&I was flat",
-   "url": "https://www.pops4.com/boards/company/ABM",
-   "label": "See why sales moved",
-   "as_of": "2026-12-17"
-  },
-  {
-   "id": "f-079tvh5",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-079tvh5",
-   "kind": "Why sales moved",
-   "text": "Revenue rose 4% to $19.4B, led by EMEA and the Americas, while a stronger dollar shaved about 1 point",
-   "url": "https://www.pops4.com/boards/company/ACN",
-   "label": "See why sales moved",
-   "as_of": "2026-12-17"
   },
   {
    "id": "f-0m4spcx",
@@ -457,6 +457,15 @@
    "as_of": "2026-12-23"
   },
   {
+   "id": "f-1dulmyo",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1dulmyo",
+   "kind": "Scored",
+   "text": "SideChannel filed $7M in revenue, inside the 80% range sealed before the answer: $5M to $13M.",
+   "url": "https://www.pops4.com/boards/company/SDCH",
+   "label": "Company card",
+   "as_of": "2026-12-28"
+  },
+  {
    "id": "f-0wuoum7",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0wuoum7",
    "kind": "Scored",
@@ -498,15 +507,6 @@
    "kind": "Scored",
    "text": "Innovative Solutions And Support filed $105M in revenue, inside the 80% range sealed before the answer: $90M to $193M.",
    "url": "https://www.pops4.com/boards/company/IA",
-   "label": "Company card",
-   "as_of": "2026-12-21"
-  },
-  {
-   "id": "f-1h32z6h",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1h32z6h",
-   "kind": "Scored",
-   "text": "R F Industries filed $89M in revenue, inside the 80% range sealed before the answer: $57M to $137M.",
-   "url": "https://www.pops4.com/boards/company/RFIL",
    "label": "Company card",
    "as_of": "2026-12-21"
   },
@@ -2082,7 +2082,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-25T19:20:46.497Z",
+ "updated": "2026-12-28T21:18:37.617Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
