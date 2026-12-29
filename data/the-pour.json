@@ -16,6 +16,42 @@
  },
  "facts": [
   {
+   "id": "f-1t4skxl",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1t4skxl",
+   "kind": "Receipts",
+   "text": "MiMedx had $18 million of debt. Then came a $300 million loan.",
+   "url": "https://www.pops4.com/boards/company/MDXG",
+   "label": "See the receipts",
+   "as_of": "2026-12-29"
+  },
+  {
+   "id": "f-1tg6peb",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1tg6peb",
+   "kind": "Receipts",
+   "text": "VirnetX changed auditors with $15.5 million left. Revenue fell from $302.6 million to $162,000.",
+   "url": "https://www.pops4.com/boards/company/VHC",
+   "label": "See the receipts",
+   "as_of": "2026-12-29"
+  },
+  {
+   "id": "f-04suvby",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-04suvby",
+   "kind": "Receipts",
+   "text": "Cycurion changed auditors this week, after burning $12 million in cash.",
+   "url": "https://www.pops4.com/boards/company/CYCU",
+   "label": "See the receipts",
+   "as_of": "2026-12-29"
+  },
+  {
+   "id": "f-0mwm7w4",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0mwm7w4",
+   "kind": "Receipts",
+   "text": "Maison Solutions doubled its sales. Then it said not to rely on its old numbers.",
+   "url": "https://www.pops4.com/boards/company/MSS",
+   "label": "See the receipts",
+   "as_of": "2026-12-29"
+  },
+  {
    "id": "f-1lq7w4d",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1lq7w4d",
    "kind": "Receipts",
@@ -196,40 +232,13 @@
    "as_of": "2026-12-22"
   },
   {
-   "id": "f-15cbqws",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-15cbqws",
-   "kind": "Receipts",
-   "text": "Del Monte just appointed a new CEO. Here is what happened to its profit margin.",
-   "url": "https://www.pops4.com/boards/company/DMC",
-   "label": "See the receipts",
-   "as_of": "2026-12-21"
-  },
-  {
-   "id": "f-164m6ce",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-164m6ce",
-   "kind": "Receipts",
-   "text": "Andersons just closed a deal. Its free cash went from $796M to minus $56M.",
-   "url": "https://www.pops4.com/boards/company/ANDE",
-   "label": "See the receipts",
-   "as_of": "2026-12-21"
-  },
-  {
-   "id": "f-0wc667c",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0wc667c",
-   "kind": "Receipts",
-   "text": "A $4.2 billion refinery deal closed in Icahn Enterprises’ filing. Look at the cash.",
-   "url": "https://www.pops4.com/boards/company/IEP",
-   "label": "See the receipts",
-   "as_of": "2026-12-21"
-  },
-  {
-   "id": "f-0v1gj7n",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0v1gj7n",
-   "kind": "Receipts",
-   "text": "CVR Energy just closed a $4.2 billion refinery buy. Its operating cash fell from $967 million to $144 million.",
-   "url": "https://www.pops4.com/boards/company/CVI",
-   "label": "See the receipts",
-   "as_of": "2026-12-21"
+   "id": "f-1puvhdy",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1puvhdy",
+   "kind": "Why sales moved",
+   "text": "Revenue, all in a business now being exited, rose to $1.8M on China sales after the Dagola acquisition",
+   "url": "https://www.pops4.com/boards/company/UMEW",
+   "label": "See why sales moved",
+   "as_of": "2026-12-28"
   },
   {
    "id": "f-0auefs6",
@@ -313,6 +322,15 @@
    "as_of": "2026-12-23"
   },
   {
+   "id": "f-0p9k7a2",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0p9k7a2",
+   "kind": "Why sales moved",
+   "text": "Net sales nearly doubled, mainly because last year held only about 5 months of the acquired Halo business",
+   "url": "https://www.pops4.com/boards/company/SRXH",
+   "label": "See why sales moved",
+   "as_of": "2026-12-23"
+  },
+  {
    "id": "f-1ok6673",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1ok6673",
    "kind": "Why sales moved",
@@ -320,24 +338,6 @@
    "url": "https://www.pops4.com/boards/company/HOV",
    "label": "See why sales moved",
    "as_of": "2026-12-22"
-  },
-  {
-   "id": "f-1li16sp",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1li16sp",
-   "kind": "Why sales moved",
-   "text": "Revenue rose about 5%, led by monitoring services as more people were monitored in Florida, Illinois, Indiana",
-   "url": "https://www.pops4.com/boards/company/TRCK",
-   "label": "See why sales moved",
-   "as_of": "2026-12-22"
-  },
-  {
-   "id": "f-1n98zrg",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1n98zrg",
-   "kind": "Why sales moved",
-   "text": "All three segments grew, led by Life Sciences and Diagnostics; currency added 2 points of the 9% rise",
-   "url": "https://www.pops4.com/boards/company/A",
-   "label": "See why sales moved",
-   "as_of": "2026-12-21"
   },
   {
    "id": "f-0m4spcx",
@@ -367,42 +367,6 @@
    "as_of": "2026-12-21"
   },
   {
-   "id": "f-1jh6ohz",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1jh6ohz",
-   "kind": "Just filed",
-   "text": "Beyond Meat filed restructuring or exit costs on 18 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1655210/000119312526502211/0001193125-26-502211-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-18"
-  },
-  {
-   "id": "f-0s0x4f2",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0s0x4f2",
-   "kind": "Just filed",
-   "text": "EyePoint filed restructuring or exit costs on 16 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526498454/0001193125-26-498454-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-0fle17i",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0fle17i",
-   "kind": "Just filed",
-   "text": "Hecla Mining filed an auditor change on 16 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/0001437749-26-040042-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-16"
-  },
-  {
-   "id": "f-0fcvbmr",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0fcvbmr",
-   "kind": "Just filed",
-   "text": "Soar Ai filed an auditor change on 18 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/0001493152-26-057509-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-18"
-  },
-  {
    "id": "f-033con6",
    "ref": "https://www.pops4.com/boards/pour/ref/f-033con6",
    "kind": "Just filed",
@@ -412,13 +376,31 @@
    "as_of": "2026-12-22"
   },
   {
-   "id": "f-1k40rmi",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1k40rmi",
+   "id": "f-1tbshla",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1tbshla",
    "kind": "Just filed",
-   "text": "NOV filed an officer or director change on 22 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1021860/000119312526506506/0001193125-26-506506-index.htm",
+   "text": "Abacus Global Management filed an auditor change on 28 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026081217/0001628280-26-081217-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-22"
+   "as_of": "2026-12-28"
+  },
+  {
+   "id": "f-12bomhn",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-12bomhn",
+   "kind": "Just filed",
+   "text": "Nerdwallet filed an auditor change on 23 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625278/000162527826000072/0001625278-26-000072-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-23"
+  },
+  {
+   "id": "f-0nl54mk",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0nl54mk",
+   "kind": "Just filed",
+   "text": "XPLR Infrastructure filed an officer or director change on 28 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-28"
   },
   {
    "id": "f-0nbag7t",
@@ -430,6 +412,15 @@
    "as_of": "2026-12-23"
   },
   {
+   "id": "f-0p2nuji",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0p2nuji",
+   "kind": "Just filed",
+   "text": "McCormick filed an officer or director change on 28 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/63754/000199937126028632/0001999371-26-028632-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-28"
+  },
+  {
    "id": "f-1ogv3gw",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1ogv3gw",
    "kind": "Just filed",
@@ -439,15 +430,6 @@
    "as_of": "2026-12-23"
   },
   {
-   "id": "f-0do4hjk",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0do4hjk",
-   "kind": "Just filed",
-   "text": "Option Care Health filed an officer or director change on 22 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1014739/000110465926140090/0001104659-26-140090-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-22"
-  },
-  {
    "id": "f-1wwnz59",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1wwnz59",
    "kind": "Just filed",
@@ -455,6 +437,24 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1433270/000110465926140668/0001104659-26-140668-index.htm",
    "label": "The filing",
    "as_of": "2026-12-23"
+  },
+  {
+   "id": "f-0zf7tno",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0zf7tno",
+   "kind": "Scored",
+   "text": "Outdoor Specialty Products filed $0M in revenue, inside the 80% range sealed before the answer: $0M to $0M.",
+   "url": "https://www.pops4.com/boards/company/ODRS",
+   "label": "Company card",
+   "as_of": "2026-12-29"
+  },
+  {
+   "id": "f-1mz6e42",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1mz6e42",
+   "kind": "Scored",
+   "text": "Cleartronic filed $5M in revenue, inside the 80% range sealed before the answer: $3M to $8M.",
+   "url": "https://www.pops4.com/boards/company/CLRI",
+   "label": "Company card",
+   "as_of": "2026-12-28"
   },
   {
    "id": "f-1dulmyo",
@@ -491,24 +491,6 @@
    "url": "https://www.pops4.com/boards/company/HOV",
    "label": "Company card",
    "as_of": "2026-12-22"
-  },
-  {
-   "id": "f-0zr42vq",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0zr42vq",
-   "kind": "Scored",
-   "text": "Track Group filed $37M in revenue, inside the 80% range sealed before the answer: $23M to $49M.",
-   "url": "https://www.pops4.com/boards/company/TRCK",
-   "label": "Company card",
-   "as_of": "2026-12-22"
-  },
-  {
-   "id": "f-1j3yt03",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1j3yt03",
-   "kind": "Scored",
-   "text": "Innovative Solutions And Support filed $105M in revenue, inside the 80% range sealed before the answer: $90M to $193M.",
-   "url": "https://www.pops4.com/boards/company/IA",
-   "label": "Company card",
-   "as_of": "2026-12-21"
   },
   {
    "id": "f-06o7of3",
@@ -2082,7 +2064,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-28T21:18:37.617Z",
+ "updated": "2026-12-29T20:33:12.431Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
