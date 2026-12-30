@@ -16,6 +16,42 @@
  },
  "facts": [
   {
+   "id": "f-0je6f0z",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0je6f0z",
+   "kind": "Receipts",
+   "text": "Abacus Global says earlier results can't be relied on. Here is the cash twist.",
+   "url": "https://www.pops4.com/boards/company/ABX",
+   "label": "See the receipts",
+   "as_of": "2026-12-30"
+  },
+  {
+   "id": "f-1lfyivh",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1lfyivh",
+   "kind": "Receipts",
+   "text": "Sanara MedTech filed a control change. Here is the profit that was not.",
+   "url": "https://www.pops4.com/boards/company/SMTI",
+   "label": "See the receipts",
+   "as_of": "2026-12-30"
+  },
+  {
+   "id": "f-1gbu1su",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1gbu1su",
+   "kind": "Receipts",
+   "text": "Bluerock Homes closed another deal. Its debt is now $428 million.",
+   "url": "https://www.pops4.com/boards/company/BHM",
+   "label": "See the receipts",
+   "as_of": "2026-12-30"
+  },
+  {
+   "id": "f-1as0kcm",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1as0kcm",
+   "kind": "Receipts",
+   "text": "Gulf Resources just closed an asset deal. Here is what its own filings show.",
+   "url": "https://www.pops4.com/boards/company/GURE",
+   "label": "See the receipts",
+   "as_of": "2026-12-30"
+  },
+  {
    "id": "f-1t4skxl",
    "ref": "https://www.pops4.com/boards/pour/ref/f-1t4skxl",
    "kind": "Receipts",
@@ -196,40 +232,13 @@
    "as_of": "2026-12-25"
   },
   {
-   "id": "f-15e9bzh",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-15e9bzh",
-   "kind": "Receipts",
-   "text": "AMCON declared a dividend. Its operating cash fell from $18.7 million to $15,827.",
-   "url": "https://www.pops4.com/boards/company/DIT",
-   "label": "See the receipts",
-   "as_of": "2026-12-22"
-  },
-  {
-   "id": "f-1bnrlqz",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1bnrlqz",
-   "kind": "Receipts",
-   "text": "V2X changed auditors on a four point five billion dollar business. Here is what its numbers say.",
-   "url": "https://www.pops4.com/boards/company/VVX",
-   "label": "See the receipts",
-   "as_of": "2026-12-22"
-  },
-  {
-   "id": "f-187lg2f",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-187lg2f",
-   "kind": "Receipts",
-   "text": "Hecla Mining changed auditors this week. Here is its cash swing.",
-   "url": "https://www.pops4.com/boards/company/HL",
-   "label": "See the receipts",
-   "as_of": "2026-12-22"
-  },
-  {
-   "id": "f-0t9twfg",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0t9twfg",
-   "kind": "Receipts",
-   "text": "Rocket Lab just bought Iridium. Here is the cash swing behind the deal.",
-   "url": "https://www.pops4.com/boards/company/IRDM",
-   "label": "See the receipts",
-   "as_of": "2026-12-22"
+   "id": "f-1ykc1gu",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1ykc1gu",
+   "kind": "Why sales moved",
+   "text": "No sales yet: Eureka is a blank-check company with $57.5M in trust and no operations as of Sept. 30, 2026",
+   "url": "https://www.pops4.com/boards/company/EURK",
+   "label": "See why sales moved",
+   "as_of": "2026-12-28"
   },
   {
    "id": "f-1puvhdy",
@@ -331,15 +340,6 @@
    "as_of": "2026-12-23"
   },
   {
-   "id": "f-1ok6673",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1ok6673",
-   "kind": "Why sales moved",
-   "text": "Home sales revenue fell 6.9% as deliveries dropped 7.6%; a richer mix lifted average price 0.8%",
-   "url": "https://www.pops4.com/boards/company/HOV",
-   "label": "See why sales moved",
-   "as_of": "2026-12-22"
-  },
-  {
    "id": "f-0m4spcx",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0m4spcx",
    "kind": "Just filed",
@@ -439,6 +439,24 @@
    "as_of": "2026-12-23"
   },
   {
+   "id": "f-0lip2tg",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0lip2tg",
+   "kind": "Scored",
+   "text": "Cimg filed $21M in revenue, inside the 80% range sealed before the answer: $17M to $72M.",
+   "url": "https://www.pops4.com/boards/company/CIMG",
+   "label": "Company card",
+   "as_of": "2026-12-29"
+  },
+  {
+   "id": "f-1qn7g8u",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1qn7g8u",
+   "kind": "Scored",
+   "text": "Cemtrex filed $75M in revenue, inside the 80% range sealed before the answer: $64M to $117M.",
+   "url": "https://www.pops4.com/boards/company/CETX",
+   "label": "Company card",
+   "as_of": "2026-12-29"
+  },
+  {
    "id": "f-0zf7tno",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0zf7tno",
    "kind": "Scored",
@@ -473,24 +491,6 @@
    "url": "https://www.pops4.com/boards/company/783412",
    "label": "Company card",
    "as_of": "2026-12-23"
-  },
-  {
-   "id": "f-1awd5so",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1awd5so",
-   "kind": "Scored",
-   "text": "Bridgeline Digital filed $16M in revenue, inside the 80% range sealed before the answer: $10M to $22M.",
-   "url": "https://www.pops4.com/boards/company/BLIN",
-   "label": "Company card",
-   "as_of": "2026-12-23"
-  },
-  {
-   "id": "f-0x3cegc",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0x3cegc",
-   "kind": "Scored",
-   "text": "Hovnanian Enterprises filed $2.8B in revenue, inside the 80% range sealed before the answer: $2.6B to $3.2B.",
-   "url": "https://www.pops4.com/boards/company/HOV",
-   "label": "Company card",
-   "as_of": "2026-12-22"
   },
   {
    "id": "f-06o7of3",
@@ -2064,7 +2064,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-29T20:33:12.431Z",
+ "updated": "2026-12-30T23:31:48.330Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
