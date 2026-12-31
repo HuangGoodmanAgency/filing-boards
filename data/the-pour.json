@@ -16,6 +16,42 @@
  },
  "facts": [
   {
+   "id": "f-0t1fy59",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0t1fy59",
+   "kind": "Receipts",
+   "text": "NGL just sold its oil pipelines for roughly $500 million. The debt is still $3.2 billion.",
+   "url": "https://www.pops4.com/boards/company/NGL",
+   "label": "See the receipts",
+   "as_of": "2026-12-31"
+  },
+  {
+   "id": "f-0322g2f",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0322g2f",
+   "kind": "Receipts",
+   "text": "Symbotic changed auditors this week, with two point eight billion in revenue.",
+   "url": "https://www.pops4.com/boards/company/SYM",
+   "label": "See the receipts",
+   "as_of": "2026-12-31"
+  },
+  {
+   "id": "f-1hm7v2j",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1hm7v2j",
+   "kind": "Receipts",
+   "text": "Barfresh's auditor resigned. Sales doubled in four years, but operating cash stayed negative.",
+   "url": "https://www.pops4.com/boards/company/BRFH",
+   "label": "See the receipts",
+   "as_of": "2026-12-31"
+  },
+  {
+   "id": "f-1qrbyd1",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1qrbyd1",
+   "kind": "Receipts",
+   "text": "Winning Catering bought a noodle chain. Sales rose, yet the loss grew.",
+   "url": "https://www.pops4.com/boards/company/WNHK",
+   "label": "See the receipts",
+   "as_of": "2026-12-31"
+  },
+  {
    "id": "f-0je6f0z",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0je6f0z",
    "kind": "Receipts",
@@ -196,40 +232,22 @@
    "as_of": "2026-12-26"
   },
   {
-   "id": "f-1uiuk2t",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1uiuk2t",
-   "kind": "Receipts",
-   "text": "FIS just appointed a new CFO. Here is where the owners' stake went.",
-   "url": "https://www.pops4.com/boards/company/FIS",
-   "label": "See the receipts",
-   "as_of": "2026-12-25"
+   "id": "f-1ndhrha",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1ndhrha",
+   "kind": "Why sales moved",
+   "text": "Revenue fell 11% as Greater China, North America and EMEA all shrank, with footwear units down 12%",
+   "url": "https://www.pops4.com/boards/company/NKE",
+   "label": "See why sales moved",
+   "as_of": "2026-12-30"
   },
   {
-   "id": "f-0tubfzg",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0tubfzg",
-   "kind": "Receipts",
-   "text": "Scholastic just named a new CEO. Here is where the profit went.",
-   "url": "https://www.pops4.com/boards/company/SCHL",
-   "label": "See the receipts",
-   "as_of": "2026-12-25"
-  },
-  {
-   "id": "f-06n35ri",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-06n35ri",
-   "kind": "Receipts",
-   "text": "H.B. Fuller closed a takeover and borrowed $600 million more. Here is its cash.",
-   "url": "https://www.pops4.com/boards/company/FUL",
-   "label": "See the receipts",
-   "as_of": "2026-12-25"
-  },
-  {
-   "id": "f-0i34k56",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0i34k56",
-   "kind": "Receipts",
-   "text": "AAR CORP bought control of a $4 billion firm this week. Here is its debt.",
-   "url": "https://www.pops4.com/boards/company/AIR",
-   "label": "See the receipts",
-   "as_of": "2026-12-25"
+   "id": "f-1yick2g",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1yick2g",
+   "kind": "Why sales moved",
+   "text": "Revenue held flat as new UK drone work replaced a Swiss pilot that ended last year",
+   "url": "https://www.pops4.com/boards/company/MTTN",
+   "label": "See why sales moved",
+   "as_of": "2026-12-29"
   },
   {
    "id": "f-1ykc1gu",
@@ -322,31 +340,13 @@
    "as_of": "2026-12-23"
   },
   {
-   "id": "f-0ty9uum",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0ty9uum",
-   "kind": "Why sales moved",
-   "text": "Quarterly revenue more than halved to $43,420; the passages give no reason for the drop",
-   "url": "https://www.pops4.com/boards/company/SRCO",
-   "label": "See why sales moved",
-   "as_of": "2026-12-23"
-  },
-  {
-   "id": "f-0p9k7a2",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0p9k7a2",
-   "kind": "Why sales moved",
-   "text": "Net sales nearly doubled, mainly because last year held only about 5 months of the acquired Halo business",
-   "url": "https://www.pops4.com/boards/company/SRXH",
-   "label": "See why sales moved",
-   "as_of": "2026-12-23"
-  },
-  {
-   "id": "f-0m4spcx",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0m4spcx",
+   "id": "f-0t2r8ge",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0t2r8ge",
    "kind": "Just filed",
-   "text": "AAR filed a completed deal or change of control on 22 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/0001104659-26-139912-index.htm",
+   "text": "Alphabet filed a cybersecurity incident on 29 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-22"
+   "as_of": "2026-12-29"
   },
   {
    "id": "f-037tkrb",
@@ -358,22 +358,40 @@
    "as_of": "2026-12-23"
   },
   {
-   "id": "f-0eowfl4",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0eowfl4",
+   "id": "f-0ufu0pr",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0ufu0pr",
    "kind": "Just filed",
-   "text": "Ani Pharmaceuticals filed a completed deal or change of control on 21 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1023024/000102302426000086/0001023024-26-000086-index.htm",
+   "text": "NGL Energy Partners filed a completed deal or change of control on 30 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504461/000150446126000023/0001504461-26-000023-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-30"
   },
   {
-   "id": "f-033con6",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-033con6",
+   "id": "f-0qme8oc",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0qme8oc",
    "kind": "Just filed",
-   "text": "Massimo filed an auditor change on 22 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1952853/000149315226057917/0001493152-26-057917-index.htm",
+   "text": "Gray Media filed a completed deal or change of control on 23 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/43196/000143774926040679/0001437749-26-040679-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-22"
+   "as_of": "2026-12-23"
+  },
+  {
+   "id": "f-19882bz",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-19882bz",
+   "kind": "Just filed",
+   "text": "Symbotic filed an auditor change on 29 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000055/0001837240-26-000055-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-29"
+  },
+  {
+   "id": "f-0dfgduq",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0dfgduq",
+   "kind": "Just filed",
+   "text": "Barfresh Food filed an auditor change on 30 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487197/000149315226058852/0001493152-26-058852-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-30"
   },
   {
    "id": "f-1tbshla",
@@ -385,15 +403,6 @@
    "as_of": "2026-12-28"
   },
   {
-   "id": "f-12bomhn",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-12bomhn",
-   "kind": "Just filed",
-   "text": "Nerdwallet filed an auditor change on 23 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1625278/000162527826000072/0001625278-26-000072-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-23"
-  },
-  {
    "id": "f-0nl54mk",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0nl54mk",
    "kind": "Just filed",
@@ -403,40 +412,49 @@
    "as_of": "2026-12-28"
   },
   {
-   "id": "f-0nbag7t",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0nbag7t",
+   "id": "f-0z6ihi2",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0z6ihi2",
    "kind": "Just filed",
-   "text": "Wynn Resorts filed an officer or director change on 23 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1174922/000117492226000083/0001174922-26-000083-index.htm",
+   "text": "Fiserv filed an officer or director change on 30 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312526515218/0001193125-26-515218-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-30"
   },
   {
-   "id": "f-0p2nuji",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0p2nuji",
+   "id": "f-0o3gchc",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0o3gchc",
    "kind": "Just filed",
-   "text": "McCormick filed an officer or director change on 28 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/63754/000199937126028632/0001999371-26-028632-index.htm",
+   "text": "Sanmina filed an officer or director change on 30 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/897723/000110465926141673/0001104659-26-141673-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-30"
+  },
+  {
+   "id": "f-1apqj1q",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1apqj1q",
+   "kind": "Just filed",
+   "text": "Globe Life filed an officer or director change on 29 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/320335/000032033526000244/0000320335-26-000244-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-29"
+  },
+  {
+   "id": "f-0eckaxi",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0eckaxi",
+   "kind": "Just filed",
+   "text": "Advantage Solutions filed an officer or director change on 28 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1776661/000119312526510712/0001193125-26-510712-index.htm",
    "label": "The filing",
    "as_of": "2026-12-28"
   },
   {
-   "id": "f-1ogv3gw",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1ogv3gw",
-   "kind": "Just filed",
-   "text": "Church & Dwight filed an officer or director change on 23 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/313927/000119312526508751/0001193125-26-508751-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-23"
-  },
-  {
-   "id": "f-1wwnz59",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-1wwnz59",
-   "kind": "Just filed",
-   "text": "Antero Resources filed an officer or director change on 23 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1433270/000110465926140668/0001104659-26-140668-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-23"
+   "id": "f-1snus77",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1snus77",
+   "kind": "Scored",
+   "text": "Genasys filed $61M in revenue, inside the 80% range sealed before the answer: $26M to $106M.",
+   "url": "https://www.pops4.com/boards/company/GNSS",
+   "label": "Company card",
+   "as_of": "2026-12-31"
   },
   {
    "id": "f-0lip2tg",
@@ -482,15 +500,6 @@
    "url": "https://www.pops4.com/boards/company/SDCH",
    "label": "Company card",
    "as_of": "2026-12-28"
-  },
-  {
-   "id": "f-0wuoum7",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0wuoum7",
-   "kind": "Scored",
-   "text": "Daily Journal filed $96M in revenue, inside the 80% range sealed before the answer: $76M to $140M.",
-   "url": "https://www.pops4.com/boards/company/783412",
-   "label": "Company card",
-   "as_of": "2026-12-23"
   },
   {
    "id": "f-06o7of3",
@@ -2064,7 +2073,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-31T01:52:06.802Z",
+ "updated": "2026-12-31T20:34:24.252Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
