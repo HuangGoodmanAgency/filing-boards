@@ -26,7 +26,7 @@
    "call": "GET https://www.pops4.com/boards/workforce.json?task={task}&company={name or ticker}",
    "mcp": "edgar-and-edgarette: get_workforce_across (task, company)",
    "returns": "answered, status finished or not_finished; the finished report, its data address and tool; or the occupations that do the task, their pay and live openings",
-   "limits": "Finished means in full or in part, for listed companies. Matched to official O*NET tasks by their words, no AI model: check the match is the task you meant. Whether a report covers a whole task is the House’s judgment; nobody outside has reviewed it. The list grows, so ask each time. Page: https://www.pops4.com/boards/work/task/",
+   "limits": "Finished means in full or in part, for listed companies. Matched to official O*NET tasks by their words, no AI model: check the match is the task you meant. Whether a report covers a whole task is the House’s judgment; nobody outside has reviewed it. The list grows, so ask each time. A dated copy to download: https://www.pops4.com/boards/finished-tasks.csv or .json. Page: https://www.pops4.com/boards/work/task/",
    "evidence": "30 Dec 2026: 59 official tasks across 28 kinds of job; 74,636 of 74,636 filed figures compared, for 91 companies, matched the SEC’s own data"
   },
   {
