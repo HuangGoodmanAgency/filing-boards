@@ -31,6 +31,8 @@ tags:
   - occupations
   - workforce
 configs:
+  - config_name: finished-tasks
+    data_files: data/finished-tasks.csv
   - config_name: the-pour
     data_files: data/the-pour.csv
   - config_name: brands
@@ -93,7 +95,24 @@ The answer says whether the House has finished that work, in full or in part, an
 | Official tasks finished, in full or in part | 59, across 28 kinds of job |
 | Filed figures compared with the SEC's own data | 74,636 of 74,636 matched, for 91 companies |
 
-The 91 are the companies with filled-in reports in a random sample of 100. Figures worked out from filed ones were not checked. Tasks are matched to the official O*NET lists by their words, with no AI model. Whether a report covers a whole task is our judgment, and nobody outside has reviewed it. The lookup is a live service beside this dataset; its answers are not rows in the files here.
+The 91 are the companies with filled-in reports in a random sample of 100. Figures worked out from filed ones were not checked. Tasks are matched to the official O*NET lists by their words, with no AI model. Whether a report covers a whole task is our judgment, and nobody outside has reviewed it.
+
+### `finished-tasks`: the record to download
+
+`data/finished-tasks.csv` and `data/finished-tasks.json` hold a dated copy of the finished-task record, in 61 rows. Each row is one official task and one report that finishes it, in full or in part. Two tasks have two reports, so count `task_id` to get 59.
+
+| Column | What it holds |
+|---|---|
+| `task_id`, `official_task`, `onet_soc_code` | The task as the US Department of Labor words it, and its job code |
+| `occupation`, `us_jobs_may_2025`, `median_annual_pay_usd_may_2025` | The job group that normally does it, from the Bureau of Labor Statistics; blank where our record has no figure |
+| `report`, `report_id`, `example`, `report_address_pattern` | The report that finishes it, open for Boeing or any listed ticker |
+| `companies_in_random_sample`, `sample_companies_with_this_report` | How many of 100 randomly picked companies had that report filled in |
+| `mcp_tool`, `ask_live` | The tool behind it, and the live question that returns today's answer |
+| `status`, `coverage_judged_by`, `as_of` | Finished in full or in part; judged by the House, not reviewed outside; the date of the copy |
+
+Useful for testing whether an AI agent checks for finished work before redoing it, for matching tasks to tools, and for studying which parts of a job public data can finish. The list grows, so use `ask_live` for the current answer.
+
+This file includes information from the O*NET 31.1 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA. The House added the report, status and coverage columns; USDOL/ETA has not approved, endorsed or tested them.
 
 ## The Pour: brand facts, ready to quote
 
@@ -123,10 +142,13 @@ exhibit attached to that filing — not a paraphrase.
 This makes the dataset suitable as a grounding or evaluation source, because every row is
 independently checkable against a public primary document.
 
+One file is different: in `finished-tasks`, the link between an official task and a report is the House's own judgment, and each row says so.
+
 ## Configs
 
 | Config | Filing | Records |
 |---|---|---|
+| `finished-tasks` | O*NET tasks and House reports | Official work tasks finished for listed companies, in full or in part |
 | `cmo-moves` | 8-K Item 5.02 | Departures and appointments of directors and officers |
 | `agreements` | 8-K Item 1.01 | Entry into material definitive agreements |
 | `annual-meetings` | Form DEF 14A | Definitive proxy statements |

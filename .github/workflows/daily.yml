@@ -47,6 +47,9 @@ jobs:
           # the served copy cannot drift from the boards. This mirrors it rather
           # than keeping a second hand-written one that quietly goes stale.
           curl -fsS --retry 3 --max-time 60 "$BASE/manifest.json" -o data/manifest.json
+          # The finished-task record: a dated copy of which official tasks are done.
+          curl -fsS --retry 3 --max-time 60 "$BASE/finished-tasks.csv"  -o data/finished-tasks.csv
+          curl -fsS --retry 3 --max-time 60 "$BASE/finished-tasks.json" -o data/finished-tasks.json
 
       # The live board CSVs open with one "# total=... license=... contact=..." line.
       # Dataset viewers read that as the header, so the real column names must be
