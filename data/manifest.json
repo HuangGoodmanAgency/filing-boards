@@ -22,6 +22,14 @@
  },
  "byTask": [
   {
+   "task": "Is this task already done?",
+   "call": "GET https://www.pops4.com/boards/workforce.json?task={task}&company={name or ticker}",
+   "mcp": "edgar-and-edgarette: get_workforce_across (task, company)",
+   "returns": "answered, status finished or not_finished; the finished report, its data address and tool; or the occupations that do the task, their pay and live openings",
+   "limits": "Finished means in full or in part, for listed companies. Matched to official O*NET tasks by their words, no AI model: check the match is the task you meant. Whether a report covers a whole task is the House’s judgment; nobody outside has reviewed it. The list grows, so ask each time. Page: https://www.pops4.com/boards/work/task/",
+   "evidence": "30 Dec 2026: 59 official tasks across 28 kinds of job; 74,636 of 74,636 filed figures compared, for 91 companies, matched the SEC’s own data"
+  },
+  {
    "task": "How is this House measured, and can I examine it?",
    "call": "GET https://huanggoodman.com/tools/assurance.json",
    "mcp": "none",
@@ -30,19 +38,19 @@
    "evidence": "Each line links its own"
   },
   {
+   "task": "What did a brand just do, in one plain sentence, with the filing behind it?",
+   "call": "GET https://www.pops4.com/boards/pour.json",
+   "mcp": "none",
+   "returns": "About 180 facts: brand rivalries, who owns what, what is new in annual reports, executive moves, sales swings and trademarks. Each has kind, text, as_of and a url to the company card.",
+   "limits": "Refreshed five times a day as the boards read new SEC filings. Trademark figures run through March 2024. Reporting, not advice."
+  },
+  {
    "task": "What happened at public companies since I last looked?",
    "call": "GET https://www.pops4.com/boards/now/changes.json?cursor={cursor}",
    "mcp": "edgar-and-edgarette: what_just_happened",
    "returns": "Events oldest first, next_cursor, has_more, gap",
    "limits": "At least once: deduplicate by id. 14 days kept; gap:true means read the SEC daily index. Add include=all for 8-Ks that name no event item (kept from 29 Nov 2026).",
    "evidence": "25 and 27 Nov 2026: all 232 filings it is meant to carry. From 25 Nov, 214 of 220 within 3 minutes of SEC acceptance; three trading days only."
-  },
-  {
-   "task": "What did a brand just do, in one plain sentence, with the filing behind it?",
-   "call": "GET https://www.pops4.com/boards/pour.json",
-   "mcp": "none",
-   "returns": "About 180 facts: brand rivalries, who owns what, what is new in annual reports, executive moves, sales swings and trademarks. Each has kind, text, as_of and a url to the company card.",
-   "limits": "Refreshed five times a day as the boards read new SEC filings. Trademark figures run through March 2024. Reporting, not advice."
   },
   {
    "task": "What do a company’s audited figures say, and how current are they?",
