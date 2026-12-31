@@ -28,6 +28,8 @@ tags:
   - piotroski
   - cybersecurity-incidents
   - agentic-commerce
+  - occupations
+  - workforce
 configs:
   - config_name: the-pour
     data_files: data/the-pour.csv
@@ -75,6 +77,23 @@ Live boards: **https://www.pops4.com/boards**
 Source repository: **https://github.com/HuangGoodmanAgency/filing-boards**
 Dataset home: **https://huggingface.co/datasets/jennyota/filing-boards**
 
+
+## Is this task already done?
+
+Before an AI or a person rebuilds a piece of company research, they can ask whether it is finished. Send a task and a company:
+
+```
+GET https://www.pops4.com/boards/workforce.json?task=Build%20a%20debt%20schedule&company=Boeing
+```
+
+The answer says whether the House has finished that work, in full or in part, and opens the report, its data and the tool behind it. If it has not, the answer names the occupations that do the task, with their pay and live openings. The list grows as work is finished, so ask each time instead of keeping a copy. Free, no key. In MCP, call `get_workforce_across` with a `task` at `https://www.pops4.com/boards/mcp`. For people: https://www.pops4.com/boards/work/task/
+
+| On 30 December 2026 | |
+|---|---|
+| Official tasks finished, in full or in part | 59, across 28 kinds of job |
+| Filed figures compared with the SEC's own data | 74,636 of 74,636 matched, for 91 companies |
+
+The 91 are the companies with filled-in reports in a random sample of 100. Figures worked out from filed ones were not checked. Tasks are matched to the official O*NET lists by their words, with no AI model. Whether a report covers a whole task is our judgment, and nobody outside has reviewed it. The lookup is a live service beside this dataset; its answers are not rows in the files here.
 
 ## The Pour: brand facts, ready to quote
 
