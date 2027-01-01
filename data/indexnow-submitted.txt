@@ -1025,6 +1025,7 @@ https://www.pops4.com/boards/company/1437925
 https://www.pops4.com/boards/company/1437958
 https://www.pops4.com/boards/company/1438133
 https://www.pops4.com/boards/company/1438423
+https://www.pops4.com/boards/company/1438472
 https://www.pops4.com/boards/company/1438533
 https://www.pops4.com/boards/company/1438943
 https://www.pops4.com/boards/company/1439725
@@ -1388,6 +1389,7 @@ https://www.pops4.com/boards/company/1569345
 https://www.pops4.com/boards/company/1569744
 https://www.pops4.com/boards/company/1569994
 https://www.pops4.com/boards/company/1570132
+https://www.pops4.com/boards/company/1570562
 https://www.pops4.com/boards/company/1570827
 https://www.pops4.com/boards/company/1570937
 https://www.pops4.com/boards/company/1571123
@@ -1405,6 +1407,7 @@ https://www.pops4.com/boards/company/1573766
 https://www.pops4.com/boards/company/1574085
 https://www.pops4.com/boards/company/1574094
 https://www.pops4.com/boards/company/1574197
+https://www.pops4.com/boards/company/1574235
 https://www.pops4.com/boards/company/1575142
 https://www.pops4.com/boards/company/1575515
 https://www.pops4.com/boards/company/1575858
@@ -1482,6 +1485,7 @@ https://www.pops4.com/boards/company/1592900
 https://www.pops4.com/boards/company/1593001
 https://www.pops4.com/boards/company/1593275
 https://www.pops4.com/boards/company/1593538
+https://www.pops4.com/boards/company/1593547
 https://www.pops4.com/boards/company/1593899
 https://www.pops4.com/boards/company/1595248
 https://www.pops4.com/boards/company/1595974
@@ -3196,6 +3200,7 @@ https://www.pops4.com/boards/company/2075816
 https://www.pops4.com/boards/company/2076148
 https://www.pops4.com/boards/company/2076163
 https://www.pops4.com/boards/company/2076561
+https://www.pops4.com/boards/company/2076739
 https://www.pops4.com/boards/company/2076765
 https://www.pops4.com/boards/company/2077033
 https://www.pops4.com/boards/company/2077709
@@ -3320,6 +3325,7 @@ https://www.pops4.com/boards/company/2108275
 https://www.pops4.com/boards/company/2108671
 https://www.pops4.com/boards/company/2108686
 https://www.pops4.com/boards/company/2108962
+https://www.pops4.com/boards/company/2109150
 https://www.pops4.com/boards/company/2109823
 https://www.pops4.com/boards/company/2109869
 https://www.pops4.com/boards/company/2110105
@@ -3467,6 +3473,7 @@ https://www.pops4.com/boards/company/2153984
 https://www.pops4.com/boards/company/2154056
 https://www.pops4.com/boards/company/2155556
 https://www.pops4.com/boards/company/2155673
+https://www.pops4.com/boards/company/2155936
 https://www.pops4.com/boards/company/2156369
 https://www.pops4.com/boards/company/2156779
 https://www.pops4.com/boards/company/2158099
@@ -3494,6 +3501,7 @@ https://www.pops4.com/boards/company/2162931
 https://www.pops4.com/boards/company/2163490
 https://www.pops4.com/boards/company/2163649
 https://www.pops4.com/boards/company/2163655
+https://www.pops4.com/boards/company/2163666
 https://www.pops4.com/boards/company/2164352
 https://www.pops4.com/boards/company/2165147
 https://www.pops4.com/boards/company/2166322
@@ -3666,6 +3674,7 @@ https://www.pops4.com/boards/company/50292
 https://www.pops4.com/boards/company/50471
 https://www.pops4.com/boards/company/50493
 https://www.pops4.com/boards/company/50725
+https://www.pops4.com/boards/company/50863
 https://www.pops4.com/boards/company/51143
 https://www.pops4.com/boards/company/51253
 https://www.pops4.com/boards/company/51434
@@ -3914,6 +3923,7 @@ https://www.pops4.com/boards/company/784977
 https://www.pops4.com/boards/company/785161
 https://www.pops4.com/boards/company/785557
 https://www.pops4.com/boards/company/785786
+https://www.pops4.com/boards/company/785956
 https://www.pops4.com/boards/company/786947
 https://www.pops4.com/boards/company/787253
 https://www.pops4.com/boards/company/78749
@@ -4480,10 +4490,10 @@ https://www.pops4.com/boards/fees/reconstructed/001-ptc-evercore
 https://www.pops4.com/boards/fees/roth-capital
 https://www.pops4.com/boards/fees/rothschild
 https://www.pops4.com/boards/fees/stephens
+https://www.pops4.com/boards/fees/stifel
 https://www.pops4.com/boards/fees/td-cowen
 https://www.pops4.com/boards/fees/terms
 https://www.pops4.com/boards/fees/truist-securities
-https://www.pops4.com/boards/fees/ubs
 https://www.pops4.com/boards/fees/wells-fargo-securities
 https://www.pops4.com/boards/fees/william-blair
 https://www.pops4.com/boards/ipo-watch
@@ -5619,6 +5629,7 @@ https://www.pops4.com/boards/work/1437925
 https://www.pops4.com/boards/work/1437958
 https://www.pops4.com/boards/work/1438133
 https://www.pops4.com/boards/work/1438423
+https://www.pops4.com/boards/work/1438472
 https://www.pops4.com/boards/work/1438533
 https://www.pops4.com/boards/work/1438943
 https://www.pops4.com/boards/work/1439725
@@ -5982,6 +5993,7 @@ https://www.pops4.com/boards/work/1569345
 https://www.pops4.com/boards/work/1569744
 https://www.pops4.com/boards/work/1569994
 https://www.pops4.com/boards/work/1570132
+https://www.pops4.com/boards/work/1570562
 https://www.pops4.com/boards/work/1570827
 https://www.pops4.com/boards/work/1570937
 https://www.pops4.com/boards/work/1571123
@@ -5999,6 +6011,7 @@ https://www.pops4.com/boards/work/1573766
 https://www.pops4.com/boards/work/1574085
 https://www.pops4.com/boards/work/1574094
 https://www.pops4.com/boards/work/1574197
+https://www.pops4.com/boards/work/1574235
 https://www.pops4.com/boards/work/1575142
 https://www.pops4.com/boards/work/1575515
 https://www.pops4.com/boards/work/1575858
@@ -6076,6 +6089,7 @@ https://www.pops4.com/boards/work/1592900
 https://www.pops4.com/boards/work/1593001
 https://www.pops4.com/boards/work/1593275
 https://www.pops4.com/boards/work/1593538
+https://www.pops4.com/boards/work/1593547
 https://www.pops4.com/boards/work/1593899
 https://www.pops4.com/boards/work/1595248
 https://www.pops4.com/boards/work/1595974
@@ -7790,6 +7804,7 @@ https://www.pops4.com/boards/work/2075816
 https://www.pops4.com/boards/work/2076148
 https://www.pops4.com/boards/work/2076163
 https://www.pops4.com/boards/work/2076561
+https://www.pops4.com/boards/work/2076739
 https://www.pops4.com/boards/work/2076765
 https://www.pops4.com/boards/work/2077033
 https://www.pops4.com/boards/work/2077709
@@ -7914,6 +7929,7 @@ https://www.pops4.com/boards/work/2108275
 https://www.pops4.com/boards/work/2108671
 https://www.pops4.com/boards/work/2108686
 https://www.pops4.com/boards/work/2108962
+https://www.pops4.com/boards/work/2109150
 https://www.pops4.com/boards/work/2109823
 https://www.pops4.com/boards/work/2109869
 https://www.pops4.com/boards/work/2110105
@@ -8061,6 +8077,7 @@ https://www.pops4.com/boards/work/2153984
 https://www.pops4.com/boards/work/2154056
 https://www.pops4.com/boards/work/2155556
 https://www.pops4.com/boards/work/2155673
+https://www.pops4.com/boards/work/2155936
 https://www.pops4.com/boards/work/2156369
 https://www.pops4.com/boards/work/2156779
 https://www.pops4.com/boards/work/2158099
@@ -8088,6 +8105,7 @@ https://www.pops4.com/boards/work/2162931
 https://www.pops4.com/boards/work/2163490
 https://www.pops4.com/boards/work/2163649
 https://www.pops4.com/boards/work/2163655
+https://www.pops4.com/boards/work/2163666
 https://www.pops4.com/boards/work/2164352
 https://www.pops4.com/boards/work/2165147
 https://www.pops4.com/boards/work/2166322
@@ -8260,6 +8278,7 @@ https://www.pops4.com/boards/work/50292
 https://www.pops4.com/boards/work/50471
 https://www.pops4.com/boards/work/50493
 https://www.pops4.com/boards/work/50725
+https://www.pops4.com/boards/work/50863
 https://www.pops4.com/boards/work/51143
 https://www.pops4.com/boards/work/51253
 https://www.pops4.com/boards/work/51434
@@ -8508,6 +8527,7 @@ https://www.pops4.com/boards/work/784977
 https://www.pops4.com/boards/work/785161
 https://www.pops4.com/boards/work/785557
 https://www.pops4.com/boards/work/785786
+https://www.pops4.com/boards/work/785956
 https://www.pops4.com/boards/work/786947
 https://www.pops4.com/boards/work/787253
 https://www.pops4.com/boards/work/78749

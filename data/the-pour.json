@@ -349,15 +349,6 @@
    "as_of": "2026-12-29"
   },
   {
-   "id": "f-037tkrb",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-037tkrb",
-   "kind": "Just filed",
-   "text": "SSR Mining filed a completed deal or change of control on 23 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/921638/000092163826000092/0000921638-26-000092-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-23"
-  },
-  {
    "id": "f-0ufu0pr",
    "ref": "https://www.pops4.com/boards/pour/ref/f-0ufu0pr",
    "kind": "Just filed",
@@ -367,13 +358,22 @@
    "as_of": "2026-12-30"
   },
   {
-   "id": "f-0qme8oc",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0qme8oc",
+   "id": "f-19qlcw9",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-19qlcw9",
    "kind": "Just filed",
-   "text": "Gray Media filed a completed deal or change of control on 23 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/43196/000143774926040679/0001437749-26-040679-index.htm",
+   "text": "Conduent filed a completed deal or change of control on 31 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000172/0001677703-26-000172-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-31"
+  },
+  {
+   "id": "f-0vtc7fz",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0vtc7fz",
+   "kind": "Just filed",
+   "text": "Leslie's filed a completed deal or change of control on 31 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821806/000119312526516367/0001193125-26-516367-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-31"
   },
   {
    "id": "f-19882bz",
@@ -403,13 +403,13 @@
    "as_of": "2026-12-28"
   },
   {
-   "id": "f-0nl54mk",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0nl54mk",
+   "id": "f-0dfghlv",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-0dfghlv",
    "kind": "Just filed",
-   "text": "XPLR Infrastructure filed an officer or director change on 28 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+   "text": "American Airlines filed an officer or director change on 31 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/6201/000119312526516361/0001193125-26-516361-index.htm",
    "label": "The filing",
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-31"
   },
   {
    "id": "f-0z6ihi2",
@@ -419,6 +419,15 @@
    "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312526515218/0001193125-26-515218-index.htm",
    "label": "The filing",
    "as_of": "2026-12-30"
+  },
+  {
+   "id": "f-1idcczy",
+   "ref": "https://www.pops4.com/boards/pour/ref/f-1idcczy",
+   "kind": "Just filed",
+   "text": "Aon filed an officer or director change on 31 Dec 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/315293/000119312526516370/0001193125-26-516370-index.htm",
+   "label": "The filing",
+   "as_of": "2026-12-31"
   },
   {
    "id": "f-0o3gchc",
@@ -437,15 +446,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/320335/000032033526000244/0000320335-26-000244-index.htm",
    "label": "The filing",
    "as_of": "2026-12-29"
-  },
-  {
-   "id": "f-0eckaxi",
-   "ref": "https://www.pops4.com/boards/pour/ref/f-0eckaxi",
-   "kind": "Just filed",
-   "text": "Advantage Solutions filed an officer or director change on 28 Dec 2026.",
-   "url": "https://www.sec.gov/Archives/edgar/data/1776661/000119312526510712/0001193125-26-510712-index.htm",
-   "label": "The filing",
-   "as_of": "2026-12-28"
   },
   {
    "id": "f-1snus77",
@@ -2073,7 +2073,7 @@
    "page": "https://www.pops4.com/boards/pour/roblox-youthrelated-is-new-in-this-years-annual-report-82bf5"
   }
  ],
- "updated": "2026-12-31T20:34:24.252Z",
+ "updated": "2027-01-01T20:53:15.303Z",
  "refreshes": "Five times a day, as the boards read new SEC filings.",
  "disclaimer": "Data & Disclosure Notice: Edgar and Edgarette are automated software. Every figure on this page is calculated by software from public filings made by companies and funds with the U.S. Securities and Exchange Commission (EDGAR) and is published without individual human review. The accuracy and completeness of those filings are the responsibility of the filers; reports can contain errors and can be amended. Figures are shown as filed and as of each filing's date, and this page may be corrected or updated without notice. Ranges, expected returns, rankings, boats and other measures are statistical descriptions of past filings, not ratings, price forecasts, company guidance or recommendations; past results do not guarantee future results. This is general information published for all readers, not advice tailored to any person's portfolio, needs or circumstances, and nothing here is financial, investment, actuarial, legal, tax or other professional advice. Actuaries and other professionals who use these figures remain responsible for reviewing them for reasonableness and consistency against the original filings and for disclosing their reliance on them. No company, fund or reinsurer pays to be included or ranked. Provided as is, without warranty of any kind. Not affiliated with or endorsed by the SEC or by any company, fund or reinsurer named. All trademarks remain the property of their owners."
 }
