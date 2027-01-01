@@ -1,0 +1,213 @@
+{
+ "name": "Reduce AI document-processing token costs (verify numbers first, Apify)",
+ "flow": [
+  {
+   "id": 1,
+   "module": "gateway:CustomWebHook",
+   "version": 1,
+   "parameters": {
+    "hook": null,
+    "maxResults": 1
+   },
+   "mapper": {},
+   "metadata": {
+    "designer": {
+     "x": 0,
+     "y": 0
+    },
+    "restore": {
+     "parameters": {
+      "hook": {
+       "label": "tables-from-parser"
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "hook",
+      "type": "hook:gateway-webhook",
+      "label": "Webhook",
+      "required": true
+     }
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "module": "http:ActionSendData",
+   "version": 3,
+   "parameters": {
+    "handleErrors": false,
+    "useNewZLibDeCompress": true
+   },
+   "mapper": {
+    "url": "https://api.apify.com/v2/acts/pops4~verify-numbers-tables-and-paper-claims/run-sync-get-dataset-items?timeout=300&format=json&clean=true",
+    "method": "post",
+    "headers": [
+     {
+      "name": "Authorization",
+      "value": "Bearer {{var.APIFY_TOKEN}}"
+     },
+     {
+      "name": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "qs": [],
+    "bodyType": "raw",
+    "contentType": "application/json",
+    "data": "{\"check\": \"table\", \"tables\": {{1.tables}}, \"max_items\": 100}",
+    "parseResponse": true,
+    "timeout": "300",
+    "shareCookies": false,
+    "ca": "",
+    "rejectUnauthorized": true,
+    "followRedirect": true,
+    "useQuerystring": false,
+    "gzip": true,
+    "useMtls": false,
+    "followAllRedirects": false
+   },
+   "metadata": {
+    "designer": {
+     "x": 300,
+     "y": 0
+    },
+    "restore": {
+     "expect": {
+      "method": {
+       "mode": "chose",
+       "label": "POST"
+      },
+      "headers": {
+       "mode": "chose"
+      },
+      "qs": {
+       "mode": "chose"
+      },
+      "bodyType": {
+       "label": "Raw"
+      },
+      "contentType": {
+       "label": "JSON (application/json)"
+      }
+     }
+    },
+    "expect": [
+     {
+      "name": "url",
+      "type": "url",
+      "label": "URL",
+      "required": true
+     },
+     {
+      "name": "method",
+      "type": "select",
+      "label": "Method",
+      "required": true
+     },
+     {
+      "name": "headers",
+      "type": "array",
+      "label": "Headers"
+     },
+     {
+      "name": "qs",
+      "type": "array",
+      "label": "Query String"
+     },
+     {
+      "name": "bodyType",
+      "type": "select",
+      "label": "Body type"
+     },
+     {
+      "name": "parseResponse",
+      "type": "boolean",
+      "label": "Parse response",
+      "required": true
+     },
+     {
+      "name": "timeout",
+      "type": "uinteger",
+      "label": "Timeout"
+     },
+     {
+      "name": "contentType",
+      "type": "select",
+      "label": "Content type"
+     },
+     {
+      "name": "data",
+      "type": "buffer",
+      "label": "Request content"
+     }
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "module": "gateway:WebhookRespond",
+   "version": 1,
+   "parameters": {},
+   "mapper": {
+    "status": "200",
+    "body": "{{2.data}}",
+    "headers": []
+   },
+   "metadata": {
+    "designer": {
+     "x": 600,
+     "y": 0
+    },
+    "expect": [
+     {
+      "name": "status",
+      "type": "uinteger",
+      "label": "Status",
+      "required": true
+     },
+     {
+      "name": "body",
+      "type": "any",
+      "label": "Body"
+     },
+     {
+      "name": "headers",
+      "type": "array",
+      "label": "Custom headers"
+     }
+    ]
+   }
+  }
+ ],
+ "metadata": {
+  "instant": true,
+  "version": 1,
+  "scenario": {
+   "roundtrips": 1,
+   "maxErrors": 3,
+   "autoCommit": true,
+   "autoCommitTriggerLast": true,
+   "sequential": false,
+   "slots": null,
+   "confidential": false,
+   "dataloss": false,
+   "dlq": false,
+   "freshVariables": false
+  },
+  "designer": {
+   "orphans": []
+  },
+  "zone": "eu1.make.com",
+  "notes": [
+   {
+    "moduleIds": [
+     1
+    ],
+    "content": "Instant scenario: your document parser posts {tables:[...]} to the webhook; the response carries status holds/breaks/abstains per table. Route only non-holding tables to your model. Set APIFY_TOKEN. $0.01 per check",
+    "isFilterNote": false
+   }
+  ]
+ }
+}

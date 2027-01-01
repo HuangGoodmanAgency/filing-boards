@@ -1,0 +1,221 @@
+{
+ "name": "Update company financials in Google Sheets (SEC filings, Apify)",
+ "nodes": [
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "0 14 * * 1"
+      }
+     ]
+    }
+   },
+   "id": "93479ff9-675b-45f5-8a5d-ad7858080731",
+   "name": "Schedule",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    0,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "read",
+    "documentId": {
+     "__rl": true,
+     "mode": "url",
+     "value": "https://docs.google.com/spreadsheets/d/REPLACE_WITH_YOUR_SHEET_ID/edit"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Watchlist"
+    },
+    "options": {}
+   },
+   "id": "c25bd04d-3703-4d5f-85ef-53b7ea1dee95",
+   "name": "Read Watchlist (column: ticker)",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    260,
+    0
+   ],
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Google Sheets"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "aggregate": "aggregateIndividualFields",
+    "fieldsToAggregate": {
+     "fieldToAggregate": [
+      {
+       "fieldToAggregate": "ticker",
+       "renameField": true,
+       "outputFieldName": "companies"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "id": "8fb7abe9-5620-4ee6-80e1-5ab3ff0020b6",
+   "name": "All tickers in one list",
+   "type": "n8n-nodes-base.aggregate",
+   "typeVersion": 1,
+   "position": [
+    520,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.apify.com/v2/acts/pops4~sec-filings-company-financials/run-sync-get-dataset-items?timeout=300&format=json&clean=true",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ mode: 'company_financials', companies: $json.companies, include_filings: false, include_peers: false, new_only: false, max_items: 200 }) }}",
+    "options": {
+     "timeout": 300000
+    }
+   },
+   "id": "ec93b80f-651d-4735-ab72-1019f3381bd8",
+   "name": "Company Financial Data API (Apify)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    780,
+    0
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Apify API token"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "appendOrUpdate",
+    "documentId": {
+     "__rl": true,
+     "mode": "url",
+     "value": "https://docs.google.com/spreadsheets/d/REPLACE_WITH_YOUR_SHEET_ID/edit"
+    },
+    "sheetName": {
+     "__rl": true,
+     "mode": "name",
+     "value": "Financials"
+    },
+    "options": {},
+    "columns": {
+     "mappingMode": "autoMapInputData",
+     "value": {},
+     "matchingColumns": [
+      "ticker"
+     ],
+     "schema": []
+    }
+   },
+   "id": "7e1b0fa4-0b18-49d0-a6dd-dae4fbc8e7c9",
+   "name": "Update Financials sheet (match on ticker)",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.5,
+   "position": [
+    1040,
+    0
+   ],
+   "credentials": {
+    "googleSheetsOAuth2Api": {
+     "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
+     "name": "Google Sheets"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "content": "Company Financial Data API — 60 Metrics, One Search\nApify Store: https://apify.com/pops4/sec-filings-company-financials  ($0.004 per company; the start event is $0.00005 a run; no platform cost to you)\nCredential: HTTP Header Auth, name Authorization, value 'Bearer <your Apify API token>' (Apify Console > Settings > API & Integrations).\nMondays 14:00 UTC: reads tickers from a Watchlist sheet, fetches 60 metrics per company from its own SEC filings, and updates a Financials sheet matched on ticker (new tickers are appended). Set new_only to true to pay only for companies with new filings.",
+    "height": 240,
+    "width": 420
+   },
+   "id": "56be14e4-b6c8-41cb-ba42-45d95016974c",
+   "name": "Read me",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    0,
+    -300
+   ]
+  }
+ ],
+ "connections": {
+  "Schedule": {
+   "main": [
+    [
+     {
+      "node": "Read Watchlist (column: ticker)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Read Watchlist (column: ticker)": {
+   "main": [
+    [
+     {
+      "node": "All tickers in one list",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "All tickers in one list": {
+   "main": [
+    [
+     {
+      "node": "Company Financial Data API (Apify)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Company Financial Data API (Apify)": {
+   "main": [
+    [
+     {
+      "node": "Update Financials sheet (match on ticker)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "UTC"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": false
+ },
+ "tags": [
+  {
+   "name": "SEC filings"
+  },
+  {
+   "name": "Apify"
+  }
+ ]
+}
